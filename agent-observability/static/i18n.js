@@ -1,0 +1,16 @@
+const TEXT = Object.freeze({
+  brand: "Agent 智能助手",
+  login: "登录",
+  register: "注册",
+  email: "邮箱地址",
+  password: "密码",
+  confirmPassword: "确认密码",
+  send: "发送",
+  logout: "退出登录",
+  ready: "可以开始提问",
+  working: "正在处理",
+  loginRequired: "请先登录",
+  invalidCredentials: "邮箱或密码错误",
+  networkError: "网络异常，请稍后重试",
+  memory: "长期记忆",
+});

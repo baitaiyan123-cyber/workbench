@@ -1,0 +1,3295 @@
+lockfileVersion: '6.1'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+dependencies:
+  echarts:
+    specifier: ^6.1.0
+    version: registry.npmjs.org/echarts@6.1.0
+  electron:
+    specifier: 45.2.3
+    version: registry.npmjs.org/electron@45.2.3
+  highlight.js:
+    specifier: ^11.12.0
+    version: registry.npmjs.org/highlight.js@11.12.0
+  react-markdown:
+    specifier: ^10.1.0
+    version: registry.npmjs.org/react-markdown@10.1.0(@types/react@19.3.0)(react@19.3.1)
+  rehype-sanitize:
+    specifier: ^6.0.0
+    version: registry.npmjs.org/rehype-sanitize@6.0.0
+  remark-gfm:
+    specifier: ^4.0.1
+    version: registry.npmjs.org/remark-gfm@4.0.1
+
+devDependencies:
+  '@playwright/test':
+    specifier: ^1.56.0
+    version: registry.npmjs.org/@playwright/test@1.56.0
+  '@testing-library/jest-dom':
+    specifier: ^6.9.1
+    version: registry.npmjs.org/@testing-library/jest-dom@6.9.1
+  '@testing-library/react':
+    specifier: ^16.3.3
+    version: registry.npmjs.org/@testing-library/react@16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0)(@types/react@19.3.0)(react-dom@19.3.1)(react@19.3.1)
+  '@testing-library/user-event':
+    specifier: ^14.6.13
+    version: registry.npmjs.org/@testing-library/user-event@14.6.13(@testing-library/dom@10.4.2)
+  '@types/node':
+    specifier: ^22.15.0
+    version: registry.npmjs.org/@types/node@22.15.0
+  '@types/react':
+    specifier: ^19.3.0
+    version: registry.npmjs.org/@types/react@19.3.0
+  '@types/react-dom':
+    specifier: ^19.3.0
+    version: registry.npmjs.org/@types/react-dom@19.3.0(@types/react@19.3.0)
+  '@vitejs/plugin-react':
+    specifier: ^5.2.0
+    version: registry.npmjs.org/@vitejs/plugin-react@5.2.0(vite@7.0.0)
+  fflate:
+    specifier: ^0.8.3
+    version: registry.npmjs.org/fflate@0.8.3
+  jsdom:
+    specifier: ^31.0.1
+    version: registry.npmjs.org/jsdom@31.0.1
+  react:
+    specifier: ^19.3.1
+    version: registry.npmjs.org/react@19.3.1
+  react-dom:
+    specifier: ^19.3.1
+    version: registry.npmjs.org/react-dom@19.3.1(react@19.3.1)
+  typescript:
+    specifier: ^5.9.0
+    version: registry.npmjs.org/typescript@5.9.2
+  vite:
+    specifier: ^7.0.0
+    version: registry.npmjs.org/vite@7.0.0(@types/node@22.15.0)
+  vitest:
+    specifier: ^3.2.0
+    version: registry.npmjs.org/vitest@3.2.0(@types/node@22.15.0)(jsdom@31.0.1)
+
+packages:
+
+  registry.npmjs.org/@adobe/css-tools@4.5.0:
+    resolution: {integrity: sha512-6OzddxPio9UiWTCemp4N8cYLV2ZN1ncRnV1cVGtve7dhPOtRkleRyx32GQCYSwDYgaHU3USMm84tNsvKzRCa1Q==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@adobe/css-tools/-/css-tools-4.5.0.tgz}
+    name: '@adobe/css-tools'
+    version: 4.5.0
+    dev: true
+
+  registry.npmjs.org/@babel/code-frame@7.29.7:
+    resolution: {integrity: sha512-Aup7aUOfpbAUg2ROOJN6Iw5f9DMBlzu0mIkm/malLQFN/YQgO48wCj0Kxa3sEHJvPVFg7siR+qRInwXd2qhQKw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@babel/code-frame/-/code-frame-7.29.7.tgz}
+    name: '@babel/code-frame'
+    version: 7.29.7
+    engines: {node: '>=6.9.0'}
+    dependencies:
+      '@babel/helper-validator-identifier': registry.npmjs.org/@babel/helper-validator-identifier@7.29.7
+      js-tokens: registry.npmjs.org/js-tokens@4.0.0
+      picocolors: registry.npmjs.org/picocolors@1.1.1
+    dev: true
+
+  registry.npmjs.org/@babel/compat-data@7.29.7:
+    resolution: {integrity: sha512-locTkQyKvwIEgBzVrn8693ebc97F2U8ZHjbXwDXJ5Fn2TCpNwTlKcaKLkdHop5c/icOFE7qt7Q9JC5hnKNa6Gg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@babel/compat-data/-/compat-data-7.29.7.tgz}
+    name: '@babel/compat-data'
+    version: 7.29.7
+    engines: {node: '>=6.9.0'}
+    dev: true
+
+  registry.npmjs.org/@babel/core@7.29.13:
+    resolution: {integrity: sha512-j1nvOQCZYSgp7HLmisnCXFTpVvFODiijQ9QHkORfGKWH6YDtskTEeCJS7eV545GZ9UBzrq0e2xsOd5QQ5PjIqw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@babel/core/-/core-7.29.13.tgz}
+    name: '@babel/core'
+    version: 7.29.13
+    engines: {node: '>=6.9.0'}
+    dependencies:
+      '@babel/code-frame': registry.npmjs.org/@babel/code-frame@7.29.7
+      '@babel/generator': registry.npmjs.org/@babel/generator@7.29.15
+      '@babel/helper-compilation-targets': registry.npmjs.org/@babel/helper-compilation-targets@7.29.13
+      '@babel/helper-module-transforms': registry.npmjs.org/@babel/helper-module-transforms@7.29.14(@babel/core@7.29.13)
+      '@babel/helpers': registry.npmjs.org/@babel/helpers@7.29.15
+      '@babel/parser': registry.npmjs.org/@babel/parser@7.29.15
+      '@babel/template': registry.npmjs.org/@babel/template@7.29.7
+      '@babel/traverse': registry.npmjs.org/@babel/traverse@7.29.15
+      '@babel/types': registry.npmjs.org/@babel/types@7.29.15
+      '@jridgewell/remapping': registry.npmjs.org/@jridgewell/remapping@2.3.5
+      convert-source-map: registry.npmjs.org/convert-source-map@2.0.0
+      debug: registry.npmjs.org/debug@4.4.3
+      gensync: registry.npmjs.org/gensync@1.0.0-beta.2
+      json5: registry.npmjs.org/json5@2.2.3
+      semver: registry.npmjs.org/semver@6.3.2
+    transitivePeerDependencies:
+      - supports-color
+    dev: true
+
+  registry.npmjs.org/@babel/generator@7.29.15:
+    resolution: {integrity: sha512-gNWJUX0FlevflramOkaInywOMhU1lkln38gAC7TFZv2tsWbLYbN/2WZFGcq8zbX0Z55e4vGa27IB/NaeZoauWQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@babel/generator/-/generator-7.29.15.tgz}
+    name: '@babel/generator'
+    version: 7.29.15
+    engines: {node: '>=6.9.0'}
+    dependencies:
+      '@babel/parser': registry.npmjs.org/@babel/parser@7.29.15
+      '@babel/types': registry.npmjs.org/@babel/types@7.29.15
+      '@jridgewell/gen-mapping': registry.npmjs.org/@jridgewell/gen-mapping@0.3.13
+      '@jridgewell/trace-mapping': registry.npmjs.org/@jridgewell/trace-mapping@0.3.31
+      jsesc: registry.npmjs.org/jsesc@3.1.0
+    dev: true
+
+  registry.npmjs.org/@babel/helper-compilation-targets@7.29.13:
+    resolution: {integrity: sha512-8WxJ4/Vmes3ghacj8VOJy3NW8eyHiFY/4thU/LSBuBE470+igjR/j1ZTNn8fV5VdNrLx6iXUwig526UdOvfP0w==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@babel/helper-compilation-targets/-/helper-compilation-targets-7.29.13.tgz}
+    name: '@babel/helper-compilation-targets'
+    version: 7.29.13
+    engines: {node: '>=6.9.0'}
+    dependencies:
+      '@babel/compat-data': registry.npmjs.org/@babel/compat-data@7.29.7
+      '@babel/helper-validator-option': registry.npmjs.org/@babel/helper-validator-option@7.29.7
+      browserslist: registry.npmjs.org/browserslist@4.29.6
+      lru-cache: registry.npmjs.org/lru-cache@5.1.1
+      semver: registry.npmjs.org/semver@6.3.2
+    dev: true
+
+  registry.npmjs.org/@babel/helper-globals@7.29.7:
+    resolution: {integrity: sha512-3nQVUAtvkKH9zahfWgw96Jc/uFOmjACE1kQz82E2lqWmHBgjzbNlsC22nuQTfahmWeQtTq5nQ/4Nnd2A1wj4zA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@babel/helper-globals/-/helper-globals-7.29.7.tgz}
+    name: '@babel/helper-globals'
+    version: 7.29.7
+    engines: {node: '>=6.9.0'}
+    dev: true
+
+  registry.npmjs.org/@babel/helper-module-imports@7.29.7:
+    resolution: {integrity: sha512-ejHwrQQYcm9xnTivShn2IDOlIzInN34AXskvq9QicvCtEzq1Vzclu/tKF8Jq1Cg8JG2GL6/EmjgsCT7lXepE3g==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@babel/helper-module-imports/-/helper-module-imports-7.29.7.tgz}
+    name: '@babel/helper-module-imports'
+    version: 7.29.7
+    engines: {node: '>=6.9.0'}
+    dependencies:
+      '@babel/traverse': registry.npmjs.org/@babel/traverse@7.29.15
+      '@babel/types': registry.npmjs.org/@babel/types@7.29.15
+    transitivePeerDependencies:
+      - supports-color
+    dev: true
+
+  registry.npmjs.org/@babel/helper-module-transforms@7.29.14(@babel/core@7.29.13):
+    resolution: {integrity: sha512-2XDvQVd9JESaOgGc4jT2/jquTAO7ppA5noTZQqH+MmZ89yjCzScLwtCPbWtkPZylL+TLWR49IwWmk+QkRR4GsA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@babel/helper-module-transforms/-/helper-module-transforms-7.29.14.tgz}
+    id: registry.npmjs.org/@babel/helper-module-transforms/7.29.14
+    name: '@babel/helper-module-transforms'
+    version: 7.29.14
+    engines: {node: '>=6.9.0'}
+    peerDependencies:
+      '@babel/core': ^7.0.0
+    dependencies:
+      '@babel/core': registry.npmjs.org/@babel/core@7.29.13
+      '@babel/helper-module-imports': registry.npmjs.org/@babel/helper-module-imports@7.29.7
+      '@babel/helper-validator-identifier': registry.npmjs.org/@babel/helper-validator-identifier@7.29.7
+      '@babel/traverse': registry.npmjs.org/@babel/traverse@7.29.15
+    transitivePeerDependencies:
+      - supports-color
+    dev: true
+
+  registry.npmjs.org/@babel/helper-plugin-utils@7.29.7:
+    resolution: {integrity: sha512-G7sHYigPY17oO5SYWnfD/0MTBwVR781S/JI643e/JhUYgVgWE/61SoW3NH9KWUKyKq5LVh3npif99Wkt6j86Jw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@babel/helper-plugin-utils/-/helper-plugin-utils-7.29.7.tgz}
+    name: '@babel/helper-plugin-utils'
+    version: 7.29.7
+    engines: {node: '>=6.9.0'}
+    dev: true
+
+  registry.npmjs.org/@babel/helper-string-parser@7.29.15:
+    resolution: {integrity: sha512-C2FuapQ2Kh1OnVHAoLi5rD3GBJ8COb9Q609T6HEpLqaBAo560PDP5OxBE5dCI/h951MBO/+bCUYU5SZ+8ZlV+w==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@babel/helper-string-parser/-/helper-string-parser-7.29.15.tgz}
+    name: '@babel/helper-string-parser'
+    version: 7.29.15
+    engines: {node: '>=6.9.0'}
+    dev: true
+
+  registry.npmjs.org/@babel/helper-validator-identifier@7.29.7:
+    resolution: {integrity: sha512-qehxGkRj55h/ff8EMaJ+cYhyaKlHIxqYDn682wQD7RNp9UujOQsHog2uS0r2vzr4pW+sXf90NeeayjcNaX3fFg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@babel/helper-validator-identifier/-/helper-validator-identifier-7.29.7.tgz}
+    name: '@babel/helper-validator-identifier'
+    version: 7.29.7
+    engines: {node: '>=6.9.0'}
+    dev: true
+
+  registry.npmjs.org/@babel/helper-validator-option@7.29.7:
+    resolution: {integrity: sha512-N9ZErrD+yW5geCDtBqnOoxmR8+tNKiGuxKlDpuJxfsqpa2dFcexaziGAE/qoHLiDDreVNMupxGmSoNlyvsA3gw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@babel/helper-validator-option/-/helper-validator-option-7.29.7.tgz}
+    name: '@babel/helper-validator-option'
+    version: 7.29.7
+    engines: {node: '>=6.9.0'}
+    dev: true
+
+  registry.npmjs.org/@babel/helpers@7.29.15:
+    resolution: {integrity: sha512-l+ezV2czw3t2d2ELq+3CwPL4WLKK5O8IywBXb9/gpmbCOVZFmRYJPmHVqSCv2k+8iKbE30Zf54siOoIZ52XOxA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@babel/helpers/-/helpers-7.29.15.tgz}
+    name: '@babel/helpers'
+    version: 7.29.15
+    engines: {node: '>=6.9.0'}
+    dependencies:
+      '@babel/template': registry.npmjs.org/@babel/template@7.29.7
+      '@babel/types': registry.npmjs.org/@babel/types@7.29.15
+    dev: true
+
+  registry.npmjs.org/@babel/parser@7.29.15:
+    resolution: {integrity: sha512-RpKWyisHoP81twtSCgmE02iU0RnPcq1DN5bBEbpUePrjA9Q3wXhufnCJrrayPpoZieqFh3zyZQqwtSK0gGccRA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@babel/parser/-/parser-7.29.15.tgz}
+    name: '@babel/parser'
+    version: 7.29.15
+    engines: {node: '>=6.0.0'}
+    hasBin: true
+    dependencies:
+      '@babel/types': registry.npmjs.org/@babel/types@7.29.15
+    dev: true
+
+  registry.npmjs.org/@babel/plugin-transform-react-jsx-self@7.29.7(@babel/core@7.29.13):
+    resolution: {integrity: sha512-TL0hMc9xzy86VD31nUiwzd5otRAcyEPcsegCxolO0PvcXuH1v0kECe/UIznYFihpkvU5wg/jk4v0TTEFfm53fw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@babel/plugin-transform-react-jsx-self/-/plugin-transform-react-jsx-self-7.29.7.tgz}
+    id: registry.npmjs.org/@babel/plugin-transform-react-jsx-self/7.29.7
+    name: '@babel/plugin-transform-react-jsx-self'
+    version: 7.29.7
+    engines: {node: '>=6.9.0'}
+    peerDependencies:
+      '@babel/core': ^7.0.0-0
+    dependencies:
+      '@babel/core': registry.npmjs.org/@babel/core@7.29.13
+      '@babel/helper-plugin-utils': registry.npmjs.org/@babel/helper-plugin-utils@7.29.7
+    dev: true
+
+  registry.npmjs.org/@babel/plugin-transform-react-jsx-source@7.29.7(@babel/core@7.29.13):
+    resolution: {integrity: sha512-06IyK09H3wi4cGbhDBwp5gUGo0IKtnYa8tyTiephirPCK6fbobVGiXMMI5zLQ4aKEYP3wZ3ArU44o+8KMrSG/Q==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@babel/plugin-transform-react-jsx-source/-/plugin-transform-react-jsx-source-7.29.7.tgz}
+    id: registry.npmjs.org/@babel/plugin-transform-react-jsx-source/7.29.7
+    name: '@babel/plugin-transform-react-jsx-source'
+    version: 7.29.7
+    engines: {node: '>=6.9.0'}
+    peerDependencies:
+      '@babel/core': ^7.0.0-0
+    dependencies:
+      '@babel/core': registry.npmjs.org/@babel/core@7.29.13
+      '@babel/helper-plugin-utils': registry.npmjs.org/@babel/helper-plugin-utils@7.29.7
+    dev: true
+
+  registry.npmjs.org/@babel/runtime@7.29.15:
+    resolution: {integrity: sha512-304gsbbGVmQc+cNGHzwHBlqepYdWLKj3VXCQBGt/EGcV7PUPfKI7kAUNW1FZEOCwlQiLvQjg1JEaAlRQ616h+Q==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@babel/runtime/-/runtime-7.29.15.tgz}
+    name: '@babel/runtime'
+    version: 7.29.15
+    engines: {node: '>=6.9.0'}
+    dev: true
+
+  registry.npmjs.org/@babel/template@7.29.7:
+    resolution: {integrity: sha512-puq+Gf35oI24FeN11LkoUQFqv9uwNeWpxXZi/Ji3rRIoKAzKnxRaZ+Gkj0vKS9ZCiTESfng1N9LyOyXvo+m+Gg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@babel/template/-/template-7.29.7.tgz}
+    name: '@babel/template'
+    version: 7.29.7
+    engines: {node: '>=6.9.0'}
+    dependencies:
+      '@babel/code-frame': registry.npmjs.org/@babel/code-frame@7.29.7
+      '@babel/parser': registry.npmjs.org/@babel/parser@7.29.15
+      '@babel/types': registry.npmjs.org/@babel/types@7.29.15
+    dev: true
+
+  registry.npmjs.org/@babel/traverse@7.29.15:
+    resolution: {integrity: sha512-ZfawBo2i8vvt+BTt37dWDKBPjUfm/H+bw+ltwsCRhW7gPtyNVwUXuNo54eO2Xo+P4VXpalPFfFISbBTRKC8SOQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@babel/traverse/-/traverse-7.29.15.tgz}
+    name: '@babel/traverse'
+    version: 7.29.15
+    engines: {node: '>=6.9.0'}
+    dependencies:
+      '@babel/code-frame': registry.npmjs.org/@babel/code-frame@7.29.7
+      '@babel/generator': registry.npmjs.org/@babel/generator@7.29.15
+      '@babel/helper-globals': registry.npmjs.org/@babel/helper-globals@7.29.7
+      '@babel/parser': registry.npmjs.org/@babel/parser@7.29.15
+      '@babel/template': registry.npmjs.org/@babel/template@7.29.7
+      '@babel/types': registry.npmjs.org/@babel/types@7.29.15
+      debug: registry.npmjs.org/debug@4.4.3
+    transitivePeerDependencies:
+      - supports-color
+    dev: true
+
+  registry.npmjs.org/@babel/types@7.29.15:
+    resolution: {integrity: sha512-/XKpKDakL//LZ66bq1XsZOswuqeI5MZqPLDu18o3XdkU1fNJ7bdPtzgnc4ZNS+bBGHV0FJG8jjb8SwcC3nNVQQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@babel/types/-/types-7.29.15.tgz}
+    name: '@babel/types'
+    version: 7.29.15
+    engines: {node: '>=6.9.0'}
+    dependencies:
+      '@babel/helper-string-parser': registry.npmjs.org/@babel/helper-string-parser@7.29.15
+      '@babel/helper-validator-identifier': registry.npmjs.org/@babel/helper-validator-identifier@7.29.7
+    dev: true
+
+  registry.npmjs.org/@electron-internal/extract-zip@1.0.8:
+    resolution: {integrity: sha512-8iajeLFbzNwM0m3AsQZSZgYREWglAImyGvvFSWU34FgMW8sHlzdwj9QKvv9dgN7jMP591EFUF/sLOC3Jl9YIjQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@electron-internal/extract-zip/-/extract-zip-1.0.8.tgz}
+    name: '@electron-internal/extract-zip'
+    version: 1.0.8
+    engines: {node: '>=22.12.0'}
+    dev: false
+
+  registry.npmjs.org/@electron/get@5.1.0:
+    resolution: {integrity: sha512-3kSBtG8ObcTVfXanm5vVJ6UnBLEVmVsRk1M+vGqCuMBV+XLCbJYuWQful+yIy0GQDsSlK0kHEriEHn7SPk4EnA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@electron/get/-/get-5.1.0.tgz}
+    name: '@electron/get'
+    version: 5.1.0
+    engines: {node: '>=22.12.0'}
+    dependencies:
+      debug: registry.npmjs.org/debug@4.4.3
+      env-paths: registry.npmjs.org/env-paths@3.0.0
+      graceful-fs: registry.npmjs.org/graceful-fs@4.2.12
+      progress: registry.npmjs.org/progress@2.0.3
+      semver: registry.npmjs.org/semver@7.8.6
+      sumchecker: registry.npmjs.org/sumchecker@3.0.1
+    optionalDependencies:
+      undici: registry.npmjs.org/undici@7.30.2
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  registry.npmjs.org/@esbuild/aix-ppc64@0.25.12:
+    resolution: {integrity: sha512-Hhmwd6CInZ3dwpuGTF8fJG6yoWmsToE+vYgD4nytZVxcu1ulHpUQRAB1UJ8+N1Am3Mz4+xOByoQoSZf4D+CpkA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@esbuild/aix-ppc64/-/aix-ppc64-0.25.12.tgz}
+    name: '@esbuild/aix-ppc64'
+    version: 0.25.12
+    engines: {node: '>=18'}
+    cpu: [ppc64]
+    os: [aix]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@esbuild/android-arm64@0.25.12:
+    resolution: {integrity: sha512-6AAmLG7zwD1Z159jCKPvAxZd4y/VTO0VkprYy+3N2FtJ8+BQWFXU+OxARIwA46c5tdD9SsKGZ/1ocqBS/gAKHg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@esbuild/android-arm64/-/android-arm64-0.25.12.tgz}
+    name: '@esbuild/android-arm64'
+    version: 0.25.12
+    engines: {node: '>=18'}
+    cpu: [arm64]
+    os: [android]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@esbuild/android-arm@0.25.12:
+    resolution: {integrity: sha512-VJ+sKvNA/GE7Ccacc9Cha7bpS8nyzVv0jdVgwNDaR4gDMC/2TTRc33Ip8qrNYUcpkOHUT5OZ0bUcNNVZQ9RLlg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@esbuild/android-arm/-/android-arm-0.25.12.tgz}
+    name: '@esbuild/android-arm'
+    version: 0.25.12
+    engines: {node: '>=18'}
+    cpu: [arm]
+    os: [android]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@esbuild/android-x64@0.25.12:
+    resolution: {integrity: sha512-5jbb+2hhDHx5phYR2By8GTWEzn6I9UqR11Kwf22iKbNpYrsmRB18aX/9ivc5cabcUiAT/wM+YIZ6SG9QO6a8kg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@esbuild/android-x64/-/android-x64-0.25.12.tgz}
+    name: '@esbuild/android-x64'
+    version: 0.25.12
+    engines: {node: '>=18'}
+    cpu: [x64]
+    os: [android]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@esbuild/darwin-arm64@0.25.12:
+    resolution: {integrity: sha512-N3zl+lxHCifgIlcMUP5016ESkeQjLj/959RxxNYIthIg+CQHInujFuXeWbWMgnTo4cp5XVHqFPmpyu9J65C1Yg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@esbuild/darwin-arm64/-/darwin-arm64-0.25.12.tgz}
+    name: '@esbuild/darwin-arm64'
+    version: 0.25.12
+    engines: {node: '>=18'}
+    cpu: [arm64]
+    os: [darwin]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@esbuild/darwin-x64@0.25.12:
+    resolution: {integrity: sha512-HQ9ka4Kx21qHXwtlTUVbKJOAnmG1ipXhdWTmNXiPzPfWKpXqASVcWdnf2bnL73wgjNrFXAa3yYvBSd9pzfEIpA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@esbuild/darwin-x64/-/darwin-x64-0.25.12.tgz}
+    name: '@esbuild/darwin-x64'
+    version: 0.25.12
+    engines: {node: '>=18'}
+    cpu: [x64]
+    os: [darwin]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@esbuild/freebsd-arm64@0.25.12:
+    resolution: {integrity: sha512-gA0Bx759+7Jve03K1S0vkOu5Lg/85dou3EseOGUes8flVOGxbhDDh/iZaoek11Y8mtyKPGF3vP8XhnkDEAmzeg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@esbuild/freebsd-arm64/-/freebsd-arm64-0.25.12.tgz}
+    name: '@esbuild/freebsd-arm64'
+    version: 0.25.12
+    engines: {node: '>=18'}
+    cpu: [arm64]
+    os: [freebsd]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@esbuild/freebsd-x64@0.25.12:
+    resolution: {integrity: sha512-TGbO26Yw2xsHzxtbVFGEXBFH0FRAP7gtcPE7P5yP7wGy7cXK2oO7RyOhL5NLiqTlBh47XhmIUXuGciXEqYFfBQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@esbuild/freebsd-x64/-/freebsd-x64-0.25.12.tgz}
+    name: '@esbuild/freebsd-x64'
+    version: 0.25.12
+    engines: {node: '>=18'}
+    cpu: [x64]
+    os: [freebsd]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@esbuild/linux-arm64@0.25.12:
+    resolution: {integrity: sha512-8bwX7a8FghIgrupcxb4aUmYDLp8pX06rGh5HqDT7bB+8Rdells6mHvrFHHW2JAOPZUbnjUpKTLg6ECyzvas2AQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@esbuild/linux-arm64/-/linux-arm64-0.25.12.tgz}
+    name: '@esbuild/linux-arm64'
+    version: 0.25.12
+    engines: {node: '>=18'}
+    cpu: [arm64]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@esbuild/linux-arm@0.25.12:
+    resolution: {integrity: sha512-lPDGyC1JPDou8kGcywY0YILzWlhhnRjdof3UlcoqYmS9El818LLfJJc3PXXgZHrHCAKs/Z2SeZtDJr5MrkxtOw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@esbuild/linux-arm/-/linux-arm-0.25.12.tgz}
+    name: '@esbuild/linux-arm'
+    version: 0.25.12
+    engines: {node: '>=18'}
+    cpu: [arm]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@esbuild/linux-ia32@0.25.12:
+    resolution: {integrity: sha512-0y9KrdVnbMM2/vG8KfU0byhUN+EFCny9+8g202gYqSSVMonbsCfLjUO+rCci7pM0WBEtz+oK/PIwHkzxkyharA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@esbuild/linux-ia32/-/linux-ia32-0.25.12.tgz}
+    name: '@esbuild/linux-ia32'
+    version: 0.25.12
+    engines: {node: '>=18'}
+    cpu: [ia32]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@esbuild/linux-loong64@0.25.12:
+    resolution: {integrity: sha512-h///Lr5a9rib/v1GGqXVGzjL4TMvVTv+s1DPoxQdz7l/AYv6LDSxdIwzxkrPW438oUXiDtwM10o9PmwS/6Z0Ng==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@esbuild/linux-loong64/-/linux-loong64-0.25.12.tgz}
+    name: '@esbuild/linux-loong64'
+    version: 0.25.12
+    engines: {node: '>=18'}
+    cpu: [loong64]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@esbuild/linux-mips64el@0.25.12:
+    resolution: {integrity: sha512-iyRrM1Pzy9GFMDLsXn1iHUm18nhKnNMWscjmp4+hpafcZjrr2WbT//d20xaGljXDBYHqRcl8HnxbX6uaA/eGVw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@esbuild/linux-mips64el/-/linux-mips64el-0.25.12.tgz}
+    name: '@esbuild/linux-mips64el'
+    version: 0.25.12
+    engines: {node: '>=18'}
+    cpu: [mips64el]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@esbuild/linux-ppc64@0.25.12:
+    resolution: {integrity: sha512-9meM/lRXxMi5PSUqEXRCtVjEZBGwB7P/D4yT8UG/mwIdze2aV4Vo6U5gD3+RsoHXKkHCfSxZKzmDssVlRj1QQA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@esbuild/linux-ppc64/-/linux-ppc64-0.25.12.tgz}
+    name: '@esbuild/linux-ppc64'
+    version: 0.25.12
+    engines: {node: '>=18'}
+    cpu: [ppc64]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@esbuild/linux-riscv64@0.25.12:
+    resolution: {integrity: sha512-Zr7KR4hgKUpWAwb1f3o5ygT04MzqVrGEGXGLnj15YQDJErYu/BGg+wmFlIDOdJp0PmB0lLvxFIOXZgFRrdjR0w==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@esbuild/linux-riscv64/-/linux-riscv64-0.25.12.tgz}
+    name: '@esbuild/linux-riscv64'
+    version: 0.25.12
+    engines: {node: '>=18'}
+    cpu: [riscv64]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@esbuild/linux-s390x@0.25.12:
+    resolution: {integrity: sha512-MsKncOcgTNvdtiISc/jZs/Zf8d0cl/t3gYWX8J9ubBnVOwlk65UIEEvgBORTiljloIWnBzLs4qhzPkJcitIzIg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@esbuild/linux-s390x/-/linux-s390x-0.25.12.tgz}
+    name: '@esbuild/linux-s390x'
+    version: 0.25.12
+    engines: {node: '>=18'}
+    cpu: [s390x]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@esbuild/linux-x64@0.25.12:
+    resolution: {integrity: sha512-uqZMTLr/zR/ed4jIGnwSLkaHmPjOjJvnm6TVVitAa08SLS9Z0VM8wIRx7gWbJB5/J54YuIMInDquWyYvQLZkgw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@esbuild/linux-x64/-/linux-x64-0.25.12.tgz}
+    name: '@esbuild/linux-x64'
+    version: 0.25.12
+    engines: {node: '>=18'}
+    cpu: [x64]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@esbuild/netbsd-arm64@0.25.12:
+    resolution: {integrity: sha512-xXwcTq4GhRM7J9A8Gv5boanHhRa/Q9KLVmcyXHCTaM4wKfIpWkdXiMog/KsnxzJ0A1+nD+zoecuzqPmCRyBGjg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@esbuild/netbsd-arm64/-/netbsd-arm64-0.25.12.tgz}
+    name: '@esbuild/netbsd-arm64'
+    version: 0.25.12
+    engines: {node: '>=18'}
+    cpu: [arm64]
+    os: [netbsd]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@esbuild/netbsd-x64@0.25.12:
+    resolution: {integrity: sha512-Ld5pTlzPy3YwGec4OuHh1aCVCRvOXdH8DgRjfDy/oumVovmuSzWfnSJg+VtakB9Cm0gxNO9BzWkj6mtO1FMXkQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@esbuild/netbsd-x64/-/netbsd-x64-0.25.12.tgz}
+    name: '@esbuild/netbsd-x64'
+    version: 0.25.12
+    engines: {node: '>=18'}
+    cpu: [x64]
+    os: [netbsd]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@esbuild/openbsd-arm64@0.25.12:
+    resolution: {integrity: sha512-fF96T6KsBo/pkQI950FARU9apGNTSlZGsv1jZBAlcLL1MLjLNIWPBkj5NlSz8aAzYKg+eNqknrUJ24QBybeR5A==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@esbuild/openbsd-arm64/-/openbsd-arm64-0.25.12.tgz}
+    name: '@esbuild/openbsd-arm64'
+    version: 0.25.12
+    engines: {node: '>=18'}
+    cpu: [arm64]
+    os: [openbsd]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@esbuild/openbsd-x64@0.25.12:
+    resolution: {integrity: sha512-MZyXUkZHjQxUvzK7rN8DJ3SRmrVrke8ZyRusHlP+kuwqTcfWLyqMOE3sScPPyeIXN/mDJIfGXvcMqCgYKekoQw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@esbuild/openbsd-x64/-/openbsd-x64-0.25.12.tgz}
+    name: '@esbuild/openbsd-x64'
+    version: 0.25.12
+    engines: {node: '>=18'}
+    cpu: [x64]
+    os: [openbsd]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@esbuild/openharmony-arm64@0.25.12:
+    resolution: {integrity: sha512-rm0YWsqUSRrjncSXGA7Zv78Nbnw4XL6/dzr20cyrQf7ZmRcsovpcRBdhD43Nuk3y7XIoW2OxMVvwuRvk9XdASg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@esbuild/openharmony-arm64/-/openharmony-arm64-0.25.12.tgz}
+    name: '@esbuild/openharmony-arm64'
+    version: 0.25.12
+    engines: {node: '>=18'}
+    cpu: [arm64]
+    os: [openharmony]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@esbuild/sunos-x64@0.25.12:
+    resolution: {integrity: sha512-3wGSCDyuTHQUzt0nV7bocDy72r2lI33QL3gkDNGkod22EsYl04sMf0qLb8luNKTOmgF/eDEDP5BFNwoBKH441w==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@esbuild/sunos-x64/-/sunos-x64-0.25.12.tgz}
+    name: '@esbuild/sunos-x64'
+    version: 0.25.12
+    engines: {node: '>=18'}
+    cpu: [x64]
+    os: [sunos]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@esbuild/win32-arm64@0.25.12:
+    resolution: {integrity: sha512-rMmLrur64A7+DKlnSuwqUdRKyd3UE7oPJZmnljqEptesKM8wx9J8gx5u0+9Pq0fQQW8vqeKebwNXdfOyP+8Bsg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@esbuild/win32-arm64/-/win32-arm64-0.25.12.tgz}
+    name: '@esbuild/win32-arm64'
+    version: 0.25.12
+    engines: {node: '>=18'}
+    cpu: [arm64]
+    os: [win32]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@esbuild/win32-ia32@0.25.12:
+    resolution: {integrity: sha512-HkqnmmBoCbCwxUKKNPBixiWDGCpQGVsrQfJoVGYLPT41XWF8lHuE5N6WhVia2n4o5QK5M4tYr21827fNhi4byQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@esbuild/win32-ia32/-/win32-ia32-0.25.12.tgz}
+    name: '@esbuild/win32-ia32'
+    version: 0.25.12
+    engines: {node: '>=18'}
+    cpu: [ia32]
+    os: [win32]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@esbuild/win32-x64@0.25.12:
+    resolution: {integrity: sha512-alJC0uCZpTFrSL0CCDjcgleBXPnCrEAhTBILpeAp7M/OFgoqtAetfBzX0xM00MUsVVPpVjlPuMbREqnZCXaTnA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@esbuild/win32-x64/-/win32-x64-0.25.12.tgz}
+    name: '@esbuild/win32-x64'
+    version: 0.25.12
+    engines: {node: '>=18'}
+    cpu: [x64]
+    os: [win32]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@exodus/bytes@1.16.0:
+    resolution: {integrity: sha512-IcpW84uEn3N7ETtNZMlxKhfl6Pec8rUNGOTBtWbK1FKhJxIFAptZyVrvVRVBimAJxJCgc3PxepxkdWWG4DVzfA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@exodus/bytes/-/bytes-1.16.0.tgz}
+    name: '@exodus/bytes'
+    version: 1.16.0
+    engines: {node: ^20.19.0 || ^22.12.0 || >=24.0.0}
+    peerDependencies:
+      '@noble/hashes': ^1.8.0 || ^2.0.0
+    peerDependenciesMeta:
+      '@noble/hashes':
+        optional: true
+    dev: true
+
+  registry.npmjs.org/@jridgewell/gen-mapping@0.3.13:
+    resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@jridgewell/gen-mapping/-/gen-mapping-0.3.13.tgz}
+    name: '@jridgewell/gen-mapping'
+    version: 0.3.13
+    dependencies:
+      '@jridgewell/sourcemap-codec': registry.npmjs.org/@jridgewell/sourcemap-codec@1.6.0
+      '@jridgewell/trace-mapping': registry.npmjs.org/@jridgewell/trace-mapping@0.3.31
+    dev: true
+
+  registry.npmjs.org/@jridgewell/remapping@2.3.5:
+    resolution: {integrity: sha512-LI9u/+laYG4Ds1TDKSJW2YPrIlcVYOwi2fUC6xB43lueCjgxV4lffOCZCtYFiH6TNOX+tQKXx97T4IKHbhyHEQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@jridgewell/remapping/-/remapping-2.3.5.tgz}
+    name: '@jridgewell/remapping'
+    version: 2.3.5
+    dependencies:
+      '@jridgewell/gen-mapping': registry.npmjs.org/@jridgewell/gen-mapping@0.3.13
+      '@jridgewell/trace-mapping': registry.npmjs.org/@jridgewell/trace-mapping@0.3.31
+    dev: true
+
+  registry.npmjs.org/@jridgewell/resolve-uri@3.1.3:
+    resolution: {integrity: sha512-lhTtjtoEArWBjismtfS761S9Hlyn+nIZqOZVYoZ1Xn82PMNMVnk+jj/NhC4fAXGTs7ydONcJiR5vyQBTMDu27g==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@jridgewell/resolve-uri/-/resolve-uri-3.1.3.tgz}
+    name: '@jridgewell/resolve-uri'
+    version: 3.1.3
+    engines: {node: '>=6.0.0'}
+    dev: true
+
+  registry.npmjs.org/@jridgewell/sourcemap-codec@1.6.0:
+    resolution: {integrity: sha512-T7jf+5zgsZHwNJ4lvQ7/aezbyk0nNX+zJVWpmHA7VYsEx7a7qr5Rg5IbtJFqkgze5Y2sruq1RUY8Q837Od7iFw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.6.0.tgz}
+    name: '@jridgewell/sourcemap-codec'
+    version: 1.6.0
+    dev: true
+
+  registry.npmjs.org/@jridgewell/trace-mapping@0.3.31:
+    resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@jridgewell/trace-mapping/-/trace-mapping-0.3.31.tgz}
+    name: '@jridgewell/trace-mapping'
+    version: 0.3.31
+    dependencies:
+      '@jridgewell/resolve-uri': registry.npmjs.org/@jridgewell/resolve-uri@3.1.3
+      '@jridgewell/sourcemap-codec': registry.npmjs.org/@jridgewell/sourcemap-codec@1.6.0
+    dev: true
+
+  registry.npmjs.org/@playwright/test@1.56.0:
+    resolution: {integrity: sha512-Tzh95Twig7hUwwNe381/K3PggZBZblKUe2wv25oIpzWLr6Z0m4KgV1ZVIjnR6GM9ANEqjZD7XsZEa6JL/7YEgg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@playwright/test/-/test-1.56.0.tgz}
+    name: '@playwright/test'
+    version: 1.56.0
+    engines: {node: '>=18'}
+    hasBin: true
+    dependencies:
+      playwright: registry.npmjs.org/playwright@1.56.0
+    dev: true
+
+  registry.npmjs.org/@rolldown/pluginutils@1.0.0-rc.3:
+    resolution: {integrity: sha512-eybk3TjzzzV97Dlj5c+XrBFW57eTNhzod66y9HrBlzJ6NsCrWCp/2kaPS3K9wJmurBC0Tdw4yPjXKZqlznim3Q==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@rolldown/pluginutils/-/pluginutils-1.0.0-rc.3.tgz}
+    name: '@rolldown/pluginutils'
+    version: 1.0.0-rc.3
+    dev: true
+
+  registry.npmjs.org/@rollup/rollup-android-arm-eabi@4.68.7:
+    resolution: {integrity: sha512-ZL7MgOeMUiBum1bjzzyBotE3DuHVz+UUxcDVlLL7gpdhDM4RpjG4bZOIly7ensIcXw9jhWl7HTIIQ9KsgjykGQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@rollup/rollup-android-arm-eabi/-/rollup-android-arm-eabi-4.68.7.tgz}
+    name: '@rollup/rollup-android-arm-eabi'
+    version: 4.68.7
+    cpu: [arm]
+    os: [android]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@rollup/rollup-android-arm64@4.68.7:
+    resolution: {integrity: sha512-cKZ2Hz/xt5DLY/vdUmMXEn3gnjLgwdeB/npHagbdTljLvBE6b/xKcPCcRWTiT0pHeVf8akl5Cb9K7ylRxbtHng==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@rollup/rollup-android-arm64/-/rollup-android-arm64-4.68.7.tgz}
+    name: '@rollup/rollup-android-arm64'
+    version: 4.68.7
+    cpu: [arm64]
+    os: [android]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@rollup/rollup-android-x64@4.68.7:
+    resolution: {integrity: sha512-P9vs1uCC2drepKKuiXrhY+r7ry/jtDCrBS8SUCYm2Rr7rVTR9eFH6XVAmD9TdfYFlDgRe5r1eH8tLQVuz+l/VA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@rollup/rollup-android-x64/-/rollup-android-x64-4.68.7.tgz}
+    name: '@rollup/rollup-android-x64'
+    version: 4.68.7
+    cpu: [x64]
+    os: [android]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@rollup/rollup-darwin-arm64@4.68.7:
+    resolution: {integrity: sha512-Lgu2AV7jbOTNNhkQ/OurNm7Snqu1Ux/3y7k8q47fbpPa3q63aIzKKp1xFzax5KH4pcdUzbnX/riuFsxKflsF+g==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@rollup/rollup-darwin-arm64/-/rollup-darwin-arm64-4.68.7.tgz}
+    name: '@rollup/rollup-darwin-arm64'
+    version: 4.68.7
+    cpu: [arm64]
+    os: [darwin]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@rollup/rollup-darwin-x64@4.68.7:
+    resolution: {integrity: sha512-wKo6rOzla+/3rN8QBqTgcrsQMfyqwa3y14TvCTotLLib/ACWTxX1zWDTYze90s2RWtYiSfTlavHLmZv0Jsafrw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@rollup/rollup-darwin-x64/-/rollup-darwin-x64-4.68.7.tgz}
+    name: '@rollup/rollup-darwin-x64'
+    version: 4.68.7
+    cpu: [x64]
+    os: [darwin]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@rollup/rollup-freebsd-arm64@4.68.7:
+    resolution: {integrity: sha512-vAeCwbFyEu/vBt9O/uHCHJSvwtOpTSssnM/PoZgn8rmvAkS+9ixaUfJZ2IP3ltom+rvpuQQEIEqltPY7qhC9lQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@rollup/rollup-freebsd-arm64/-/rollup-freebsd-arm64-4.68.7.tgz}
+    name: '@rollup/rollup-freebsd-arm64'
+    version: 4.68.7
+    cpu: [arm64]
+    os: [freebsd]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@rollup/rollup-freebsd-x64@4.68.7:
+    resolution: {integrity: sha512-HvjSxOKI+6Si4ytmaoCEpjwDMrH/1s0uWeTAhdE5oXY8/RMI92hCePI/psZuJtY5EHWoT7MfyvTz0HBDZb1ZwQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@rollup/rollup-freebsd-x64/-/rollup-freebsd-x64-4.68.7.tgz}
+    name: '@rollup/rollup-freebsd-x64'
+    version: 4.68.7
+    cpu: [x64]
+    os: [freebsd]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@rollup/rollup-linux-arm-gnueabihf@4.68.7:
+    resolution: {integrity: sha512-nz/Eu1sag3w5gPiKLJhAbKa4D9hUUJpDc9XzKXxGNHZqwgT2AbuVS2e4k9CIoLQp5dPhSN9ntiEVuz2jTzu1Gg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@rollup/rollup-linux-arm-gnueabihf/-/rollup-linux-arm-gnueabihf-4.68.7.tgz}
+    name: '@rollup/rollup-linux-arm-gnueabihf'
+    version: 4.68.7
+    cpu: [arm]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@rollup/rollup-linux-arm-musleabihf@4.68.7:
+    resolution: {integrity: sha512-05CEv2G/kI261A1WQBZL8gx6xXULjPfVnTKAkfnV/0uqHeLo+dNEOeUzMaiK/HDGR0Z1Nn7KJjm/34bNbNcfTA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@rollup/rollup-linux-arm-musleabihf/-/rollup-linux-arm-musleabihf-4.68.7.tgz}
+    name: '@rollup/rollup-linux-arm-musleabihf'
+    version: 4.68.7
+    cpu: [arm]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@rollup/rollup-linux-arm64-gnu@4.68.7:
+    resolution: {integrity: sha512-wrqk3EkxQt98lTdiYhjcaWmFHwvKiSgHFi7XmPTSF4X8+uGUTBOAc0CaynEvpUhBgkPRbwASrYoU/5uJPF+LFA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@rollup/rollup-linux-arm64-gnu/-/rollup-linux-arm64-gnu-4.68.7.tgz}
+    name: '@rollup/rollup-linux-arm64-gnu'
+    version: 4.68.7
+    cpu: [arm64]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@rollup/rollup-linux-arm64-musl@4.68.7:
+    resolution: {integrity: sha512-DnuEUWvzeSxHxzu5lvrN+I/UzrcQkR/fQ4Bibetdp73Rf7aP0XgFpalSDuHmVWsCLETE+Lrl3GVOqIvFP7rcjw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@rollup/rollup-linux-arm64-musl/-/rollup-linux-arm64-musl-4.68.7.tgz}
+    name: '@rollup/rollup-linux-arm64-musl'
+    version: 4.68.7
+    cpu: [arm64]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@rollup/rollup-linux-loong64-gnu@4.68.7:
+    resolution: {integrity: sha512-n0sr2s+rzVw8ntRucOxGhWeJ9lEl9KxCRzF3RmnZLE/tRnfKiloLuK8UqWrKFqVigEAh0IkRkPz5LVaV9/ZfvA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@rollup/rollup-linux-loong64-gnu/-/rollup-linux-loong64-gnu-4.68.7.tgz}
+    name: '@rollup/rollup-linux-loong64-gnu'
+    version: 4.68.7
+    cpu: [loong64]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@rollup/rollup-linux-loong64-musl@4.68.7:
+    resolution: {integrity: sha512-qDVJyMCbh7ekjt1kM9CZsyCFZvv5UW1QTIx3YfJ/gh8LkqpoPNpl9dCeYeOa+bsDOGTWZiMG2riXuoFSRISimQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@rollup/rollup-linux-loong64-musl/-/rollup-linux-loong64-musl-4.68.7.tgz}
+    name: '@rollup/rollup-linux-loong64-musl'
+    version: 4.68.7
+    cpu: [loong64]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@rollup/rollup-linux-ppc64-gnu@4.68.7:
+    resolution: {integrity: sha512-GiIOHHIzgpMoR5DT1pA1b9qMk5i0Ngg2FRj4D6XFSBC8e/axHuIdB7K/OBozO2RtCVAMnH1rXcuJrGScg+bvzA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@rollup/rollup-linux-ppc64-gnu/-/rollup-linux-ppc64-gnu-4.68.7.tgz}
+    name: '@rollup/rollup-linux-ppc64-gnu'
+    version: 4.68.7
+    cpu: [ppc64]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@rollup/rollup-linux-ppc64-musl@4.68.7:
+    resolution: {integrity: sha512-B132V2fwDl7UGLhvK6s3Ay7eNQ4dmDSDgsBm/Wwbz+Wgnunz0le4R2wzDp6TL5ExMu3MC1auJIrVtk2gOyxbyw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@rollup/rollup-linux-ppc64-musl/-/rollup-linux-ppc64-musl-4.68.7.tgz}
+    name: '@rollup/rollup-linux-ppc64-musl'
+    version: 4.68.7
+    cpu: [ppc64]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@rollup/rollup-linux-riscv64-gnu@4.68.7:
+    resolution: {integrity: sha512-3NueHQilbssjxgJMx9hXBV+U5keb3CBzmW5WhoBG3iSLFcmz9U2FVoG4MUYpZoZ+KSNMQPN2AA79dTxlEF0VxQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@rollup/rollup-linux-riscv64-gnu/-/rollup-linux-riscv64-gnu-4.68.7.tgz}
+    name: '@rollup/rollup-linux-riscv64-gnu'
+    version: 4.68.7
+    cpu: [riscv64]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@rollup/rollup-linux-riscv64-musl@4.68.7:
+    resolution: {integrity: sha512-8XRwbf76oAF1zZzg6OT8EY3swvCptZnLmiqMgO5+STyhTZ9s7rXa+tY8jESZW9IDyKACcVBGqa/RACDaLzRVjQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@rollup/rollup-linux-riscv64-musl/-/rollup-linux-riscv64-musl-4.68.7.tgz}
+    name: '@rollup/rollup-linux-riscv64-musl'
+    version: 4.68.7
+    cpu: [riscv64]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@rollup/rollup-linux-s390x-gnu@4.68.7:
+    resolution: {integrity: sha512-pvqqfjNdxVLvmovH681K5cPIL9DXj5n1RROaa0vb9JrtHddiScLrkHPRKj5flTKHF1M7xvRy0SS2yTRIc2TO0Q==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@rollup/rollup-linux-s390x-gnu/-/rollup-linux-s390x-gnu-4.68.7.tgz}
+    name: '@rollup/rollup-linux-s390x-gnu'
+    version: 4.68.7
+    cpu: [s390x]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@rollup/rollup-linux-x64-gnu@4.68.7:
+    resolution: {integrity: sha512-rsTjTf5HAm6F4sI6uUfJf2pc+7AWBKxgc2RveGvwB2OvVa1GezSSCDD1rtXPuFhcg3itPv7iHgcZsq/RwWvJ4Q==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@rollup/rollup-linux-x64-gnu/-/rollup-linux-x64-gnu-4.68.7.tgz}
+    name: '@rollup/rollup-linux-x64-gnu'
+    version: 4.68.7
+    cpu: [x64]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@rollup/rollup-linux-x64-musl@4.68.7:
+    resolution: {integrity: sha512-VNLvsYMD5+zLCi5SohwDdL8PpicC9PnArLwyMJXXUcAduzrM3k9aZT9XiHw+mn5dOWr3UEyfyqJbOvxwJ2fCWQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@rollup/rollup-linux-x64-musl/-/rollup-linux-x64-musl-4.68.7.tgz}
+    name: '@rollup/rollup-linux-x64-musl'
+    version: 4.68.7
+    cpu: [x64]
+    os: [linux]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@rollup/rollup-openbsd-x64@4.68.7:
+    resolution: {integrity: sha512-7aOjdahkwiECWWOmjAemPd21yeQ18TW59DUiLWttzolMe5tDwHyBhlOfmxRUHOQnepTNkZ2Qwp1T6LxFZ5v7yQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@rollup/rollup-openbsd-x64/-/rollup-openbsd-x64-4.68.7.tgz}
+    name: '@rollup/rollup-openbsd-x64'
+    version: 4.68.7
+    cpu: [x64]
+    os: [openbsd]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@rollup/rollup-openharmony-arm64@4.68.7:
+    resolution: {integrity: sha512-BnNkTwE4FMCAoz3UYiJ6D6Y3pGozYIYZ2W+onH64uhiTI2iwD3KOaNSlkuHYfupZVemls3YTlvbPnuKwHsraiQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@rollup/rollup-openharmony-arm64/-/rollup-openharmony-arm64-4.68.7.tgz}
+    name: '@rollup/rollup-openharmony-arm64'
+    version: 4.68.7
+    cpu: [arm64]
+    os: [openharmony]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@rollup/rollup-win32-arm64-msvc@4.68.7:
+    resolution: {integrity: sha512-OH8tGWsJcRW6Vn0dmndyWJGdQa46bH2/2/PVfleBGUWuBd5/HVkIvw2UslgBwUZdtV78bJaoCNBmYI5+bcTJ4A==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@rollup/rollup-win32-arm64-msvc/-/rollup-win32-arm64-msvc-4.68.7.tgz}
+    name: '@rollup/rollup-win32-arm64-msvc'
+    version: 4.68.7
+    cpu: [arm64]
+    os: [win32]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@rollup/rollup-win32-ia32-msvc@4.68.7:
+    resolution: {integrity: sha512-SpYx5X9+2JOF3hXe1cRaiFn562h4AMJhfgxkyHyiuh9dJ7PanPm7FTp8GJReSbS9N+TfjRiBbKacVk1g35kKxg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@rollup/rollup-win32-ia32-msvc/-/rollup-win32-ia32-msvc-4.68.7.tgz}
+    name: '@rollup/rollup-win32-ia32-msvc'
+    version: 4.68.7
+    cpu: [ia32]
+    os: [win32]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@rollup/rollup-win32-x64-gnu@4.68.7:
+    resolution: {integrity: sha512-0ncKtQ55fqElV9Sk4cZ/4tiXVGlWxaH5PvDOlx1Sx8GuHIpSWgYrTcyrO51JnVFfy7LvAJiffkEg63ZHKwTMag==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@rollup/rollup-win32-x64-gnu/-/rollup-win32-x64-gnu-4.68.7.tgz}
+    name: '@rollup/rollup-win32-x64-gnu'
+    version: 4.68.7
+    cpu: [x64]
+    os: [win32]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@rollup/rollup-win32-x64-msvc@4.68.7:
+    resolution: {integrity: sha512-XY9DYHO5UxxVR8G6AErXDlccQmDpvGTLgKHFpvkgsyjwG/PrQuInRjQQfpEzBRuT+bhBtwfS8yDe9sPhVcq/9A==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.68.7.tgz}
+    name: '@rollup/rollup-win32-x64-msvc'
+    version: 4.68.7
+    cpu: [x64]
+    os: [win32]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/@testing-library/dom@10.4.2:
+    resolution: {integrity: sha512-yzr2S9HyAIdhz2/6qHgbs665Q7PKVcDF05vsOlHPxG1mo36gKVesdYVeDLnXgfjJ03CrKRk08knc6+E/9m8v2Q==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@testing-library/dom/-/dom-10.4.2.tgz}
+    name: '@testing-library/dom'
+    version: 10.4.2
+    engines: {node: '>=18'}
+    dependencies:
+      '@babel/code-frame': registry.npmjs.org/@babel/code-frame@7.29.7
+      '@babel/runtime': registry.npmjs.org/@babel/runtime@7.29.15
+      '@types/aria-query': registry.npmjs.org/@types/aria-query@5.0.4
+      aria-query: registry.npmjs.org/aria-query@5.3.0
+      dom-accessibility-api: registry.npmjs.org/dom-accessibility-api@0.5.16
+      lz-string: registry.npmjs.org/lz-string@1.5.0
+      picocolors: registry.npmjs.org/picocolors@1.1.1
+      pretty-format: registry.npmjs.org/pretty-format@27.5.1
+    dev: true
+
+  registry.npmjs.org/@testing-library/jest-dom@6.9.1:
+    resolution: {integrity: sha512-zIcONa+hVtVSSep9UT3jZ5rizo2BsxgyDYU7WFD5eICBE7no3881HGeb/QkGfsJs6JTkY1aQhT7rIPC7e+0nnA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@testing-library/jest-dom/-/jest-dom-6.9.1.tgz}
+    name: '@testing-library/jest-dom'
+    version: 6.9.1
+    engines: {node: '>=14', npm: '>=6', yarn: '>=1'}
+    dependencies:
+      '@adobe/css-tools': registry.npmjs.org/@adobe/css-tools@4.5.0
+      aria-query: registry.npmjs.org/aria-query@5.3.2
+      css.escape: registry.npmjs.org/css.escape@1.5.1
+      dom-accessibility-api: registry.npmjs.org/dom-accessibility-api@0.6.3
+      picocolors: registry.npmjs.org/picocolors@1.1.1
+      redent: registry.npmjs.org/redent@3.0.0
+    dev: true
+
+  registry.npmjs.org/@testing-library/react@16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0)(@types/react@19.3.0)(react-dom@19.3.1)(react@19.3.1):
+    resolution: {integrity: sha512-Uo193NgQbPMz6lrrhtRQQFcMC6Re/ELLFbbuVL30WDlZxlpZf9/lMHTAVxPRLw1q1iu9OJmR1c2BLiENRstdBg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@testing-library/react/-/react-16.3.3.tgz}
+    id: registry.npmjs.org/@testing-library/react/16.3.3
+    name: '@testing-library/react'
+    version: 16.3.3
+    engines: {node: '>=18'}
+    peerDependencies:
+      '@testing-library/dom': ^10.0.0
+      '@types/react': ^18.0.0 || ^19.0.0
+      '@types/react-dom': ^18.0.0 || ^19.0.0
+      react: ^18.0.0 || ^19.0.0
+      react-dom: ^18.0.0 || ^19.0.0
+    peerDependenciesMeta:
+      '@types/react':
+        optional: true
+      '@types/react-dom':
+        optional: true
+    dependencies:
+      '@babel/runtime': registry.npmjs.org/@babel/runtime@7.29.15
+      '@testing-library/dom': registry.npmjs.org/@testing-library/dom@10.4.2
+      '@types/react': registry.npmjs.org/@types/react@19.3.0
+      '@types/react-dom': registry.npmjs.org/@types/react-dom@19.3.0(@types/react@19.3.0)
+      react: registry.npmjs.org/react@19.3.1
+      react-dom: registry.npmjs.org/react-dom@19.3.1(react@19.3.1)
+    dev: true
+
+  registry.npmjs.org/@testing-library/user-event@14.6.13(@testing-library/dom@10.4.2):
+    resolution: {integrity: sha512-2LVZGptuB5un1Cu/u31o9adkCwbsUTMp4B4p04xupI7uobvTIpgKidSdShqZiReo/mQmvR9xjgdgTgge4oAbYA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@testing-library/user-event/-/user-event-14.6.13.tgz}
+    id: registry.npmjs.org/@testing-library/user-event/14.6.13
+    name: '@testing-library/user-event'
+    version: 14.6.13
+    engines: {node: '>=12', npm: '>=6'}
+    peerDependencies:
+      '@testing-library/dom': '>=7.21.4'
+    dependencies:
+      '@testing-library/dom': registry.npmjs.org/@testing-library/dom@10.4.2
+    dev: true
+
+  registry.npmjs.org/@types/aria-query@5.0.4:
+    resolution: {integrity: sha512-rfT93uj5s0PRL7EzccGMs3brplhcrghnDoV26NqKhCAS1hVo+WdNsPvE/yb6ilfr5hi2MEk6d5EWJTKdxg8jVw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@types/aria-query/-/aria-query-5.0.4.tgz}
+    name: '@types/aria-query'
+    version: 5.0.4
+    dev: true
+
+  registry.npmjs.org/@types/babel__core@7.20.5:
+    resolution: {integrity: sha512-qoQprZvz5wQFJwMDqeseRXWv3rqMvhgpbXFfVyWhbx9X47POIA6i/+dXefEmZKoAgOaTdaIgNSMqMIU61yRyzA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@types/babel__core/-/babel__core-7.20.5.tgz}
+    name: '@types/babel__core'
+    version: 7.20.5
+    dependencies:
+      '@babel/parser': registry.npmjs.org/@babel/parser@7.29.15
+      '@babel/types': registry.npmjs.org/@babel/types@7.29.15
+      '@types/babel__generator': registry.npmjs.org/@types/babel__generator@7.27.0
+      '@types/babel__template': registry.npmjs.org/@types/babel__template@7.4.4
+      '@types/babel__traverse': registry.npmjs.org/@types/babel__traverse@7.28.0
+    dev: true
+
+  registry.npmjs.org/@types/babel__generator@7.27.0:
+    resolution: {integrity: sha512-ufFd2Xi92OAVPYsy+P4n7/U7e68fex0+Ee8gSG9KX7eo084CWiQ4sdxktvdl0bOPupXtVJPY19zk6EwWqUQ8lg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@types/babel__generator/-/babel__generator-7.27.0.tgz}
+    name: '@types/babel__generator'
+    version: 7.27.0
+    dependencies:
+      '@babel/types': registry.npmjs.org/@babel/types@7.29.15
+    dev: true
+
+  registry.npmjs.org/@types/babel__template@7.4.4:
+    resolution: {integrity: sha512-h/NUaSyG5EyxBIp8YRxo4RMe2/qQgvyowRwVMzhYhBCONbW8PUsg4lkFMrhgZhUe5z3L3MiLDuvyJ/CaPa2A8A==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@types/babel__template/-/babel__template-7.4.4.tgz}
+    name: '@types/babel__template'
+    version: 7.4.4
+    dependencies:
+      '@babel/parser': registry.npmjs.org/@babel/parser@7.29.15
+      '@babel/types': registry.npmjs.org/@babel/types@7.29.15
+    dev: true
+
+  registry.npmjs.org/@types/babel__traverse@7.28.0:
+    resolution: {integrity: sha512-8PvcXf70gTDZBgt9ptxJ8elBeBjcLOAcOtoO/mPJjtji1+CdGbHgm77om1GrsPxsiE+uXIpNSK64UYaIwQXd4Q==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@types/babel__traverse/-/babel__traverse-7.28.0.tgz}
+    name: '@types/babel__traverse'
+    version: 7.28.0
+    dependencies:
+      '@babel/types': registry.npmjs.org/@babel/types@7.29.15
+    dev: true
+
+  registry.npmjs.org/@types/chai@5.2.3:
+    resolution: {integrity: sha512-Mw558oeA9fFbv65/y4mHtXDs9bPnFMZAL/jxdPFUpOHHIXX91mcgEHbS5Lahr+pwZFR8A7GQleRWeI6cGFC2UA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@types/chai/-/chai-5.2.3.tgz}
+    name: '@types/chai'
+    version: 5.2.3
+    dependencies:
+      '@types/deep-eql': registry.npmjs.org/@types/deep-eql@4.0.2
+      assertion-error: registry.npmjs.org/assertion-error@2.0.1
+    dev: true
+
+  registry.npmjs.org/@types/debug@4.1.13:
+    resolution: {integrity: sha512-KSVgmQmzMwPlmtljOomayoR89W4FynCAi3E8PPs7vmDVPe84hT+vGPKkJfThkmXs0x0jAaa9U8uW8bbfyS2fWw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@types/debug/-/debug-4.1.13.tgz}
+    name: '@types/debug'
+    version: 4.1.13
+    dependencies:
+      '@types/ms': registry.npmjs.org/@types/ms@2.1.0
+    dev: false
+
+  registry.npmjs.org/@types/deep-eql@4.0.2:
+    resolution: {integrity: sha512-c9h9dVVMigMPc4bwTvC5dxqtqJZwQPePsWjPlpSOnojbor6pGqdk541lfA7AqFQr5pB1BRdq0juY9db81BwyFw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@types/deep-eql/-/deep-eql-4.0.2.tgz}
+    name: '@types/deep-eql'
+    version: 4.0.2
+    dev: true
+
+  registry.npmjs.org/@types/estree-jsx@1.0.5:
+    resolution: {integrity: sha512-52CcUVNFyfb1A2ALocQw/Dd1BQFNmSdkuC3BkZ6iqhdMfQz7JWOFRuJFloOzjk+6WijU56m9oKXFAXc7o3Towg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@types/estree-jsx/-/estree-jsx-1.0.5.tgz}
+    name: '@types/estree-jsx'
+    version: 1.0.5
+    dependencies:
+      '@types/estree': registry.npmjs.org/@types/estree@1.0.10
+    dev: false
+
+  registry.npmjs.org/@types/estree@1.0.10:
+    resolution: {integrity: sha512-lTyOMnOcmRBzdCv6/4zUZCrEhV0xrqQiUZBZtVcbmLHBXKLnN8q89v/wKRF/Q0HbwVsqbIG3o5HDoFl9sduM+g==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@types/estree/-/estree-1.0.10.tgz}
+    name: '@types/estree'
+    version: 1.0.10
+
+  registry.npmjs.org/@types/hast@3.0.5:
+    resolution: {integrity: sha512-rp/ezSWaD1m44dPKICGhiskI13nVr7qTloFwDa/IYkhhf5nzwP+zIQcIJh3WIFSBOy/H1PzB40jPjMDksN4F+g==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@types/hast/-/hast-3.0.5.tgz}
+    name: '@types/hast'
+    version: 3.0.5
+    dependencies:
+      '@types/unist': registry.npmjs.org/@types/unist@3.0.3
+    dev: false
+
+  registry.npmjs.org/@types/mdast@4.0.4:
+    resolution: {integrity: sha512-kGaNbPh1k7AFzgpud/gMdvIm5xuECykRR+JnWKQno9TAXVa6WIVCGTPvYGekIDL4uwCZQSYbUxNBSb1aUo79oA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@types/mdast/-/mdast-4.0.4.tgz}
+    name: '@types/mdast'
+    version: 4.0.4
+    dependencies:
+      '@types/unist': registry.npmjs.org/@types/unist@3.0.3
+    dev: false
+
+  registry.npmjs.org/@types/ms@2.1.0:
+    resolution: {integrity: sha512-GsCCIZDE/p3i96vtEqx+7dBUGXrc7zeSK3wwPHIaRThS+9OhWIXRqzs4d6k1SVU8g91DrNRWxWUGhp5KXQb2VA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@types/ms/-/ms-2.1.0.tgz}
+    name: '@types/ms'
+    version: 2.1.0
+    dev: false
+
+  registry.npmjs.org/@types/node@22.15.0:
+    resolution: {integrity: sha512-99S8dWD2DkeE6PBaEDw+In3aar7hdoBvjyJMR6vaKBTzpvR0P00ClzJMOoVrj9D2+Sy/YCwACYHnBTpMhg1UCA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@types/node/-/node-22.15.0.tgz}
+    name: '@types/node'
+    version: 22.15.0
+    dependencies:
+      undici-types: registry.npmjs.org/undici-types@6.21.0
+    dev: true
+
+  registry.npmjs.org/@types/node@24.19.2:
+    resolution: {integrity: sha512-93d49wCWJkCyN87MxLpNN6KXPCwFw7bVUg79mGUV1OS40JGWwVCr8n61DXCSqz7CV6/VfPkb7xec7uP2M+QHWQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@types/node/-/node-24.19.2.tgz}
+    name: '@types/node'
+    version: 24.19.2
+    dependencies:
+      undici-types: registry.npmjs.org/undici-types@7.24.6
+    dev: false
+
+  registry.npmjs.org/@types/react-dom@19.3.0(@types/react@19.3.0):
+    resolution: {integrity: sha512-ZI7bU42mZXXKHn/qNLEw2IrbiINU7X5+vfgdixBHkCNpYWXjKgfQ/P+uyGb5CjOLB9UcnTeg3rylQtV2hym44Q==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@types/react-dom/-/react-dom-19.3.0.tgz}
+    id: registry.npmjs.org/@types/react-dom/19.3.0
+    name: '@types/react-dom'
+    version: 19.3.0
+    peerDependencies:
+      '@types/react': ^19.3.0
+    dependencies:
+      '@types/react': registry.npmjs.org/@types/react@19.3.0
+    dev: true
+
+  registry.npmjs.org/@types/react@19.3.0:
+    resolution: {integrity: sha512-N0rFCuH9YoxG9/m61l9MfpJKfmLOVU0em7ipIz6TRgSSkvReLB9vL85GB+yr8Bs5leqpvg96JSwF4ZS1s4viQg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@types/react/-/react-19.3.0.tgz}
+    name: '@types/react'
+    version: 19.3.0
+    dependencies:
+      csstype: registry.npmjs.org/csstype@3.2.4
+
+  registry.npmjs.org/@types/unist@2.0.11:
+    resolution: {integrity: sha512-CmBKiL6NNo/OqgmMn95Fk9Whlp2mtvIv+KNpQKN2F4SjvrEesubTRWGYSg+BnWZOnlCaSTU1sMpsBOzgbYhnsA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@types/unist/-/unist-2.0.11.tgz}
+    name: '@types/unist'
+    version: 2.0.11
+    dev: false
+
+  registry.npmjs.org/@types/unist@3.0.3:
+    resolution: {integrity: sha512-ko/gIFJRv177XgZsZcBwnqJN5x/Gien8qNOn0D5bQU/zAzVf9Zt3BlcUiLqhV9y4ARk0GbT3tnUiPNgnTXzc/Q==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@types/unist/-/unist-3.0.3.tgz}
+    name: '@types/unist'
+    version: 3.0.3
+    dev: false
+
+  registry.npmjs.org/@ungap/structured-clone@1.4.0:
+    resolution: {integrity: sha512-1mEZtMKPM09vDmQt5y7YvmN2+DFTP7Tg0EWXdic8/C6VRnpb33e4ghisCIE3WZjsE2N8mf+QV1Zqh7ZFYLWInQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@ungap/structured-clone/-/structured-clone-1.4.0.tgz}
+    name: '@ungap/structured-clone'
+    version: 1.4.0
+    dev: false
+
+  registry.npmjs.org/@vitejs/plugin-react@5.2.0(vite@7.0.0):
+    resolution: {integrity: sha512-YmKkfhOAi3wsB1PhJq5Scj3GXMn3WvtQ/JC0xoopuHoXSdmtdStOpFrYaT1kie2YgFBcIe64ROzMYRjCrYOdYw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@vitejs/plugin-react/-/plugin-react-5.2.0.tgz}
+    id: registry.npmjs.org/@vitejs/plugin-react/5.2.0
+    name: '@vitejs/plugin-react'
+    version: 5.2.0
+    engines: {node: ^20.19.0 || >=22.12.0}
+    peerDependencies:
+      vite: ^4.2.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
+    dependencies:
+      '@babel/core': registry.npmjs.org/@babel/core@7.29.13
+      '@babel/plugin-transform-react-jsx-self': registry.npmjs.org/@babel/plugin-transform-react-jsx-self@7.29.7(@babel/core@7.29.13)
+      '@babel/plugin-transform-react-jsx-source': registry.npmjs.org/@babel/plugin-transform-react-jsx-source@7.29.7(@babel/core@7.29.13)
+      '@rolldown/pluginutils': registry.npmjs.org/@rolldown/pluginutils@1.0.0-rc.3
+      '@types/babel__core': registry.npmjs.org/@types/babel__core@7.20.5
+      react-refresh: registry.npmjs.org/react-refresh@0.18.0
+      vite: registry.npmjs.org/vite@7.0.0(@types/node@22.15.0)
+    transitivePeerDependencies:
+      - supports-color
+    dev: true
+
+  registry.npmjs.org/@vitest/expect@3.2.0:
+    resolution: {integrity: sha512-0v4YVbhDKX3SKoy0PHWXpKhj44w+3zZkIoVES9Ex2pq+u6+Bijijbi2ua5kE+h3qT6LBWFTNZSCOEU37H8Y5sA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@vitest/expect/-/expect-3.2.0.tgz}
+    name: '@vitest/expect'
+    version: 3.2.0
+    dependencies:
+      '@types/chai': registry.npmjs.org/@types/chai@5.2.3
+      '@vitest/spy': registry.npmjs.org/@vitest/spy@3.2.0
+      '@vitest/utils': registry.npmjs.org/@vitest/utils@3.2.0
+      chai: registry.npmjs.org/chai@5.3.3
+      tinyrainbow: registry.npmjs.org/tinyrainbow@2.0.0
+    dev: true
+
+  registry.npmjs.org/@vitest/mocker@3.2.0(vite@7.0.0):
+    resolution: {integrity: sha512-HFcW0lAMx3eN9vQqis63H0Pscv0QcVMo1Kv8BNysZbxcmHu3ZUYv59DS6BGYiGQ8F5lUkmsfMMlPm4DJFJdf/A==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@vitest/mocker/-/mocker-3.2.0.tgz}
+    id: registry.npmjs.org/@vitest/mocker/3.2.0
+    name: '@vitest/mocker'
+    version: 3.2.0
+    peerDependencies:
+      msw: ^2.4.9
+      vite: ^5.0.0 || ^6.0.0 || ^7.0.0-0
+    peerDependenciesMeta:
+      msw:
+        optional: true
+      vite:
+        optional: true
+    dependencies:
+      '@vitest/spy': registry.npmjs.org/@vitest/spy@3.2.0
+      estree-walker: registry.npmjs.org/estree-walker@3.0.3
+      magic-string: registry.npmjs.org/magic-string@0.30.21
+      vite: registry.npmjs.org/vite@7.0.0(@types/node@22.15.0)
+    dev: true
+
+  registry.npmjs.org/@vitest/pretty-format@3.2.0:
+    resolution: {integrity: sha512-gUUhaUmPBHFkrqnOokmfMGRBMHhgpICud9nrz/xpNV3/4OXCn35oG+Pl8rYYsKaTNd/FAIrqRHnwpDpmYxCYZw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@vitest/pretty-format/-/pretty-format-3.2.0.tgz}
+    name: '@vitest/pretty-format'
+    version: 3.2.0
+    dependencies:
+      tinyrainbow: registry.npmjs.org/tinyrainbow@2.0.0
+    dev: true
+
+  registry.npmjs.org/@vitest/pretty-format@3.2.7:
+    resolution: {integrity: sha512-KUHlwqVu0sRlhCdyPdQ/wBoTfRahjUky1MubOmYw9fWfIZy1gNoHpuaaQBPAaMaVYdQYHJLurzj8ECCj5OwTqA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@vitest/pretty-format/-/pretty-format-3.2.7.tgz}
+    name: '@vitest/pretty-format'
+    version: 3.2.7
+    dependencies:
+      tinyrainbow: registry.npmjs.org/tinyrainbow@2.0.0
+    dev: true
+
+  registry.npmjs.org/@vitest/runner@3.2.0:
+    resolution: {integrity: sha512-bXdmnHxuB7fXJdh+8vvnlwi/m1zvu+I06i1dICVcDQFhyV4iKw2RExC/acavtDn93m/dRuawUObKsrNE1gJacA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@vitest/runner/-/runner-3.2.0.tgz}
+    name: '@vitest/runner'
+    version: 3.2.0
+    dependencies:
+      '@vitest/utils': registry.npmjs.org/@vitest/utils@3.2.0
+      pathe: registry.npmjs.org/pathe@2.0.3
+    dev: true
+
+  registry.npmjs.org/@vitest/snapshot@3.2.0:
+    resolution: {integrity: sha512-z7P/EneBRMe7hdvWhcHoXjhA6at0Q4ipcoZo6SqgxLyQQ8KSMMCmvw1cSt7FHib3ozt0wnRHc37ivuUMbxzG/A==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@vitest/snapshot/-/snapshot-3.2.0.tgz}
+    name: '@vitest/snapshot'
+    version: 3.2.0
+    dependencies:
+      '@vitest/pretty-format': registry.npmjs.org/@vitest/pretty-format@3.2.0
+      magic-string: registry.npmjs.org/magic-string@0.30.21
+      pathe: registry.npmjs.org/pathe@2.0.3
+    dev: true
+
+  registry.npmjs.org/@vitest/spy@3.2.0:
+    resolution: {integrity: sha512-s3+TkCNUIEOX99S0JwNDfsHRaZDDZZR/n8F0mop0PmsEbQGKZikCGpTGZ6JRiHuONKew3Fb5//EPwCP+pUX9cw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@vitest/spy/-/spy-3.2.0.tgz}
+    name: '@vitest/spy'
+    version: 3.2.0
+    dependencies:
+      tinyspy: registry.npmjs.org/tinyspy@4.0.6
+    dev: true
+
+  registry.npmjs.org/@vitest/utils@3.2.0:
+    resolution: {integrity: sha512-gXXOe7Fj6toCsZKVQouTRLJftJwmvbhH5lKOBR6rlP950zUq9AitTUjnFoXS/CqjBC2aoejAztLPzzuva++XBw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/@vitest/utils/-/utils-3.2.0.tgz}
+    name: '@vitest/utils'
+    version: 3.2.0
+    dependencies:
+      '@vitest/pretty-format': registry.npmjs.org/@vitest/pretty-format@3.2.0
+      loupe: registry.npmjs.org/loupe@3.2.1
+      tinyrainbow: registry.npmjs.org/tinyrainbow@2.0.0
+    dev: true
+
+  registry.npmjs.org/ansi-regex@5.0.1:
+    resolution: {integrity: sha512-quJQXlTSUGL2LH9SUXo8VwsY4soanhgo6LNSm84E1LBcE8s3O0wpdiRzyR9z/ZZJMlMWv37qOOb9pdJlMUEKFQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/ansi-regex/-/ansi-regex-5.0.1.tgz}
+    name: ansi-regex
+    version: 5.0.1
+    engines: {node: '>=8'}
+    dev: true
+
+  registry.npmjs.org/ansi-styles@5.2.0:
+    resolution: {integrity: sha512-Cxwpt2SfTzTtXcfOlzGEee8O+c+MmUgGrNiBcXnuWxuFJHe6a5Hz7qwhwe5OgaSYI0IJvkLqWX1ASG+cJOkEiA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/ansi-styles/-/ansi-styles-5.2.0.tgz}
+    name: ansi-styles
+    version: 5.2.0
+    engines: {node: '>=10'}
+    dev: true
+
+  registry.npmjs.org/aria-query@5.3.0:
+    resolution: {integrity: sha512-b0P0sZPKtyu8HkeRAfCq0IfURZK+SuwMjY1UXGBU27wpAiTwQAIlq56IbIO+ytk/JjS1fMR14ee5WBBfKi5J6A==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/aria-query/-/aria-query-5.3.0.tgz}
+    name: aria-query
+    version: 5.3.0
+    dependencies:
+      dequal: registry.npmjs.org/dequal@2.0.3
+    dev: true
+
+  registry.npmjs.org/aria-query@5.3.2:
+    resolution: {integrity: sha512-COROpnaoap1E2F000S62r6A60uHZnmlvomhfyT2DlTcrY1OrBKn2UhH7qn5wTC9zMvD0AY7csdPSNwKP+7WiQw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/aria-query/-/aria-query-5.3.2.tgz}
+    name: aria-query
+    version: 5.3.2
+    engines: {node: '>= 0.4'}
+    dev: true
+
+  registry.npmjs.org/assertion-error@2.0.1:
+    resolution: {integrity: sha512-Izi8RQcffqCeNVgFigKli1ssklIbpHnCYc6AknXGYoB6grJqyeby7jv12JUQgmTAnIDnbck1uxksT4dzN3PWBA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/assertion-error/-/assertion-error-2.0.1.tgz}
+    name: assertion-error
+    version: 2.0.1
+    engines: {node: '>=12'}
+    dev: true
+
+  registry.npmjs.org/bail@2.0.2:
+    resolution: {integrity: sha512-0xO6mYd7JB2YesxDKplafRpsiOzPt9V02ddPCLbY1xYGPOX24NTyN50qnUxgCPcSoYMhKpAuBTjQoRZCAkUDRw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/bail/-/bail-2.0.2.tgz}
+    name: bail
+    version: 2.0.2
+    dev: false
+
+  registry.npmjs.org/baseline-browser-mapping@2.11.39:
+    resolution: {integrity: sha512-Q9buOYhr2ggrEZpImICecZTJHCCd8yXkRUokFlUEQ8uiD6oP82F4W4jWnhOHZYV+wlvrC51V7Wy0ULyWjil5Wg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/baseline-browser-mapping/-/baseline-browser-mapping-2.11.39.tgz}
+    name: baseline-browser-mapping
+    version: 2.11.39
+    engines: {node: '>=6.0.0'}
+    hasBin: true
+    dev: true
+
+  registry.npmjs.org/bcp-47-match@2.0.3:
+    resolution: {integrity: sha512-JtTezzbAibu8G0R9op9zb3vcWZd9JF6M0xOYGPn0fNCd7wOpRB1mU2mH9T8gaBGbAAyIIVgB2G7xG0GP98zMAQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/bcp-47-match/-/bcp-47-match-2.0.3.tgz}
+    name: bcp-47-match
+    version: 2.0.3
+    dev: true
+
+  registry.npmjs.org/bcp-47@2.1.2:
+    resolution: {integrity: sha512-wsv86UuNFuPnVieKLyECTT+CP1WSAHeoIg5P3xu2kA9Z+7fVPoKt7dxzSeEhtJel0AI+NW3fIW3KtTKQKUCngg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/bcp-47/-/bcp-47-2.1.2.tgz}
+    name: bcp-47
+    version: 2.1.2
+    dependencies:
+      is-alphabetical: registry.npmjs.org/is-alphabetical@2.0.1
+      is-alphanumerical: registry.npmjs.org/is-alphanumerical@2.0.1
+      is-decimal: registry.npmjs.org/is-decimal@2.0.1
+    dev: true
+
+  registry.npmjs.org/browserslist@4.29.6:
+    resolution: {integrity: sha512-CmVVIQ3RVc5HxYEc9X84GvxK/C8C1wH8TlKAiO7uTxF8PDwt7r8t9Qk3J9NkMOVzX5O/HbLv3yzxZg9HPrnI9w==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/browserslist/-/browserslist-4.29.6.tgz}
+    name: browserslist
+    version: 4.29.6
+    engines: {node: ^6 || ^7 || ^8 || ^9 || ^10 || ^11 || ^12 || >=13.7}
+    hasBin: true
+    dependencies:
+      baseline-browser-mapping: registry.npmjs.org/baseline-browser-mapping@2.11.39
+      caniuse-lite: registry.npmjs.org/caniuse-lite@1.0.30001826
+      electron-to-chromium: registry.npmjs.org/electron-to-chromium@1.5.492
+      node-releases: registry.npmjs.org/node-releases@2.0.65
+      update-browserslist-db: registry.npmjs.org/update-browserslist-db@1.4.0(browserslist@4.29.6)
+    dev: true
+
+  registry.npmjs.org/cac@6.7.14:
+    resolution: {integrity: sha512-b6Ilus+c3RrdDk+JhLKUAQfzzgLEPy6wcXqS7f/xe1EETvsDP6GORG7SFuOs6cID5YkqchW/LXZbX5bc8j7ZcQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/cac/-/cac-6.7.14.tgz}
+    name: cac
+    version: 6.7.14
+    engines: {node: '>=8'}
+    dev: true
+
+  registry.npmjs.org/caniuse-lite@1.0.30001826:
+    resolution: {integrity: sha512-wTB+9tIbLro/BCXwLuNV1meHE4L9dS6dArMDwgYfNBPMYScqClHyGunhkCSDtHhe/69Xl0sHlKgBVZ+fNsYtWA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/caniuse-lite/-/caniuse-lite-1.0.30001826.tgz}
+    name: caniuse-lite
+    version: 1.0.30001826
+    dev: true
+
+  registry.npmjs.org/ccount@2.0.1:
+    resolution: {integrity: sha512-eyrF0jiFpY+3drT6383f1qhkbGsLSifNAjA61IUjZjmLCWjItY6LB9ft9YhoDgwfmclB2zhu51Lc7+95b8NRAg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/ccount/-/ccount-2.0.1.tgz}
+    name: ccount
+    version: 2.0.1
+    dev: false
+
+  registry.npmjs.org/chai@5.3.3:
+    resolution: {integrity: sha512-4zNhdJD/iOjSH0A05ea+Ke6MU5mmpQcbQsSOkgdaUMJ9zTlDTD/GYlwohmIE2u0gaxHYiVHEn1Fw9mZ/ktJWgw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/chai/-/chai-5.3.3.tgz}
+    name: chai
+    version: 5.3.3
+    engines: {node: '>=18'}
+    dependencies:
+      assertion-error: registry.npmjs.org/assertion-error@2.0.1
+      check-error: registry.npmjs.org/check-error@2.1.3
+      deep-eql: registry.npmjs.org/deep-eql@5.0.2
+      loupe: registry.npmjs.org/loupe@3.2.1
+      pathval: registry.npmjs.org/pathval@2.0.1
+    dev: true
+
+  registry.npmjs.org/character-entities-html4@2.1.0:
+    resolution: {integrity: sha512-1v7fgQRj6hnSwFpq1Eu0ynr/CDEw0rXo2B61qXrLNdHZmPKgb7fqS1a2JwF0rISo9q77jDI8VMEHoApn8qDoZA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/character-entities-html4/-/character-entities-html4-2.1.0.tgz}
+    name: character-entities-html4
+    version: 2.1.0
+    dev: false
+
+  registry.npmjs.org/character-entities-legacy@3.0.0:
+    resolution: {integrity: sha512-RpPp0asT/6ufRm//AJVwpViZbGM/MkjQFxJccQRHmISF/22NBtsHqAWmL+/pmkPWoIUJdWyeVleTl1wydHATVQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/character-entities-legacy/-/character-entities-legacy-3.0.0.tgz}
+    name: character-entities-legacy
+    version: 3.0.0
+    dev: false
+
+  registry.npmjs.org/character-entities@2.0.2:
+    resolution: {integrity: sha512-shx7oQ0Awen/BRIdkjkvz54PnEEI/EjwXDSIZp86/KKdbafHh1Df/RYGBhn4hbe2+uKC9FnT5UCEdyPz3ai9hQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/character-entities/-/character-entities-2.0.2.tgz}
+    name: character-entities
+    version: 2.0.2
+    dev: false
+
+  registry.npmjs.org/character-reference-invalid@2.0.1:
+    resolution: {integrity: sha512-iBZ4F4wRbyORVsu0jPV7gXkOsGYjGHPmAyv+HiHG8gi5PtC9KI2j1+v8/tlibRvjoWX027ypmG/n0HtO5t7unw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/character-reference-invalid/-/character-reference-invalid-2.0.1.tgz}
+    name: character-reference-invalid
+    version: 2.0.1
+    dev: false
+
+  registry.npmjs.org/check-error@2.1.3:
+    resolution: {integrity: sha512-PAJdDJusoxnwm1VwW07VWwUN1sl7smmC3OKggvndJFadxxDRyFJBX/ggnu/KE4kQAB7a3Dp8f/YXC1FlUprWmA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/check-error/-/check-error-2.1.3.tgz}
+    name: check-error
+    version: 2.1.3
+    engines: {node: '>= 16'}
+    dev: true
+
+  registry.npmjs.org/comma-separated-tokens@2.0.3:
+    resolution: {integrity: sha512-Fu4hJdvzeylCfQPp9SGWidpzrMs7tTrlu6Vb8XGaRGck8QSNZJJp538Wrb60Lax4fPwR64ViY468OIUTbRlGZg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/comma-separated-tokens/-/comma-separated-tokens-2.0.3.tgz}
+    name: comma-separated-tokens
+    version: 2.0.3
+    dev: false
+
+  registry.npmjs.org/convert-source-map@2.0.0:
+    resolution: {integrity: sha512-Kvp459HrV2FEJ1CAsi1Ku+MY3kasH19TFykTz2xWmMeq6bk2NU3XXvfJ+Q61m0xktWwt+1HSYf3JZsTms3aRJg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/convert-source-map/-/convert-source-map-2.0.0.tgz}
+    name: convert-source-map
+    version: 2.0.0
+    dev: true
+
+  registry.npmjs.org/css.escape@1.5.1:
+    resolution: {integrity: sha512-YUifsXXuknHlUsmlgyY0PKzgPOr7/FjCePfHNt0jxm83wHZi44VDMQ7/fGNkjY3/jV1MC+1CmZbaHzugyeRtpg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/css.escape/-/css.escape-1.5.1.tgz}
+    name: css.escape
+    version: 1.5.1
+    dev: true
+
+  registry.npmjs.org/csstype@3.2.4:
+    resolution: {integrity: sha512-PoKaoPzQapnEoqUSnHx1u6W6ku8CVEgKsnpmmzU3m1nwkidpPBQ8V/Zq2+bWNrsOKoKLwTGdbx6xF7BXP1zLVQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/csstype/-/csstype-3.2.4.tgz}
+    name: csstype
+    version: 3.2.4
+
+  registry.npmjs.org/data-urls@8.0.0:
+    resolution: {integrity: sha512-JQUCCK+/CAGbGGx618PlFZMXH81Jtj7t73CHv9dd/zVWvxgGT2zLFRjnKb+Ng46GIwcy+f7f88qd4duqllK+WQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/data-urls/-/data-urls-8.0.0.tgz}
+    name: data-urls
+    version: 8.0.0
+    engines: {node: ^22.14.0 || >=24.0.0}
+    dependencies:
+      whatwg-mimetype: registry.npmjs.org/whatwg-mimetype@5.0.0
+      whatwg-url: registry.npmjs.org/whatwg-url@17.3.0
+    transitivePeerDependencies:
+      - '@noble/hashes'
+    dev: true
+
+  registry.npmjs.org/debug@4.4.3:
+    resolution: {integrity: sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/debug/-/debug-4.4.3.tgz}
+    name: debug
+    version: 4.4.3
+    engines: {node: '>=6.0'}
+    peerDependencies:
+      supports-color: '*'
+    peerDependenciesMeta:
+      supports-color:
+        optional: true
+    dependencies:
+      ms: registry.npmjs.org/ms@2.1.3
+
+  registry.npmjs.org/decimal.js@10.6.0:
+    resolution: {integrity: sha512-YpgQiITW3JXGntzdUmyUR1V812Hn8T1YVXhCu+wO3OpS4eU9l4YdD3qjyiKdV6mvV29zapkMeD390UVEf2lkUg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/decimal.js/-/decimal.js-10.6.0.tgz}
+    name: decimal.js
+    version: 10.6.0
+    dev: true
+
+  registry.npmjs.org/decode-named-character-reference@1.3.0:
+    resolution: {integrity: sha512-GtpQYB283KrPp6nRw50q3U9/VfOutZOe103qlN7BPP6Ad27xYnOIWv4lPzo8HCAL+mMZofJ9KEy30fq6MfaK6Q==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/decode-named-character-reference/-/decode-named-character-reference-1.3.0.tgz}
+    name: decode-named-character-reference
+    version: 1.3.0
+    dependencies:
+      character-entities: registry.npmjs.org/character-entities@2.0.2
+    dev: false
+
+  registry.npmjs.org/deep-eql@5.0.2:
+    resolution: {integrity: sha512-h5k/5U50IJJFpzfL6nO9jaaumfjO/f2NjK/oYB2Djzm4p9L+3T9qWpZqZ2hAbLPuuYq9wrU08WQyBTL5GbPk5Q==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/deep-eql/-/deep-eql-5.0.2.tgz}
+    name: deep-eql
+    version: 5.0.2
+    engines: {node: '>=6'}
+    dev: true
+
+  registry.npmjs.org/dequal@2.0.3:
+    resolution: {integrity: sha512-0je+qPKHEMohvfRTCEo3CrPG6cAzAYgmzKyxRiYSSDkS6eGJdyVJm7WaYA5ECaAD9wLB2T4EEeymA5aFVcYXCA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/dequal/-/dequal-2.0.3.tgz}
+    name: dequal
+    version: 2.0.3
+    engines: {node: '>=6'}
+
+  registry.npmjs.org/devlop@1.1.0:
+    resolution: {integrity: sha512-RWmIqhcFf1lRYBvNmr7qTNuyCt/7/ns2jbpp1+PalgE/rDQcBT0fioSMUpJ93irlUhC5hrg4cYqe6U+0ImW0rA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/devlop/-/devlop-1.1.0.tgz}
+    name: devlop
+    version: 1.1.0
+    dependencies:
+      dequal: registry.npmjs.org/dequal@2.0.3
+    dev: false
+
+  registry.npmjs.org/dom-accessibility-api@0.5.16:
+    resolution: {integrity: sha512-X7BJ2yElsnOJ30pZF4uIIDfBEVgF4XEBxL9Bxhy6dnrm5hkzqmsWHGTiHqRiITNhMyFLyAiWndIJP7Z1NTteDg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/dom-accessibility-api/-/dom-accessibility-api-0.5.16.tgz}
+    name: dom-accessibility-api
+    version: 0.5.16
+    dev: true
+
+  registry.npmjs.org/dom-accessibility-api@0.6.3:
+    resolution: {integrity: sha512-7ZgogeTnjuHbo+ct10G9Ffp0mif17idi0IyWNVA/wcwcm7NPOD/WEHVP3n7n3MhXqxoIYm8d6MuZohYWIZ4T3w==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/dom-accessibility-api/-/dom-accessibility-api-0.6.3.tgz}
+    name: dom-accessibility-api
+    version: 0.6.3
+    dev: true
+
+  registry.npmjs.org/echarts@6.1.0:
+    resolution: {integrity: sha512-q0yaFPggC9FUdsWH4blavRWFmxdrIodbkoKNAjJudAI6CA9gNPxHtV2RcZNEepZVlk4yvBYkOkbk6HIVpIyHZA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/echarts/-/echarts-6.1.0.tgz}
+    name: echarts
+    version: 6.1.0
+    dependencies:
+      tslib: registry.npmjs.org/tslib@2.3.0
+      zrender: registry.npmjs.org/zrender@6.1.0
+    dev: false
+
+  registry.npmjs.org/electron-to-chromium@1.5.492:
+    resolution: {integrity: sha512-4uMs7omhajKiud0GqALLTazS/zyvHLTLmDWVTR+e6BnyJo5bSNrph/JoRWEFJJmY75ct9hCiSGsbFF9fLe5gDw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/electron-to-chromium/-/electron-to-chromium-1.5.492.tgz}
+    name: electron-to-chromium
+    version: 1.5.492
+    dev: true
+
+  registry.npmjs.org/electron@45.2.3:
+    resolution: {integrity: sha512-Vurzu5UOA5nTGT4LqIwXD16QFGrOZdiXxF+1UP4KNsAOo/YtDcT3/u0jhP4WSwNJ0iLrLDi85hzBJ0arnGDhyw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/electron/-/electron-45.2.3.tgz}
+    name: electron
+    version: 45.2.3
+    engines: {node: '>= 22.12.0'}
+    hasBin: true
+    dependencies:
+      '@electron-internal/extract-zip': registry.npmjs.org/@electron-internal/extract-zip@1.0.8
+      '@electron/get': registry.npmjs.org/@electron/get@5.1.0
+      '@types/node': registry.npmjs.org/@types/node@24.19.2
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  registry.npmjs.org/entities@9.0.0:
+    resolution: {integrity: sha512-oJFNDJg3kTPwAD1cNn2+WmUq4wFoo09npc3Ydf1D7ED4smRiWrsKnaLxykrTWgyGEcusc87P5dxlAleol9kpkg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/entities/-/entities-9.0.0.tgz}
+    name: entities
+    version: 9.0.0
+    engines: {node: '>=20.19.0'}
+    dev: true
+
+  registry.npmjs.org/env-paths@3.0.0:
+    resolution: {integrity: sha512-dtJUTepzMW3Lm/NPxRf3wP4642UWhjL2sQxc+ym2YMj1m/H2zDNQOlezafzkHwn6sMstjHTwG6iQQsctDW/b1A==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/env-paths/-/env-paths-3.0.0.tgz}
+    name: env-paths
+    version: 3.0.0
+    engines: {node: ^12.20.0 || ^14.13.1 || >=16.0.0}
+    dev: false
+
+  registry.npmjs.org/es-module-lexer@1.7.0:
+    resolution: {integrity: sha512-jEQoCwk8hyb2AZziIOLhDqpm5+2ww5uIE6lkO/6jcOCusfk6LhMHpXXfBLXTZ7Ydyt0j4VoUQv6uGNYbdW+kBA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/es-module-lexer/-/es-module-lexer-1.7.0.tgz}
+    name: es-module-lexer
+    version: 1.7.0
+    dev: true
+
+  registry.npmjs.org/esbuild@0.25.12:
+    resolution: {integrity: sha512-bbPBYYrtZbkt6Os6FiTLCTFxvq4tt3JKall1vRwshA3fdVztsLAatFaZobhkBC8/BrPetoa0oksYoKXoG4ryJg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/esbuild/-/esbuild-0.25.12.tgz}
+    name: esbuild
+    version: 0.25.12
+    engines: {node: '>=18'}
+    hasBin: true
+    requiresBuild: true
+    optionalDependencies:
+      '@esbuild/aix-ppc64': registry.npmjs.org/@esbuild/aix-ppc64@0.25.12
+      '@esbuild/android-arm': registry.npmjs.org/@esbuild/android-arm@0.25.12
+      '@esbuild/android-arm64': registry.npmjs.org/@esbuild/android-arm64@0.25.12
+      '@esbuild/android-x64': registry.npmjs.org/@esbuild/android-x64@0.25.12
+      '@esbuild/darwin-arm64': registry.npmjs.org/@esbuild/darwin-arm64@0.25.12
+      '@esbuild/darwin-x64': registry.npmjs.org/@esbuild/darwin-x64@0.25.12
+      '@esbuild/freebsd-arm64': registry.npmjs.org/@esbuild/freebsd-arm64@0.25.12
+      '@esbuild/freebsd-x64': registry.npmjs.org/@esbuild/freebsd-x64@0.25.12
+      '@esbuild/linux-arm': registry.npmjs.org/@esbuild/linux-arm@0.25.12
+      '@esbuild/linux-arm64': registry.npmjs.org/@esbuild/linux-arm64@0.25.12
+      '@esbuild/linux-ia32': registry.npmjs.org/@esbuild/linux-ia32@0.25.12
+      '@esbuild/linux-loong64': registry.npmjs.org/@esbuild/linux-loong64@0.25.12
+      '@esbuild/linux-mips64el': registry.npmjs.org/@esbuild/linux-mips64el@0.25.12
+      '@esbuild/linux-ppc64': registry.npmjs.org/@esbuild/linux-ppc64@0.25.12
+      '@esbuild/linux-riscv64': registry.npmjs.org/@esbuild/linux-riscv64@0.25.12
+      '@esbuild/linux-s390x': registry.npmjs.org/@esbuild/linux-s390x@0.25.12
+      '@esbuild/linux-x64': registry.npmjs.org/@esbuild/linux-x64@0.25.12
+      '@esbuild/netbsd-arm64': registry.npmjs.org/@esbuild/netbsd-arm64@0.25.12
+      '@esbuild/netbsd-x64': registry.npmjs.org/@esbuild/netbsd-x64@0.25.12
+      '@esbuild/openbsd-arm64': registry.npmjs.org/@esbuild/openbsd-arm64@0.25.12
+      '@esbuild/openbsd-x64': registry.npmjs.org/@esbuild/openbsd-x64@0.25.12
+      '@esbuild/openharmony-arm64': registry.npmjs.org/@esbuild/openharmony-arm64@0.25.12
+      '@esbuild/sunos-x64': registry.npmjs.org/@esbuild/sunos-x64@0.25.12
+      '@esbuild/win32-arm64': registry.npmjs.org/@esbuild/win32-arm64@0.25.12
+      '@esbuild/win32-ia32': registry.npmjs.org/@esbuild/win32-ia32@0.25.12
+      '@esbuild/win32-x64': registry.npmjs.org/@esbuild/win32-x64@0.25.12
+    dev: true
+
+  registry.npmjs.org/escalade@3.2.0:
+    resolution: {integrity: sha512-WUj2qlxaQtO4g6Pq5c29GTcWGDyd8itL8zTlipgECz3JesAiiOKotd8JU6otB3PACgG6xkJUyVhboMS+bje/jA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/escalade/-/escalade-3.2.0.tgz}
+    name: escalade
+    version: 3.2.0
+    engines: {node: '>=6'}
+    dev: true
+
+  registry.npmjs.org/escape-string-regexp@5.0.0:
+    resolution: {integrity: sha512-/veY75JbMK4j1yjvuUxuVsiS/hr/4iHs9FTT6cgTexxdE0Ly/glccBAkloH/DofkjRbZU3bnoj38mOmhkZ0lHw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/escape-string-regexp/-/escape-string-regexp-5.0.0.tgz}
+    name: escape-string-regexp
+    version: 5.0.0
+    engines: {node: '>=12'}
+    dev: false
+
+  registry.npmjs.org/estree-util-is-identifier-name@3.0.0:
+    resolution: {integrity: sha512-hFtqIDZTIUZ9BXLb8y4pYGyk6+wekIivNVTcmvk8NoOh+VeRn5y6cEHzbURrWbfp1fIqdVipilzj+lfaadNZmg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/estree-util-is-identifier-name/-/estree-util-is-identifier-name-3.0.0.tgz}
+    name: estree-util-is-identifier-name
+    version: 3.0.0
+    dev: false
+
+  registry.npmjs.org/estree-walker@3.0.3:
+    resolution: {integrity: sha512-7RUKfXgSMMkzt6ZuXmqapOurLGPPfgj6l9uRZ7lRGolvk0y2yocc35LdcxKC5PQZdn2DMqioAQ2NoWcrTKmm6g==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/estree-walker/-/estree-walker-3.0.3.tgz}
+    name: estree-walker
+    version: 3.0.3
+    dependencies:
+      '@types/estree': registry.npmjs.org/@types/estree@1.0.10
+    dev: true
+
+  registry.npmjs.org/expect-type@1.4.0:
+    resolution: {integrity: sha512-KfYbmpRm0VbLjEvVa9yGwCi9GI34xvi7A/HXYWQO65CSD2u3MczUJSuwXKFIxlGsgBQizV9q5J9NHj4VG0n+pA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/expect-type/-/expect-type-1.4.0.tgz}
+    name: expect-type
+    version: 1.4.0
+    engines: {node: '>=12.0.0'}
+    dev: true
+
+  registry.npmjs.org/extend@3.0.2:
+    resolution: {integrity: sha512-fjquC59cD7CyW6urNXK0FBufkZcoiGG80wTuPujX590cB5Ttln20E2UB4S/WARVqhXffZl2LNgS+gQdPIIim/g==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/extend/-/extend-3.0.2.tgz}
+    name: extend
+    version: 3.0.2
+    dev: false
+
+  registry.npmjs.org/fdir@6.5.0(picomatch@4.0.7):
+    resolution: {integrity: sha512-tIbYtZbucOs0BRGqPJkshJUYdL+SDH7dVM8gjy+ERp3WAUjLEFJE+02kanyHtwjWOnwrKYBiwAmM0p4kLJAnXg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz}
+    id: registry.npmjs.org/fdir/6.5.0
+    name: fdir
+    version: 6.5.0
+    engines: {node: '>=12.0.0'}
+    peerDependencies:
+      picomatch: ^3 || ^4
+    peerDependenciesMeta:
+      picomatch:
+        optional: true
+    dependencies:
+      picomatch: registry.npmjs.org/picomatch@4.0.7
+    dev: true
+
+  registry.npmjs.org/fflate@0.8.3:
+    resolution: {integrity: sha512-tbZNuJrLwGUp3zshBtdy4W+ORxZuIh8a5ilyIEQDC5rY1f3U20JMry0Ll3WBzU58EZKsEuJFXhb5gwv8CsPvgA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/fflate/-/fflate-0.8.3.tgz}
+    name: fflate
+    version: 0.8.3
+    dev: true
+
+  registry.npmjs.org/fsevents@2.3.2:
+    resolution: {integrity: sha512-xiqMQR4xAeHTuB9uWm+fFRcIOgKBMiOBP+eXiyT7jsgVCq1bkVygt00oASowB7EdtpOHaaPgKt812P9ab+DDKA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/fsevents/-/fsevents-2.3.2.tgz}
+    name: fsevents
+    version: 2.3.2
+    engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
+    os: [darwin]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/fsevents@2.3.3:
+    resolution: {integrity: sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmMMqqHGS65C3vvB0YHrgF+B1YmZ3441tMj5n63k0212XNoJwzlhffQw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/fsevents/-/fsevents-2.3.3.tgz}
+    name: fsevents
+    version: 2.3.3
+    engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
+    os: [darwin]
+    requiresBuild: true
+    dev: true
+    optional: true
+
+  registry.npmjs.org/gensync@1.0.0-beta.2:
+    resolution: {integrity: sha512-3hN7NaskYvMDLQY55gnW3NQ+mesEAepTqlg+VEbj7zzqEMBVNhzcGYYeqFo/TlYz6eQiFcp1HcsCZO+nGgS8zg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/gensync/-/gensync-1.0.0-beta.2.tgz}
+    name: gensync
+    version: 1.0.0-beta.2
+    engines: {node: '>=6.9.0'}
+    dev: true
+
+  registry.npmjs.org/graceful-fs@4.2.12:
+    resolution: {integrity: sha512-iuyGF2E4oafQfPsRrG2wtY2ILupMhvtdrhzrxB+0VcjsPpSPttpfYdjnGFGsTi5MaJFjI1jOKHPQ6UTbTj9TAw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/graceful-fs/-/graceful-fs-4.2.12.tgz}
+    name: graceful-fs
+    version: 4.2.12
+    dev: false
+
+  registry.npmjs.org/hast-util-sanitize@5.0.2:
+    resolution: {integrity: sha512-3yTWghByc50aGS7JlGhk61SPenfE/p1oaFeNwkOOyrscaOkMGrcW9+Cy/QAIOBpZxP1yqDIzFMR0+Np0i0+usg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/hast-util-sanitize/-/hast-util-sanitize-5.0.2.tgz}
+    name: hast-util-sanitize
+    version: 5.0.2
+    dependencies:
+      '@types/hast': registry.npmjs.org/@types/hast@3.0.5
+      '@ungap/structured-clone': registry.npmjs.org/@ungap/structured-clone@1.4.0
+      unist-util-position: registry.npmjs.org/unist-util-position@5.0.0
+    dev: false
+
+  registry.npmjs.org/hast-util-to-jsx-runtime@2.3.7:
+    resolution: {integrity: sha512-F7DNV2NMcTxA4GqPVHnXzX+mpoPHAIY9rJAVH3CZ1FdBZOcBUEjUuvMkMpHVs/sicEtznh9tMGj5WUR9S4E2rg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/hast-util-to-jsx-runtime/-/hast-util-to-jsx-runtime-2.3.7.tgz}
+    name: hast-util-to-jsx-runtime
+    version: 2.3.7
+    dependencies:
+      '@types/estree': registry.npmjs.org/@types/estree@1.0.10
+      '@types/hast': registry.npmjs.org/@types/hast@3.0.5
+      '@types/unist': registry.npmjs.org/@types/unist@3.0.3
+      comma-separated-tokens: registry.npmjs.org/comma-separated-tokens@2.0.3
+      devlop: registry.npmjs.org/devlop@1.1.0
+      estree-util-is-identifier-name: registry.npmjs.org/estree-util-is-identifier-name@3.0.0
+      hast-util-whitespace: registry.npmjs.org/hast-util-whitespace@3.0.0
+      mdast-util-mdx-expression: registry.npmjs.org/mdast-util-mdx-expression@2.0.1
+      mdast-util-mdx-jsx: registry.npmjs.org/mdast-util-mdx-jsx@3.2.2
+      mdast-util-mdxjs-esm: registry.npmjs.org/mdast-util-mdxjs-esm@2.0.1
+      property-information: registry.npmjs.org/property-information@7.2.0
+      space-separated-tokens: registry.npmjs.org/space-separated-tokens@2.0.2
+      style-to-object: registry.npmjs.org/style-to-object@2.0.2
+      unist-util-position: registry.npmjs.org/unist-util-position@5.0.0
+      vfile-message: registry.npmjs.org/vfile-message@4.0.4
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  registry.npmjs.org/hast-util-whitespace@3.0.0:
+    resolution: {integrity: sha512-88JUN06ipLwsnv+dVn+OIYOvAuvBMy/Qoi6O7mQHxdPXpjy+Cd6xRkWwux7DKO+4sYILtLBRIKgsdpS2gQc7qw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/hast-util-whitespace/-/hast-util-whitespace-3.0.0.tgz}
+    name: hast-util-whitespace
+    version: 3.0.0
+    dependencies:
+      '@types/hast': registry.npmjs.org/@types/hast@3.0.5
+    dev: false
+
+  registry.npmjs.org/highlight.js@11.12.0:
+    resolution: {integrity: sha512-nbfWpyRMcMrPMmDwJB+dhX/eiaPKtc2RB+0QZskqJ3WjRA/FDS0e9hZrx8EC/lbEv8gXy98FcDbNa/dspAaJMg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/highlight.js/-/highlight.js-11.12.0.tgz}
+    name: highlight.js
+    version: 11.12.0
+    engines: {node: '>=12.0.0'}
+    dev: false
+
+  registry.npmjs.org/html-encoding-sniffer@7.0.0:
+    resolution: {integrity: sha512-UikN5yr7xsCDAq87Or5or0PAlD3HJJOKVzM05az588WnpDJ4Ux7a2A53Qi6gofGg2/EtvF/H4hCi/TXfCW4Y6w==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/html-encoding-sniffer/-/html-encoding-sniffer-7.0.0.tgz}
+    name: html-encoding-sniffer
+    version: 7.0.0
+    engines: {node: ^22.13.0 || >=24.0.0}
+    dependencies:
+      '@exodus/bytes': registry.npmjs.org/@exodus/bytes@1.16.0
+    transitivePeerDependencies:
+      - '@noble/hashes'
+    dev: true
+
+  registry.npmjs.org/html-url-attributes@3.0.1:
+    resolution: {integrity: sha512-ol6UPyBWqsrO6EJySPz2O7ZSr856WDrEzM5zMqp+FJJLGMW35cLYmmZnl0vztAZxRUoNZJFTCohfjuIJ8I4QBQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/html-url-attributes/-/html-url-attributes-3.0.1.tgz}
+    name: html-url-attributes
+    version: 3.0.1
+    dev: false
+
+  registry.npmjs.org/indent-string@4.0.0:
+    resolution: {integrity: sha512-EdDDZu4A2OyIK7Lr/2zG+w5jmbuk1DVBnEwREQvBzspBJkCEbRa8GxU1lghYcaGJCnRWibjDXlq779X1/y5xwg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/indent-string/-/indent-string-4.0.0.tgz}
+    name: indent-string
+    version: 4.0.0
+    engines: {node: '>=8'}
+    dev: true
+
+  registry.npmjs.org/inline-style-parser@0.2.9:
+    resolution: {integrity: sha512-IttN8BqKLxzUrnTqHI+/hwAJQItBAUjdoHERCDv+oOuX48VP6bzW8+QjOXSfoevzq3YrYAwX1uLHp8TqO9yIeg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/inline-style-parser/-/inline-style-parser-0.2.9.tgz}
+    name: inline-style-parser
+    version: 0.2.9
+    dev: false
+
+  registry.npmjs.org/is-alphabetical@2.0.1:
+    resolution: {integrity: sha512-FWyyY60MeTNyeSRpkM2Iry0G9hpr7/9kD40mD/cGQEuilcZYS4okz8SN2Q6rLCJ8gbCt6fN+rC+6tMGS99LaxQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/is-alphabetical/-/is-alphabetical-2.0.1.tgz}
+    name: is-alphabetical
+    version: 2.0.1
+
+  registry.npmjs.org/is-alphanumerical@2.0.1:
+    resolution: {integrity: sha512-hmbYhX/9MUMF5uh7tOXyK/n0ZvWpad5caBA17GsC6vyuCqaWliRG5K1qS9inmUhEMaOBIW7/whAnSwveW/LtZw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/is-alphanumerical/-/is-alphanumerical-2.0.1.tgz}
+    name: is-alphanumerical
+    version: 2.0.1
+    dependencies:
+      is-alphabetical: registry.npmjs.org/is-alphabetical@2.0.1
+      is-decimal: registry.npmjs.org/is-decimal@2.0.1
+
+  registry.npmjs.org/is-decimal@2.0.1:
+    resolution: {integrity: sha512-AAB9hiomQs5DXWcRB1rqsxGUstbRroFOPPVAomNk/3XHR5JyEZChOyTWe2oayKnsSsr/kcGqF+z6yuH6HHpN0A==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/is-decimal/-/is-decimal-2.0.1.tgz}
+    name: is-decimal
+    version: 2.0.1
+
+  registry.npmjs.org/is-hexadecimal@2.0.1:
+    resolution: {integrity: sha512-DgZQp241c8oO6cA1SbTEWiXeoxV42vlcJxgH+B3hi1AiqqKruZR3ZGF8In3fj4+/y/7rHvlOZLZtgJ/4ttYGZg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/is-hexadecimal/-/is-hexadecimal-2.0.1.tgz}
+    name: is-hexadecimal
+    version: 2.0.1
+    dev: false
+
+  registry.npmjs.org/is-plain-obj@4.1.0:
+    resolution: {integrity: sha512-+Pgi+vMuUNkJyExiMBt5IlFoMyKnr5zhJ4Uspz58WOhBF5QoIZkFyNHIbBAtHwzVAgk5RtndVNsDRN61/mmDqg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/is-plain-obj/-/is-plain-obj-4.1.0.tgz}
+    name: is-plain-obj
+    version: 4.1.0
+    engines: {node: '>=12'}
+    dev: false
+
+  registry.npmjs.org/is-potential-custom-element-name@1.0.1:
+    resolution: {integrity: sha512-bCYeRA2rVibKZd+s2625gGnGF/t7DSqDs4dP7CrLA1m7jKWz6pps0LpYLJN8Q64HtmPKJ1hrN3nzPNKFEKOUiQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/is-potential-custom-element-name/-/is-potential-custom-element-name-1.0.1.tgz}
+    name: is-potential-custom-element-name
+    version: 1.0.1
+    dev: true
+
+  registry.npmjs.org/js-tokens@4.0.0:
+    resolution: {integrity: sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/js-tokens/-/js-tokens-4.0.0.tgz}
+    name: js-tokens
+    version: 4.0.0
+    dev: true
+
+  registry.npmjs.org/jsdom@31.0.1:
+    resolution: {integrity: sha512-CbhJL8ZQg3eKswxSZth4QO9tW0jPIhmR0vtSXQSbKSfWbwIT6hoRc17wdHIVTQ43KI0mdV5iTJr3281IDgVZ5g==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/jsdom/-/jsdom-31.0.1.tgz}
+    name: jsdom
+    version: 31.0.1
+    engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
+    peerDependencies:
+      '@napi-rs/canvas': ^1.0.13
+    peerDependenciesMeta:
+      '@napi-rs/canvas':
+        optional: true
+    dependencies:
+      '@exodus/bytes': registry.npmjs.org/@exodus/bytes@1.16.0
+      bcp-47: registry.npmjs.org/bcp-47@2.1.2
+      bcp-47-match: registry.npmjs.org/bcp-47-match@2.0.3
+      data-urls: registry.npmjs.org/data-urls@8.0.0
+      decimal.js: registry.npmjs.org/decimal.js@10.6.0
+      html-encoding-sniffer: registry.npmjs.org/html-encoding-sniffer@7.0.0
+      is-potential-custom-element-name: registry.npmjs.org/is-potential-custom-element-name@1.0.1
+      lru-cache: registry.npmjs.org/lru-cache@11.5.3
+      parse5: registry.npmjs.org/parse5@8.1.1
+      parse5-parser-stream: registry.npmjs.org/parse5-parser-stream@8.1.1
+      saxes: registry.npmjs.org/saxes@6.0.0
+      tough-cookie: registry.npmjs.org/tough-cookie@6.1.0
+      undici: registry.npmjs.org/undici@8.13.1
+      w3c-xmlserializer: registry.npmjs.org/w3c-xmlserializer@6.0.0
+      webidl-conversions: registry.npmjs.org/webidl-conversions@8.0.1
+      whatwg-mimetype: registry.npmjs.org/whatwg-mimetype@5.0.0
+      whatwg-url: registry.npmjs.org/whatwg-url@17.3.0
+      xml-name-validator: registry.npmjs.org/xml-name-validator@5.0.0
+    transitivePeerDependencies:
+      - '@noble/hashes'
+    dev: true
+
+  registry.npmjs.org/jsesc@3.1.0:
+    resolution: {integrity: sha512-/sM3dO2FOzXjKQhJuo0Q173wf2KOo8t4I8vHy6lF9poUp7bKT0/NHE8fPX23PwfhnykfqnC2xRxOnVw5XuGIaA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/jsesc/-/jsesc-3.1.0.tgz}
+    name: jsesc
+    version: 3.1.0
+    engines: {node: '>=6'}
+    hasBin: true
+    dev: true
+
+  registry.npmjs.org/json5@2.2.3:
+    resolution: {integrity: sha512-XmOWe7eyHYH14cLdVPoyg+GOH3rYX++KpzrylJwSW98t3Nk+U8XOl8FWKOgwtzdb8lXGf6zYwDUzeHMWfxasyg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/json5/-/json5-2.2.3.tgz}
+    name: json5
+    version: 2.2.3
+    engines: {node: '>=6'}
+    hasBin: true
+    dev: true
+
+  registry.npmjs.org/longest-streak@3.1.0:
+    resolution: {integrity: sha512-9Ri+o0JYgehTaVBBDoMqIl8GXtbWg711O3srftcHhZ0dqnETqLaoIK0x17fUw9rFSlK/0NlsKe0Ahhyl5pXE2g==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/longest-streak/-/longest-streak-3.1.0.tgz}
+    name: longest-streak
+    version: 3.1.0
+    dev: false
+
+  registry.npmjs.org/loupe@3.2.1:
+    resolution: {integrity: sha512-CdzqowRJCeLU72bHvWqwRBBlLcMEtIvGrlvef74kMnV2AolS9Y8xUv1I0U/MNAWMhBlKIoyuEgoJ0t/bbwHbLQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/loupe/-/loupe-3.2.1.tgz}
+    name: loupe
+    version: 3.2.1
+    dev: true
+
+  registry.npmjs.org/lru-cache@11.5.3:
+    resolution: {integrity: sha512-U4N8FgzmWxc8k1VH8Kr6lQg18U7Fjvby6wXHVRX/ZZ7IwWbRMgrRbP0Wrb5q5NVinryp4SQampHKdvtecItxUg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/lru-cache/-/lru-cache-11.5.3.tgz}
+    name: lru-cache
+    version: 11.5.3
+    engines: {node: 20 || >=22}
+    dev: true
+
+  registry.npmjs.org/lru-cache@5.1.1:
+    resolution: {integrity: sha512-KpNARQA3Iwv+jTA0utUVVbrh+Jlrr1Fv0e56GGzAFOXN7dk/FviaDW8LHmK52DlcH4WP2n6gI8vN1aesBFgo9w==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/lru-cache/-/lru-cache-5.1.1.tgz}
+    name: lru-cache
+    version: 5.1.1
+    dependencies:
+      yallist: registry.npmjs.org/yallist@3.1.1
+    dev: true
+
+  registry.npmjs.org/lz-string@1.5.0:
+    resolution: {integrity: sha512-h5bgJWpxJNswbU7qCrV0tIKQCaS3blPDrqKWx+QxzuzL1zGUzij9XCWLrSLsJPu5t+eWA/ycetzYAO5IOMcWAQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/lz-string/-/lz-string-1.5.0.tgz}
+    name: lz-string
+    version: 1.5.0
+    hasBin: true
+    dev: true
+
+  registry.npmjs.org/magic-string@0.30.21:
+    resolution: {integrity: sha512-vd2F4YUyEXKGcLHoq+TEyCjxueSeHnFxyyjNp80yg0XV4vUhnDer/lvvlqM/arB5bXQN5K2/3oinyCRyx8T2CQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/magic-string/-/magic-string-0.30.21.tgz}
+    name: magic-string
+    version: 0.30.21
+    dependencies:
+      '@jridgewell/sourcemap-codec': registry.npmjs.org/@jridgewell/sourcemap-codec@1.6.0
+    dev: true
+
+  registry.npmjs.org/markdown-table@3.1.0:
+    resolution: {integrity: sha512-xpeSCdM+B+6P3ncfgaB7FoDbtJ30xAe6Z18TGT7AgXJsHqCElCICZovQqdRMm7kHgpTyYv36EupqewoFFSB8vw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/markdown-table/-/markdown-table-3.1.0.tgz}
+    name: markdown-table
+    version: 3.1.0
+    dev: false
+
+  registry.npmjs.org/mdast-util-find-and-replace@3.0.5:
+    resolution: {integrity: sha512-of3wZLEBWpK8mSYy8wmKnwyxfUKjhCkXxGLz45DVBqfcahTP37LscCK+0oAZh+ReZ5OunPDkB2zdGMIxrojLhw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/mdast-util-find-and-replace/-/mdast-util-find-and-replace-3.0.5.tgz}
+    name: mdast-util-find-and-replace
+    version: 3.0.5
+    dependencies:
+      '@types/mdast': registry.npmjs.org/@types/mdast@4.0.4
+      escape-string-regexp: registry.npmjs.org/escape-string-regexp@5.0.0
+      unist-util-is: registry.npmjs.org/unist-util-is@6.0.1
+      unist-util-visit-parents: registry.npmjs.org/unist-util-visit-parents@6.1.0
+    dev: false
+
+  registry.npmjs.org/mdast-util-from-markdown@2.1.0:
+    resolution: {integrity: sha512-KRLgmPaP2H1ul2bpoJkOS+9pAcDAAj9Nu1mqLnh8NLeJG5tlvj42TH80PIGBpROWlRXLk0lDrWNuZCFy/tsB4A==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/mdast-util-from-markdown/-/mdast-util-from-markdown-2.1.0.tgz}
+    name: mdast-util-from-markdown
+    version: 2.1.0
+    dependencies:
+      '@types/mdast': registry.npmjs.org/@types/mdast@4.0.4
+      '@types/unist': registry.npmjs.org/@types/unist@3.0.3
+      decode-named-character-reference: registry.npmjs.org/decode-named-character-reference@1.3.0
+      devlop: registry.npmjs.org/devlop@1.1.0
+      mdast-util-to-string: registry.npmjs.org/mdast-util-to-string@4.0.0
+      micromark: registry.npmjs.org/micromark@4.0.3
+      micromark-util-decode-numeric-character-reference: registry.npmjs.org/micromark-util-decode-numeric-character-reference@2.0.2
+      micromark-util-decode-string: registry.npmjs.org/micromark-util-decode-string@2.0.1
+      micromark-util-normalize-identifier: registry.npmjs.org/micromark-util-normalize-identifier@2.0.1
+      micromark-util-symbol: registry.npmjs.org/micromark-util-symbol@2.0.1
+      micromark-util-types: registry.npmjs.org/micromark-util-types@2.0.3
+      unist-util-stringify-position: registry.npmjs.org/unist-util-stringify-position@4.0.0
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  registry.npmjs.org/mdast-util-gfm-autolink-literal@2.1.2:
+    resolution: {integrity: sha512-rAlbZBGZfv2YRr6lSFGHTN305KkNawOYRRlbldFyPHnTlHJZwlGdzVwyIDvr3fxbhRbmJOSZc06c8H5Fgfu8Ng==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/mdast-util-gfm-autolink-literal/-/mdast-util-gfm-autolink-literal-2.1.2.tgz}
+    name: mdast-util-gfm-autolink-literal
+    version: 2.1.2
+    dependencies:
+      '@types/mdast': registry.npmjs.org/@types/mdast@4.0.4
+      ccount: registry.npmjs.org/ccount@2.0.1
+      devlop: registry.npmjs.org/devlop@1.1.0
+      mdast-util-find-and-replace: registry.npmjs.org/mdast-util-find-and-replace@3.0.5
+      micromark-util-character: registry.npmjs.org/micromark-util-character@2.1.1
+    dev: false
+
+  registry.npmjs.org/mdast-util-gfm-footnote@2.1.0:
+    resolution: {integrity: sha512-sqpDWlsHn7Ac9GNZQMeUzPQSMzR6Wv0WKRNvQRg0KqHh02fpTz69Qc1QSseNX29bhz1ROIyNyxExfawVKTm1GQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/mdast-util-gfm-footnote/-/mdast-util-gfm-footnote-2.1.0.tgz}
+    name: mdast-util-gfm-footnote
+    version: 2.1.0
+    dependencies:
+      '@types/mdast': registry.npmjs.org/@types/mdast@4.0.4
+      devlop: registry.npmjs.org/devlop@1.1.0
+      mdast-util-from-markdown: registry.npmjs.org/mdast-util-from-markdown@2.1.0
+      mdast-util-to-markdown: registry.npmjs.org/mdast-util-to-markdown@2.2.4
+      micromark-util-normalize-identifier: registry.npmjs.org/micromark-util-normalize-identifier@2.0.1
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  registry.npmjs.org/mdast-util-gfm-strikethrough@2.0.1:
+    resolution: {integrity: sha512-OuJHqvr455pwu2OaOrir7dbzqs4jlWKOtlu9L6GjcIjjQwNyw02VntQsr/Ek6/A13vgnXfUhBekWRUP1OkNivw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/mdast-util-gfm-strikethrough/-/mdast-util-gfm-strikethrough-2.0.1.tgz}
+    name: mdast-util-gfm-strikethrough
+    version: 2.0.1
+    dependencies:
+      '@types/mdast': registry.npmjs.org/@types/mdast@4.0.4
+      mdast-util-from-markdown: registry.npmjs.org/mdast-util-from-markdown@2.1.0
+      mdast-util-to-markdown: registry.npmjs.org/mdast-util-to-markdown@2.2.4
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  registry.npmjs.org/mdast-util-gfm-table@2.0.1:
+    resolution: {integrity: sha512-fiIjPrAy4kz68/eFbPHhsiWDGHhqUSVoU1XsfLM5DsEPXw7MxgiVVyulUggFRckVWeT1KXQXkg5vm3kv4oMSOA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/mdast-util-gfm-table/-/mdast-util-gfm-table-2.0.1.tgz}
+    name: mdast-util-gfm-table
+    version: 2.0.1
+    dependencies:
+      '@types/mdast': registry.npmjs.org/@types/mdast@4.0.4
+      devlop: registry.npmjs.org/devlop@1.1.0
+      markdown-table: registry.npmjs.org/markdown-table@3.1.0
+      mdast-util-from-markdown: registry.npmjs.org/mdast-util-from-markdown@2.1.0
+      mdast-util-to-markdown: registry.npmjs.org/mdast-util-to-markdown@2.2.4
+      mdast-util-to-string: registry.npmjs.org/mdast-util-to-string@4.0.0
+      unist-util-visit: registry.npmjs.org/unist-util-visit@5.2.0
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  registry.npmjs.org/mdast-util-gfm-task-list-item@2.0.1:
+    resolution: {integrity: sha512-jXVO1hvB2hs82g1esi7I9nIJDqiijbQLIyH2jDUb5s7jIAZMr/79h0VHSq7XHKTqpLARRm+DDNjduB7S9+6XZA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/mdast-util-gfm-task-list-item/-/mdast-util-gfm-task-list-item-2.0.1.tgz}
+    name: mdast-util-gfm-task-list-item
+    version: 2.0.1
+    dependencies:
+      '@types/mdast': registry.npmjs.org/@types/mdast@4.0.4
+      devlop: registry.npmjs.org/devlop@1.1.0
+      mdast-util-from-markdown: registry.npmjs.org/mdast-util-from-markdown@2.1.0
+      mdast-util-to-markdown: registry.npmjs.org/mdast-util-to-markdown@2.2.4
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  registry.npmjs.org/mdast-util-gfm@3.1.0:
+    resolution: {integrity: sha512-0ulfdQOM3ysHhCJ1p06l0b0VKlhU0wuQs3thxZQagjcjPrlFRqY215uZGHHJan9GEAXd9MbfPjFJz+qMkVR6zQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/mdast-util-gfm/-/mdast-util-gfm-3.1.0.tgz}
+    name: mdast-util-gfm
+    version: 3.1.0
+    dependencies:
+      mdast-util-from-markdown: registry.npmjs.org/mdast-util-from-markdown@2.1.0
+      mdast-util-gfm-autolink-literal: registry.npmjs.org/mdast-util-gfm-autolink-literal@2.1.2
+      mdast-util-gfm-footnote: registry.npmjs.org/mdast-util-gfm-footnote@2.1.0
+      mdast-util-gfm-strikethrough: registry.npmjs.org/mdast-util-gfm-strikethrough@2.0.1
+      mdast-util-gfm-table: registry.npmjs.org/mdast-util-gfm-table@2.0.1
+      mdast-util-gfm-task-list-item: registry.npmjs.org/mdast-util-gfm-task-list-item@2.0.1
+      mdast-util-to-markdown: registry.npmjs.org/mdast-util-to-markdown@2.2.4
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  registry.npmjs.org/mdast-util-mdx-expression@2.0.1:
+    resolution: {integrity: sha512-J6f+9hUp+ldTZqKRSg7Vw5V6MqjATc+3E4gf3CFNcuZNWD8XdyI6zQ8GqH7f8169MM6P7hMBRDVGnn7oHB9kXQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/mdast-util-mdx-expression/-/mdast-util-mdx-expression-2.0.1.tgz}
+    name: mdast-util-mdx-expression
+    version: 2.0.1
+    dependencies:
+      '@types/estree-jsx': registry.npmjs.org/@types/estree-jsx@1.0.5
+      '@types/hast': registry.npmjs.org/@types/hast@3.0.5
+      '@types/mdast': registry.npmjs.org/@types/mdast@4.0.4
+      devlop: registry.npmjs.org/devlop@1.1.0
+      mdast-util-from-markdown: registry.npmjs.org/mdast-util-from-markdown@2.1.0
+      mdast-util-to-markdown: registry.npmjs.org/mdast-util-to-markdown@2.2.4
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  registry.npmjs.org/mdast-util-mdx-jsx@3.2.2:
+    resolution: {integrity: sha512-/0FHaZMv2fSjIL3z/NYmXnQTSdzYyamPpI1BXpSCngTUqpSvMNIlERa26ABz+Z6UFQbrh3I5Yhzp448WZsPfMA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/mdast-util-mdx-jsx/-/mdast-util-mdx-jsx-3.2.2.tgz}
+    name: mdast-util-mdx-jsx
+    version: 3.2.2
+    dependencies:
+      '@types/estree-jsx': registry.npmjs.org/@types/estree-jsx@1.0.5
+      '@types/hast': registry.npmjs.org/@types/hast@3.0.5
+      '@types/mdast': registry.npmjs.org/@types/mdast@4.0.4
+      '@types/unist': registry.npmjs.org/@types/unist@3.0.3
+      ccount: registry.npmjs.org/ccount@2.0.1
+      devlop: registry.npmjs.org/devlop@1.1.0
+      mdast-util-from-markdown: registry.npmjs.org/mdast-util-from-markdown@2.1.0
+      mdast-util-to-markdown: registry.npmjs.org/mdast-util-to-markdown@2.2.4
+      parse-entities: registry.npmjs.org/parse-entities@4.0.2
+      stringify-entities: registry.npmjs.org/stringify-entities@4.0.5
+      unist-util-stringify-position: registry.npmjs.org/unist-util-stringify-position@4.0.0
+      vfile-message: registry.npmjs.org/vfile-message@4.0.4
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  registry.npmjs.org/mdast-util-mdxjs-esm@2.0.1:
+    resolution: {integrity: sha512-EcmOpxsZ96CvlP03NghtH1EsLtr0n9Tm4lPUJUBccV9RwUOneqSycg19n5HGzCf+10LozMRSObtVr3ee1WoHtg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/mdast-util-mdxjs-esm/-/mdast-util-mdxjs-esm-2.0.1.tgz}
+    name: mdast-util-mdxjs-esm
+    version: 2.0.1
+    dependencies:
+      '@types/estree-jsx': registry.npmjs.org/@types/estree-jsx@1.0.5
+      '@types/hast': registry.npmjs.org/@types/hast@3.0.5
+      '@types/mdast': registry.npmjs.org/@types/mdast@4.0.4
+      devlop: registry.npmjs.org/devlop@1.1.0
+      mdast-util-from-markdown: registry.npmjs.org/mdast-util-from-markdown@2.1.0
+      mdast-util-to-markdown: registry.npmjs.org/mdast-util-to-markdown@2.2.4
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  registry.npmjs.org/mdast-util-phrasing@4.1.0:
+    resolution: {integrity: sha512-TqICwyvJJpBwvGAMZjj4J2n0X8QWp21b9l0o7eXyVJ25YNWYbJDVIyD1bZXE6WtV6RmKJVYmQAKWa0zWOABz2w==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/mdast-util-phrasing/-/mdast-util-phrasing-4.1.0.tgz}
+    name: mdast-util-phrasing
+    version: 4.1.0
+    dependencies:
+      '@types/mdast': registry.npmjs.org/@types/mdast@4.0.4
+      unist-util-is: registry.npmjs.org/unist-util-is@6.0.1
+    dev: false
+
+  registry.npmjs.org/mdast-util-to-hast@13.2.2:
+    resolution: {integrity: sha512-l2pnmOuqs+SGLVpTVXnRLQu5v1AzvDe181404fbXzzqObVxrAnnVxapAP27pUwzLBL/ABIkgUhGlPVU7QSvIFg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/mdast-util-to-hast/-/mdast-util-to-hast-13.2.2.tgz}
+    name: mdast-util-to-hast
+    version: 13.2.2
+    dependencies:
+      '@types/hast': registry.npmjs.org/@types/hast@3.0.5
+      '@types/mdast': registry.npmjs.org/@types/mdast@4.0.4
+      '@ungap/structured-clone': registry.npmjs.org/@ungap/structured-clone@1.4.0
+      devlop: registry.npmjs.org/devlop@1.1.0
+      micromark-util-sanitize-uri: registry.npmjs.org/micromark-util-sanitize-uri@2.0.1
+      trim-lines: registry.npmjs.org/trim-lines@3.0.1
+      unist-util-position: registry.npmjs.org/unist-util-position@5.0.0
+      unist-util-visit: registry.npmjs.org/unist-util-visit@5.2.0
+      vfile: registry.npmjs.org/vfile@6.0.3
+    dev: false
+
+  registry.npmjs.org/mdast-util-to-markdown@2.2.4:
+    resolution: {integrity: sha512-aCsogoZ2Oz1EItAlC12A+/uGuzp+CWlDU0xZ3o5jbJaepLsOu2tlxpvHslnX5dRhspD1gxNVkBtYG0yMiIpXoQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/mdast-util-to-markdown/-/mdast-util-to-markdown-2.2.4.tgz}
+    name: mdast-util-to-markdown
+    version: 2.2.4
+    dependencies:
+      '@types/mdast': registry.npmjs.org/@types/mdast@4.0.4
+      '@types/unist': registry.npmjs.org/@types/unist@3.0.3
+      longest-streak: registry.npmjs.org/longest-streak@3.1.0
+      mdast-util-phrasing: registry.npmjs.org/mdast-util-phrasing@4.1.0
+      mdast-util-to-string: registry.npmjs.org/mdast-util-to-string@4.0.0
+      micromark-util-character: registry.npmjs.org/micromark-util-character@2.1.1
+      micromark-util-classify-character: registry.npmjs.org/micromark-util-classify-character@2.0.1
+      micromark-util-decode-string: registry.npmjs.org/micromark-util-decode-string@2.0.1
+      micromark-util-html-tag-name: registry.npmjs.org/micromark-util-html-tag-name@2.0.1
+      unist-util-visit: registry.npmjs.org/unist-util-visit@5.2.0
+      zwitch: registry.npmjs.org/zwitch@2.0.4
+    dev: false
+
+  registry.npmjs.org/mdast-util-to-string@4.0.0:
+    resolution: {integrity: sha512-0H44vDimn51F0YwvxSJSm0eCDOJTRlmN0R1yBh4HLj9wiV1Dn0QoXGbvFAWj2hSItVTlCmBF1hqKlIyUBVFLPg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/mdast-util-to-string/-/mdast-util-to-string-4.0.0.tgz}
+    name: mdast-util-to-string
+    version: 4.0.0
+    dependencies:
+      '@types/mdast': registry.npmjs.org/@types/mdast@4.0.4
+    dev: false
+
+  registry.npmjs.org/micromark-core-commonmark@2.0.4:
+    resolution: {integrity: sha512-wxEeE8v8XVvOrxn1TZj74qYhAtTQsSqufHVS3uNVyT1MupXxhyaHk8/9xDNPh9BmL77QNDgWTkZ3RsYHB2ry7w==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/micromark-core-commonmark/-/micromark-core-commonmark-2.0.4.tgz}
+    name: micromark-core-commonmark
+    version: 2.0.4
+    dependencies:
+      decode-named-character-reference: registry.npmjs.org/decode-named-character-reference@1.3.0
+      devlop: registry.npmjs.org/devlop@1.1.0
+      micromark-factory-destination: registry.npmjs.org/micromark-factory-destination@2.0.1
+      micromark-factory-label: registry.npmjs.org/micromark-factory-label@2.0.1
+      micromark-factory-space: registry.npmjs.org/micromark-factory-space@2.1.0
+      micromark-factory-title: registry.npmjs.org/micromark-factory-title@2.0.1
+      micromark-factory-whitespace: registry.npmjs.org/micromark-factory-whitespace@2.0.1
+      micromark-util-character: registry.npmjs.org/micromark-util-character@2.1.1
+      micromark-util-chunked: registry.npmjs.org/micromark-util-chunked@2.0.1
+      micromark-util-classify-character: registry.npmjs.org/micromark-util-classify-character@2.0.1
+      micromark-util-edit-map: registry.npmjs.org/micromark-util-edit-map@1.0.0
+      micromark-util-html-tag-name: registry.npmjs.org/micromark-util-html-tag-name@2.0.1
+      micromark-util-normalize-identifier: registry.npmjs.org/micromark-util-normalize-identifier@2.0.1
+      micromark-util-resolve-all: registry.npmjs.org/micromark-util-resolve-all@2.0.1
+      micromark-util-subtokenize: registry.npmjs.org/micromark-util-subtokenize@2.1.0
+      micromark-util-symbol: registry.npmjs.org/micromark-util-symbol@2.0.1
+      micromark-util-types: registry.npmjs.org/micromark-util-types@2.0.3
+    dev: false
+
+  registry.npmjs.org/micromark-extension-gfm-autolink-literal@2.1.0:
+    resolution: {integrity: sha512-oOg7knzhicgQ3t4QCjCWgTmfNhvQbDDnJeVu9v81r7NltNCVmhPy1fJRX27pISafdjL+SVc4d3l48Gb6pbRypw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/micromark-extension-gfm-autolink-literal/-/micromark-extension-gfm-autolink-literal-2.1.0.tgz}
+    name: micromark-extension-gfm-autolink-literal
+    version: 2.1.0
+    dependencies:
+      micromark-util-character: registry.npmjs.org/micromark-util-character@2.1.1
+      micromark-util-sanitize-uri: registry.npmjs.org/micromark-util-sanitize-uri@2.0.1
+      micromark-util-symbol: registry.npmjs.org/micromark-util-symbol@2.0.1
+      micromark-util-types: registry.npmjs.org/micromark-util-types@2.0.3
+    dev: false
+
+  registry.npmjs.org/micromark-extension-gfm-footnote@2.1.0:
+    resolution: {integrity: sha512-/yPhxI1ntnDNsiHtzLKYnE3vf9JZ6cAisqVDauhp4CEHxlb4uoOTxOCJ+9s51bIB8U1N1FJ1RXOKTIlD5B/gqw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/micromark-extension-gfm-footnote/-/micromark-extension-gfm-footnote-2.1.0.tgz}
+    name: micromark-extension-gfm-footnote
+    version: 2.1.0
+    dependencies:
+      devlop: registry.npmjs.org/devlop@1.1.0
+      micromark-core-commonmark: registry.npmjs.org/micromark-core-commonmark@2.0.4
+      micromark-factory-space: registry.npmjs.org/micromark-factory-space@2.1.0
+      micromark-util-character: registry.npmjs.org/micromark-util-character@2.1.1
+      micromark-util-normalize-identifier: registry.npmjs.org/micromark-util-normalize-identifier@2.0.1
+      micromark-util-sanitize-uri: registry.npmjs.org/micromark-util-sanitize-uri@2.0.1
+      micromark-util-symbol: registry.npmjs.org/micromark-util-symbol@2.0.1
+      micromark-util-types: registry.npmjs.org/micromark-util-types@2.0.3
+    dev: false
+
+  registry.npmjs.org/micromark-extension-gfm-strikethrough@2.1.0:
+    resolution: {integrity: sha512-ADVjpOOkjz1hhkZLlBiYA9cR2Anf8F4HqZUO6e5eDcPQd0Txw5fxLzzxnEkSkfnD0wziSGiv7sYhk/ktvbf1uw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/micromark-extension-gfm-strikethrough/-/micromark-extension-gfm-strikethrough-2.1.0.tgz}
+    name: micromark-extension-gfm-strikethrough
+    version: 2.1.0
+    dependencies:
+      devlop: registry.npmjs.org/devlop@1.1.0
+      micromark-util-chunked: registry.npmjs.org/micromark-util-chunked@2.0.1
+      micromark-util-classify-character: registry.npmjs.org/micromark-util-classify-character@2.0.1
+      micromark-util-resolve-all: registry.npmjs.org/micromark-util-resolve-all@2.0.1
+      micromark-util-symbol: registry.npmjs.org/micromark-util-symbol@2.0.1
+      micromark-util-types: registry.npmjs.org/micromark-util-types@2.0.3
+    dev: false
+
+  registry.npmjs.org/micromark-extension-gfm-table@2.1.2:
+    resolution: {integrity: sha512-pRzm4kDTu0MjlmBkxmS9yYhw60nncfcEwu9NNdPFSQEFXS95ZKyIIyTSHu/o3ReBUrLKYEq+7YaXCRn/bPB4MA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/micromark-extension-gfm-table/-/micromark-extension-gfm-table-2.1.2.tgz}
+    name: micromark-extension-gfm-table
+    version: 2.1.2
+    dependencies:
+      devlop: registry.npmjs.org/devlop@1.1.0
+      micromark-factory-space: registry.npmjs.org/micromark-factory-space@2.1.0
+      micromark-util-character: registry.npmjs.org/micromark-util-character@2.1.1
+      micromark-util-symbol: registry.npmjs.org/micromark-util-symbol@2.0.1
+      micromark-util-types: registry.npmjs.org/micromark-util-types@2.0.3
+    dev: false
+
+  registry.npmjs.org/micromark-extension-gfm-tagfilter@2.0.0:
+    resolution: {integrity: sha512-xHlTOmuCSotIA8TW1mDIM6X2O1SiX5P9IuDtqGonFhEK0qgRI4yeC6vMxEV2dgyr2TiD+2PQ10o+cOhdVAcwfg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/micromark-extension-gfm-tagfilter/-/micromark-extension-gfm-tagfilter-2.0.0.tgz}
+    name: micromark-extension-gfm-tagfilter
+    version: 2.0.0
+    dependencies:
+      micromark-util-types: registry.npmjs.org/micromark-util-types@2.0.3
+    dev: false
+
+  registry.npmjs.org/micromark-extension-gfm-task-list-item@2.1.0:
+    resolution: {integrity: sha512-qIBZhqxqI6fjLDYFTBIa4eivDMnP+OZqsNwmQ3xNLE4Cxwc+zfQEfbs6tzAo2Hjq+bh6q5F+Z8/cksrLFYWQQw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/micromark-extension-gfm-task-list-item/-/micromark-extension-gfm-task-list-item-2.1.0.tgz}
+    name: micromark-extension-gfm-task-list-item
+    version: 2.1.0
+    dependencies:
+      devlop: registry.npmjs.org/devlop@1.1.0
+      micromark-factory-space: registry.npmjs.org/micromark-factory-space@2.1.0
+      micromark-util-character: registry.npmjs.org/micromark-util-character@2.1.1
+      micromark-util-symbol: registry.npmjs.org/micromark-util-symbol@2.0.1
+      micromark-util-types: registry.npmjs.org/micromark-util-types@2.0.3
+    dev: false
+
+  registry.npmjs.org/micromark-extension-gfm@3.0.0:
+    resolution: {integrity: sha512-vsKArQsicm7t0z2GugkCKtZehqUm31oeGBV/KVSorWSy8ZlNAv7ytjFhvaryUiCUJYqs+NoE6AFhpQvBTM6Q4w==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/micromark-extension-gfm/-/micromark-extension-gfm-3.0.0.tgz}
+    name: micromark-extension-gfm
+    version: 3.0.0
+    dependencies:
+      micromark-extension-gfm-autolink-literal: registry.npmjs.org/micromark-extension-gfm-autolink-literal@2.1.0
+      micromark-extension-gfm-footnote: registry.npmjs.org/micromark-extension-gfm-footnote@2.1.0
+      micromark-extension-gfm-strikethrough: registry.npmjs.org/micromark-extension-gfm-strikethrough@2.1.0
+      micromark-extension-gfm-table: registry.npmjs.org/micromark-extension-gfm-table@2.1.2
+      micromark-extension-gfm-tagfilter: registry.npmjs.org/micromark-extension-gfm-tagfilter@2.0.0
+      micromark-extension-gfm-task-list-item: registry.npmjs.org/micromark-extension-gfm-task-list-item@2.1.0
+      micromark-util-combine-extensions: registry.npmjs.org/micromark-util-combine-extensions@2.0.1
+      micromark-util-types: registry.npmjs.org/micromark-util-types@2.0.3
+    dev: false
+
+  registry.npmjs.org/micromark-factory-destination@2.0.1:
+    resolution: {integrity: sha512-Xe6rDdJlkmbFRExpTOmRj9N3MaWmbAgdpSrBQvCFqhezUn4AHqJHbaEnfbVYYiexVSs//tqOdY/DxhjdCiJnIA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/micromark-factory-destination/-/micromark-factory-destination-2.0.1.tgz}
+    name: micromark-factory-destination
+    version: 2.0.1
+    dependencies:
+      micromark-util-character: registry.npmjs.org/micromark-util-character@2.1.1
+      micromark-util-symbol: registry.npmjs.org/micromark-util-symbol@2.0.1
+      micromark-util-types: registry.npmjs.org/micromark-util-types@2.0.3
+    dev: false
+
+  registry.npmjs.org/micromark-factory-label@2.0.1:
+    resolution: {integrity: sha512-VFMekyQExqIW7xIChcXn4ok29YE3rnuyveW3wZQWWqF4Nv9Wk5rgJ99KzPvHjkmPXF93FXIbBp6YdW3t71/7Vg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/micromark-factory-label/-/micromark-factory-label-2.0.1.tgz}
+    name: micromark-factory-label
+    version: 2.0.1
+    dependencies:
+      devlop: registry.npmjs.org/devlop@1.1.0
+      micromark-util-character: registry.npmjs.org/micromark-util-character@2.1.1
+      micromark-util-symbol: registry.npmjs.org/micromark-util-symbol@2.0.1
+      micromark-util-types: registry.npmjs.org/micromark-util-types@2.0.3
+    dev: false
+
+  registry.npmjs.org/micromark-factory-space@2.1.0:
+    resolution: {integrity: sha512-fS8hnLIjnjvdQIj39Geug8wWsR0HrYZ43KShKxNfwT7t2LOHo/LbWZEzEaSOjwtjdCsjoE6syHhonEzW0zv0+Q==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/micromark-factory-space/-/micromark-factory-space-2.1.0.tgz}
+    name: micromark-factory-space
+    version: 2.1.0
+    dependencies:
+      micromark-util-character: registry.npmjs.org/micromark-util-character@2.1.1
+      micromark-util-types: registry.npmjs.org/micromark-util-types@2.0.3
+    dev: false
+
+  registry.npmjs.org/micromark-factory-title@2.0.1:
+    resolution: {integrity: sha512-5bZ+3CjhAd9eChYTHsjy6TGxpOFSKgKKJPJxr293jTbfry2KDoWkhBb6TcPVB4NmzaPhMs1Frm9AZH7OD4Cjzw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/micromark-factory-title/-/micromark-factory-title-2.0.1.tgz}
+    name: micromark-factory-title
+    version: 2.0.1
+    dependencies:
+      micromark-factory-space: registry.npmjs.org/micromark-factory-space@2.1.0
+      micromark-util-character: registry.npmjs.org/micromark-util-character@2.1.1
+      micromark-util-symbol: registry.npmjs.org/micromark-util-symbol@2.0.1
+      micromark-util-types: registry.npmjs.org/micromark-util-types@2.0.3
+    dev: false
+
+  registry.npmjs.org/micromark-factory-whitespace@2.0.1:
+    resolution: {integrity: sha512-Ob0nuZ3PKt/n0hORHyvoD9uZhr+Za8sFoP+OnMcnWK5lngSzALgQYKMr9RJVOWLqQYuyn6ulqGWSXdwf6F80lQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/micromark-factory-whitespace/-/micromark-factory-whitespace-2.0.1.tgz}
+    name: micromark-factory-whitespace
+    version: 2.0.1
+    dependencies:
+      micromark-factory-space: registry.npmjs.org/micromark-factory-space@2.1.0
+      micromark-util-character: registry.npmjs.org/micromark-util-character@2.1.1
+      micromark-util-symbol: registry.npmjs.org/micromark-util-symbol@2.0.1
+      micromark-util-types: registry.npmjs.org/micromark-util-types@2.0.3
+    dev: false
+
+  registry.npmjs.org/micromark-util-character@2.1.1:
+    resolution: {integrity: sha512-wv8tdUTJ3thSFFFJKtpYKOYiGP2+v96Hvk4Tu8KpCAsTMs6yi+nVmGh1syvSCsaxz45J6Jbw+9DD6g97+NV67Q==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/micromark-util-character/-/micromark-util-character-2.1.1.tgz}
+    name: micromark-util-character
+    version: 2.1.1
+    dependencies:
+      micromark-util-symbol: registry.npmjs.org/micromark-util-symbol@2.0.1
+      micromark-util-types: registry.npmjs.org/micromark-util-types@2.0.3
+    dev: false
+
+  registry.npmjs.org/micromark-util-chunked@2.0.1:
+    resolution: {integrity: sha512-QUNFEOPELfmvv+4xiNg2sRYeS/P84pTW0TCgP5zc9FpXetHY0ab7SxKyAQCNCc1eK0459uoLI1y5oO5Vc1dbhA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/micromark-util-chunked/-/micromark-util-chunked-2.0.1.tgz}
+    name: micromark-util-chunked
+    version: 2.0.1
+    dependencies:
+      micromark-util-symbol: registry.npmjs.org/micromark-util-symbol@2.0.1
+    dev: false
+
+  registry.npmjs.org/micromark-util-classify-character@2.0.1:
+    resolution: {integrity: sha512-K0kHzM6afW/MbeWYWLjoHQv1sgg2Q9EccHEDzSkxiP/EaagNzCm7T/WMKZ3rjMbvIpvBiZgwR3dKMygtA4mG1Q==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/micromark-util-classify-character/-/micromark-util-classify-character-2.0.1.tgz}
+    name: micromark-util-classify-character
+    version: 2.0.1
+    dependencies:
+      micromark-util-character: registry.npmjs.org/micromark-util-character@2.1.1
+      micromark-util-symbol: registry.npmjs.org/micromark-util-symbol@2.0.1
+      micromark-util-types: registry.npmjs.org/micromark-util-types@2.0.3
+    dev: false
+
+  registry.npmjs.org/micromark-util-combine-extensions@2.0.1:
+    resolution: {integrity: sha512-OnAnH8Ujmy59JcyZw8JSbK9cGpdVY44NKgSM7E9Eh7DiLS2E9RNQf0dONaGDzEG9yjEl5hcqeIsj4hfRkLH/Bg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/micromark-util-combine-extensions/-/micromark-util-combine-extensions-2.0.1.tgz}
+    name: micromark-util-combine-extensions
+    version: 2.0.1
+    dependencies:
+      micromark-util-chunked: registry.npmjs.org/micromark-util-chunked@2.0.1
+      micromark-util-types: registry.npmjs.org/micromark-util-types@2.0.3
+    dev: false
+
+  registry.npmjs.org/micromark-util-decode-numeric-character-reference@2.0.2:
+    resolution: {integrity: sha512-ccUbYk6CwVdkmCQMyr64dXz42EfHGkPQlBj5p7YVGzq8I7CtjXZJrubAYezf7Rp+bjPseiROqe7G6foFd+lEuw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/micromark-util-decode-numeric-character-reference/-/micromark-util-decode-numeric-character-reference-2.0.2.tgz}
+    name: micromark-util-decode-numeric-character-reference
+    version: 2.0.2
+    dependencies:
+      micromark-util-symbol: registry.npmjs.org/micromark-util-symbol@2.0.1
+    dev: false
+
+  registry.npmjs.org/micromark-util-decode-string@2.0.1:
+    resolution: {integrity: sha512-nDV/77Fj6eH1ynwscYTOsbK7rR//Uj0bZXBwJZRfaLEJ1iGBR6kIfNmlNqaqJf649EP0F3NWNdeJi03elllNUQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/micromark-util-decode-string/-/micromark-util-decode-string-2.0.1.tgz}
+    name: micromark-util-decode-string
+    version: 2.0.1
+    dependencies:
+      decode-named-character-reference: registry.npmjs.org/decode-named-character-reference@1.3.0
+      micromark-util-character: registry.npmjs.org/micromark-util-character@2.1.1
+      micromark-util-decode-numeric-character-reference: registry.npmjs.org/micromark-util-decode-numeric-character-reference@2.0.2
+      micromark-util-symbol: registry.npmjs.org/micromark-util-symbol@2.0.1
+    dev: false
+
+  registry.npmjs.org/micromark-util-edit-map@1.0.0:
+    resolution: {integrity: sha512-Pa2ljlsEL6sVwFaYeyrOLSYbQt73JvGbPOYFq+9AElXiSnfI5Q4465RRZ1sHv7lDjDOnGRDDaqPXqClqWK/q1Q==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/micromark-util-edit-map/-/micromark-util-edit-map-1.0.0.tgz}
+    name: micromark-util-edit-map
+    version: 1.0.0
+    dependencies:
+      micromark-util-types: registry.npmjs.org/micromark-util-types@2.0.3
+    dev: false
+
+  registry.npmjs.org/micromark-util-encode@2.0.1:
+    resolution: {integrity: sha512-c3cVx2y4KqUnwopcO9b/SCdo2O67LwJJ/UyqGfbigahfegL9myoEFoDYZgkT7f36T0bLrM9hZTAaAyH+PCAXjw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/micromark-util-encode/-/micromark-util-encode-2.0.1.tgz}
+    name: micromark-util-encode
+    version: 2.0.1
+    dev: false
+
+  registry.npmjs.org/micromark-util-html-tag-name@2.0.1:
+    resolution: {integrity: sha512-2cNEiYDhCWKI+Gs9T0Tiysk136SnR13hhO8yW6BGNyhOC4qYFnwF1nKfD3HFAIXA5c45RrIG1ub11GiXeYd1xA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/micromark-util-html-tag-name/-/micromark-util-html-tag-name-2.0.1.tgz}
+    name: micromark-util-html-tag-name
+    version: 2.0.1
+    dev: false
+
+  registry.npmjs.org/micromark-util-normalize-identifier@2.0.1:
+    resolution: {integrity: sha512-sxPqmo70LyARJs0w2UclACPUUEqltCkJ6PhKdMIDuJ3gSf/Q+/GIe3WKl0Ijb/GyH9lOpUkRAO2wp0GVkLvS9Q==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/micromark-util-normalize-identifier/-/micromark-util-normalize-identifier-2.0.1.tgz}
+    name: micromark-util-normalize-identifier
+    version: 2.0.1
+    dependencies:
+      micromark-util-symbol: registry.npmjs.org/micromark-util-symbol@2.0.1
+    dev: false
+
+  registry.npmjs.org/micromark-util-resolve-all@2.0.1:
+    resolution: {integrity: sha512-VdQyxFWFT2/FGJgwQnJYbe1jjQoNTS4RjglmSjTUlpUMa95Htx9NHeYW4rGDJzbjvCsl9eLjMQwGeElsqmzcHg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/micromark-util-resolve-all/-/micromark-util-resolve-all-2.0.1.tgz}
+    name: micromark-util-resolve-all
+    version: 2.0.1
+    dependencies:
+      micromark-util-types: registry.npmjs.org/micromark-util-types@2.0.3
+    dev: false
+
+  registry.npmjs.org/micromark-util-sanitize-uri@2.0.1:
+    resolution: {integrity: sha512-9N9IomZ/YuGGZZmQec1MbgxtlgougxTodVwDzzEouPKo3qFWvymFHWcnDi2vzV1ff6kas9ucW+o3yzJK9YB1AQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/micromark-util-sanitize-uri/-/micromark-util-sanitize-uri-2.0.1.tgz}
+    name: micromark-util-sanitize-uri
+    version: 2.0.1
+    dependencies:
+      micromark-util-character: registry.npmjs.org/micromark-util-character@2.1.1
+      micromark-util-encode: registry.npmjs.org/micromark-util-encode@2.0.1
+      micromark-util-symbol: registry.npmjs.org/micromark-util-symbol@2.0.1
+    dev: false
+
+  registry.npmjs.org/micromark-util-subtokenize@2.1.0:
+    resolution: {integrity: sha512-XQLu552iSctvnEcgXw6+Sx75GflAPNED1qx7eBJ+wydBb2KCbRZe+NwvIEEMM83uml1+2WSXpBAcp9IUCgCYWA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/micromark-util-subtokenize/-/micromark-util-subtokenize-2.1.0.tgz}
+    name: micromark-util-subtokenize
+    version: 2.1.0
+    dependencies:
+      devlop: registry.npmjs.org/devlop@1.1.0
+      micromark-util-chunked: registry.npmjs.org/micromark-util-chunked@2.0.1
+      micromark-util-symbol: registry.npmjs.org/micromark-util-symbol@2.0.1
+      micromark-util-types: registry.npmjs.org/micromark-util-types@2.0.3
+    dev: false
+
+  registry.npmjs.org/micromark-util-symbol@2.0.1:
+    resolution: {integrity: sha512-vs5t8Apaud9N28kgCrRUdEed4UJ+wWNvicHLPxCa9ENlYuAY31M0ETy5y1vA33YoNPDFTghEbnh6efaE8h4x0Q==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/micromark-util-symbol/-/micromark-util-symbol-2.0.1.tgz}
+    name: micromark-util-symbol
+    version: 2.0.1
+    dev: false
+
+  registry.npmjs.org/micromark-util-types@2.0.3:
+    resolution: {integrity: sha512-oxB2Ik03hI0gv+VNn9tnh1t1YEe9MDPptViAEgfdf3YQHsn0pzGTgCdlSCJXcwhqm8phaEuM7zeEu3QQzVBrPg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/micromark-util-types/-/micromark-util-types-2.0.3.tgz}
+    name: micromark-util-types
+    version: 2.0.3
+    dev: false
+
+  registry.npmjs.org/micromark@4.0.3:
+    resolution: {integrity: sha512-oGYfQzHSG5dOMovQcJ3fyTmZlWAWpi0XA0sJwJs+i6OT88o1+Jtw/8z0CmdowSLxGhhFK89rQ/oXph/wN02PNw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/micromark/-/micromark-4.0.3.tgz}
+    name: micromark
+    version: 4.0.3
+    dependencies:
+      '@types/debug': registry.npmjs.org/@types/debug@4.1.13
+      debug: registry.npmjs.org/debug@4.4.3
+      decode-named-character-reference: registry.npmjs.org/decode-named-character-reference@1.3.0
+      devlop: registry.npmjs.org/devlop@1.1.0
+      micromark-core-commonmark: registry.npmjs.org/micromark-core-commonmark@2.0.4
+      micromark-factory-space: registry.npmjs.org/micromark-factory-space@2.1.0
+      micromark-util-character: registry.npmjs.org/micromark-util-character@2.1.1
+      micromark-util-chunked: registry.npmjs.org/micromark-util-chunked@2.0.1
+      micromark-util-combine-extensions: registry.npmjs.org/micromark-util-combine-extensions@2.0.1
+      micromark-util-decode-numeric-character-reference: registry.npmjs.org/micromark-util-decode-numeric-character-reference@2.0.2
+      micromark-util-edit-map: registry.npmjs.org/micromark-util-edit-map@1.0.0
+      micromark-util-encode: registry.npmjs.org/micromark-util-encode@2.0.1
+      micromark-util-normalize-identifier: registry.npmjs.org/micromark-util-normalize-identifier@2.0.1
+      micromark-util-resolve-all: registry.npmjs.org/micromark-util-resolve-all@2.0.1
+      micromark-util-sanitize-uri: registry.npmjs.org/micromark-util-sanitize-uri@2.0.1
+      micromark-util-subtokenize: registry.npmjs.org/micromark-util-subtokenize@2.1.0
+      micromark-util-symbol: registry.npmjs.org/micromark-util-symbol@2.0.1
+      micromark-util-types: registry.npmjs.org/micromark-util-types@2.0.3
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  registry.npmjs.org/min-indent@1.0.1:
+    resolution: {integrity: sha512-I9jwMn07Sy/IwOj3zVkVik2JTvgpaykDZEigL6Rx6N9LbMywwUSMtxET+7lVoDLLd3O3IXwJwvuuns8UB/HeAg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/min-indent/-/min-indent-1.0.1.tgz}
+    name: min-indent
+    version: 1.0.1
+    engines: {node: '>=4'}
+    dev: true
+
+  registry.npmjs.org/ms@2.1.3:
+    resolution: {integrity: sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/ms/-/ms-2.1.3.tgz}
+    name: ms
+    version: 2.1.3
+
+  registry.npmjs.org/nanoid@3.3.20:
+    resolution: {integrity: sha512-uKdg2G3GNCKQn9byYOpxbGqrT2fGO5KRt5J/8b3pok8rT6qxGWF6hxMyJiEYtAf+FVyYuD9hRaDqX5uPFYJ4ZQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/nanoid/-/nanoid-3.3.20.tgz}
+    name: nanoid
+    version: 3.3.20
+    engines: {node: ^10 || ^12 || ^13.7 || ^14 || >=15.0.1}
+    hasBin: true
+    dev: true
+
+  registry.npmjs.org/node-releases@2.0.65:
+    resolution: {integrity: sha512-PfvofsGQ+MiOQIPkX9fU8ELUWmy5zL74CdQaph/ismKszfFkfwXaw0cGiwbwym2hT9k5+mdyl8O5WQ1MD8EHmA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/node-releases/-/node-releases-2.0.65.tgz}
+    name: node-releases
+    version: 2.0.65
+    engines: {node: '>=18'}
+    dev: true
+
+  registry.npmjs.org/parse-entities@4.0.2:
+    resolution: {integrity: sha512-GG2AQYWoLgL877gQIKeRPGO1xF9+eG1ujIb5soS5gPvLQ1y2o8FL90w2QWNdf9I361Mpp7726c+lj3U0qK1uGw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/parse-entities/-/parse-entities-4.0.2.tgz}
+    name: parse-entities
+    version: 4.0.2
+    dependencies:
+      '@types/unist': registry.npmjs.org/@types/unist@2.0.11
+      character-entities-legacy: registry.npmjs.org/character-entities-legacy@3.0.0
+      character-reference-invalid: registry.npmjs.org/character-reference-invalid@2.0.1
+      decode-named-character-reference: registry.npmjs.org/decode-named-character-reference@1.3.0
+      is-alphanumerical: registry.npmjs.org/is-alphanumerical@2.0.1
+      is-decimal: registry.npmjs.org/is-decimal@2.0.1
+      is-hexadecimal: registry.npmjs.org/is-hexadecimal@2.0.1
+    dev: false
+
+  registry.npmjs.org/parse5-parser-stream@8.1.1:
+    resolution: {integrity: sha512-hMcVbbUJcQmP8rURWUdYrT1flRiBiBVjq/RYGguJpDUgIXSqdYKlE0CxthmdMWoSlBAuL5bUBa73g0pttSy7Hw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/parse5-parser-stream/-/parse5-parser-stream-8.1.1.tgz}
+    name: parse5-parser-stream
+    version: 8.1.1
+    dependencies:
+      parse5: registry.npmjs.org/parse5@8.1.1
+    dev: true
+
+  registry.npmjs.org/parse5@8.1.1:
+    resolution: {integrity: sha512-EcR/6WDcU7b2N3vQSxKALCk9lXGtUMQxXio008OEMBE0kavu/7JLfBEeFPzi43nMqVDSbEn3QCK+BMCc9zO//w==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/parse5/-/parse5-8.1.1.tgz}
+    name: parse5
+    version: 8.1.1
+    dependencies:
+      entities: registry.npmjs.org/entities@9.0.0
+    dev: true
+
+  registry.npmjs.org/pathe@2.0.3:
+    resolution: {integrity: sha512-WUjGcAqP1gQacoQe+OBJsFA7Ld4DyXuUIjZ5cc75cLHvJ7dtNsTugphxIADwspS+AraAUePCKrSVtPLFj/F88w==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/pathe/-/pathe-2.0.3.tgz}
+    name: pathe
+    version: 2.0.3
+    dev: true
+
+  registry.npmjs.org/pathval@2.0.1:
+    resolution: {integrity: sha512-//nshmD55c46FuFw26xV/xFAaB5HF9Xdap7HJBBnrKdAd6/GxDBaNA1870O79+9ueg61cZLSVc+OaFlfmObYVQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/pathval/-/pathval-2.0.1.tgz}
+    name: pathval
+    version: 2.0.1
+    engines: {node: '>= 14.16'}
+    dev: true
+
+  registry.npmjs.org/picocolors@1.1.1:
+    resolution: {integrity: sha512-xceH2snhtb5M9liqDsmEw56le376mTZkEX/jEb/RxNFyegNul7eNslCXP9FDj/Lcu0X8KEyMceP2ntpaHrDEVA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz}
+    name: picocolors
+    version: 1.1.1
+    dev: true
+
+  registry.npmjs.org/picomatch@4.0.7:
+    resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/picomatch/-/picomatch-4.0.7.tgz}
+    name: picomatch
+    version: 4.0.7
+    engines: {node: '>=12'}
+    dev: true
+
+  registry.npmjs.org/playwright-core@1.56.0:
+    resolution: {integrity: sha512-1SXl7pMfemAMSDn5rkPeZljxOCYAmQnYLBTExuh6E8USHXGSX3dx6lYZN/xPpTz1vimXmPA9CDnILvmJaB8aSQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/playwright-core/-/playwright-core-1.56.0.tgz}
+    name: playwright-core
+    version: 1.56.0
+    engines: {node: '>=18'}
+    hasBin: true
+    dev: true
+
+  registry.npmjs.org/playwright@1.56.0:
+    resolution: {integrity: sha512-X5Q1b8lOdWIE4KAoHpW3SE8HvUB+ZZsUoN64ZhjnN8dOb1UpujxBtENGiZFE+9F/yhzJwYa+ca3u43FeLbboHA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/playwright/-/playwright-1.56.0.tgz}
+    name: playwright
+    version: 1.56.0
+    engines: {node: '>=18'}
+    hasBin: true
+    dependencies:
+      playwright-core: registry.npmjs.org/playwright-core@1.56.0
+    optionalDependencies:
+      fsevents: registry.npmjs.org/fsevents@2.3.2
+    dev: true
+
+  registry.npmjs.org/postcss@8.5.33:
+    resolution: {integrity: sha512-RVHEU9/Pp1Fnjr/MpAJsZoADukCKhfIi15OunEYiGktIkYLkPVvC1sioWolGDS7XByMTx9m/IGbro0Js13zhnQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/postcss/-/postcss-8.5.33.tgz}
+    name: postcss
+    version: 8.5.33
+    engines: {node: ^10 || ^12 || >=14}
+    dependencies:
+      nanoid: registry.npmjs.org/nanoid@3.3.20
+      picocolors: registry.npmjs.org/picocolors@1.1.1
+      source-map-js: registry.npmjs.org/source-map-js@1.2.3
+    dev: true
+
+  registry.npmjs.org/pretty-format@27.5.1:
+    resolution: {integrity: sha512-Qb1gy5OrP5+zDf2Bvnzdl3jsTf1qXVMazbvCoKhtKqVs4/YK4ozX4gKQJJVyNe+cajNPn0KoC0MC3FUmaHWEmQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/pretty-format/-/pretty-format-27.5.1.tgz}
+    name: pretty-format
+    version: 27.5.1
+    engines: {node: ^10.13.0 || ^12.13.0 || ^14.15.0 || >=15.0.0}
+    dependencies:
+      ansi-regex: registry.npmjs.org/ansi-regex@5.0.1
+      ansi-styles: registry.npmjs.org/ansi-styles@5.2.0
+      react-is: registry.npmjs.org/react-is@17.0.2
+    dev: true
+
+  registry.npmjs.org/progress@2.0.3:
+    resolution: {integrity: sha512-7PiHtLll5LdnKIMw100I+8xJXR5gW2QwWYkT6iJva0bXitZKa/XMrSbdmg3r2Xnaidz9Qumd0VPaMrZlF9V9sA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/progress/-/progress-2.0.3.tgz}
+    name: progress
+    version: 2.0.3
+    engines: {node: '>=0.4.0'}
+    dev: false
+
+  registry.npmjs.org/property-information@7.2.0:
+    resolution: {integrity: sha512-IAtzIB6sUiWaJYrX9smp3V46pBGbBeLFRGdh25kg1334VcBlD8HzhPeNIWQH9zhGmo2itIe25EHt9dQP7G5hmg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/property-information/-/property-information-7.2.0.tgz}
+    name: property-information
+    version: 7.2.0
+    dev: false
+
+  registry.npmjs.org/punycode@2.3.1:
+    resolution: {integrity: sha512-vYt7UD1U9Wg6138shLtLOvdAu+8DsC/ilFtEVHcH+wydcSpNE20AfSOduf6MkRFahL5FY7X1oU7nKVZFtfq8Fg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/punycode/-/punycode-2.3.1.tgz}
+    name: punycode
+    version: 2.3.1
+    engines: {node: '>=6'}
+    dev: true
+
+  registry.npmjs.org/react-dom@19.3.1(react@19.3.1):
+    resolution: {integrity: sha512-Y0bARz53lhEC1NMCASs0/j+faB/zqt3R8hpvg1e8+61ZVJ4UL0UdC4cBbXfZMcIuhrfgeILTLe+ZeBCavQPtKQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/react-dom/-/react-dom-19.3.1.tgz}
+    id: registry.npmjs.org/react-dom/19.3.1
+    name: react-dom
+    version: 19.3.1
+    peerDependencies:
+      react: ^19.3.1
+    dependencies:
+      react: registry.npmjs.org/react@19.3.1
+      scheduler: registry.npmjs.org/scheduler@0.28.0
+    dev: true
+
+  registry.npmjs.org/react-is@17.0.2:
+    resolution: {integrity: sha512-w2GsyukL62IJnlaff/nRegPQR94C/XXamvMWmSHRJ4y7Ts/4ocGRmTHvOs8PSE6pB3dWOrD/nueuU5sduBsQ4w==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/react-is/-/react-is-17.0.2.tgz}
+    name: react-is
+    version: 17.0.2
+    dev: true
+
+  registry.npmjs.org/react-markdown@10.1.0(@types/react@19.3.0)(react@19.3.1):
+    resolution: {integrity: sha512-qKxVopLT/TyA6BX3Ue5NwabOsAzm0Q7kAPwq6L+wWDwisYs7R8vZ0nRXqq6rkueboxpkjvLGU9fWifiX/ZZFxQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/react-markdown/-/react-markdown-10.1.0.tgz}
+    id: registry.npmjs.org/react-markdown/10.1.0
+    name: react-markdown
+    version: 10.1.0
+    peerDependencies:
+      '@types/react': '>=18'
+      react: '>=18'
+    dependencies:
+      '@types/hast': registry.npmjs.org/@types/hast@3.0.5
+      '@types/mdast': registry.npmjs.org/@types/mdast@4.0.4
+      '@types/react': registry.npmjs.org/@types/react@19.3.0
+      devlop: registry.npmjs.org/devlop@1.1.0
+      hast-util-to-jsx-runtime: registry.npmjs.org/hast-util-to-jsx-runtime@2.3.7
+      html-url-attributes: registry.npmjs.org/html-url-attributes@3.0.1
+      mdast-util-to-hast: registry.npmjs.org/mdast-util-to-hast@13.2.2
+      react: registry.npmjs.org/react@19.3.1
+      remark-parse: registry.npmjs.org/remark-parse@11.0.0
+      remark-rehype: registry.npmjs.org/remark-rehype@11.1.2
+      unified: registry.npmjs.org/unified@11.0.5
+      unist-util-visit: registry.npmjs.org/unist-util-visit@5.2.0
+      vfile: registry.npmjs.org/vfile@6.0.3
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  registry.npmjs.org/react-refresh@0.18.0:
+    resolution: {integrity: sha512-QgT5//D3jfjJb6Gsjxv0Slpj23ip+HtOpnNgnb2S5zU3CB26G/IDPGoy4RJB42wzFE46DRsstbW6tKHoKbhAxw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/react-refresh/-/react-refresh-0.18.0.tgz}
+    name: react-refresh
+    version: 0.18.0
+    engines: {node: '>=0.10.0'}
+    dev: true
+
+  registry.npmjs.org/react@19.3.1:
+    resolution: {integrity: sha512-QNhWdt7nrgVWWQG58QuGsAR3jv3Hbe4mb4vz7w2csnHavciZJgda1CPNaldF6eVxv90ud3jUXpKlHL69gO38yw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/react/-/react-19.3.1.tgz}
+    name: react
+    version: 19.3.1
+    engines: {node: '>=0.10.0'}
+
+  registry.npmjs.org/redent@3.0.0:
+    resolution: {integrity: sha512-6tDA8g98We0zd0GvVeMT9arEOnTw9qM03L9cJXaCjrip1OO764RDBLBfrB4cwzNGDj5OA5ioymC9GkizgWJDUg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/redent/-/redent-3.0.0.tgz}
+    name: redent
+    version: 3.0.0
+    engines: {node: '>=8'}
+    dependencies:
+      indent-string: registry.npmjs.org/indent-string@4.0.0
+      strip-indent: registry.npmjs.org/strip-indent@3.0.0
+    dev: true
+
+  registry.npmjs.org/rehype-sanitize@6.0.0:
+    resolution: {integrity: sha512-CsnhKNsyI8Tub6L4sm5ZFsme4puGfc6pYylvXo1AeqaGbjOYyzNv3qZPwvs0oMJ39eryyeOdmxwUIo94IpEhqg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/rehype-sanitize/-/rehype-sanitize-6.0.0.tgz}
+    name: rehype-sanitize
+    version: 6.0.0
+    dependencies:
+      '@types/hast': registry.npmjs.org/@types/hast@3.0.5
+      hast-util-sanitize: registry.npmjs.org/hast-util-sanitize@5.0.2
+    dev: false
+
+  registry.npmjs.org/remark-gfm@4.0.1:
+    resolution: {integrity: sha512-1quofZ2RQ9EWdeN34S79+KExV1764+wCUGop5CPL1WGdD0ocPpu91lzPGbwWMECpEpd42kJGQwzRfyov9j4yNg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/remark-gfm/-/remark-gfm-4.0.1.tgz}
+    name: remark-gfm
+    version: 4.0.1
+    dependencies:
+      '@types/mdast': registry.npmjs.org/@types/mdast@4.0.4
+      mdast-util-gfm: registry.npmjs.org/mdast-util-gfm@3.1.0
+      micromark-extension-gfm: registry.npmjs.org/micromark-extension-gfm@3.0.0
+      remark-parse: registry.npmjs.org/remark-parse@11.0.0
+      remark-stringify: registry.npmjs.org/remark-stringify@11.0.0
+      unified: registry.npmjs.org/unified@11.0.5
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  registry.npmjs.org/remark-parse@11.0.0:
+    resolution: {integrity: sha512-FCxlKLNGknS5ba/1lmpYijMUzX2esxW5xQqjWxw2eHFfS2MSdaHVINFmhjo+qN1WhZhNimq0dZATN9pH0IDrpA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/remark-parse/-/remark-parse-11.0.0.tgz}
+    name: remark-parse
+    version: 11.0.0
+    dependencies:
+      '@types/mdast': registry.npmjs.org/@types/mdast@4.0.4
+      mdast-util-from-markdown: registry.npmjs.org/mdast-util-from-markdown@2.1.0
+      micromark-util-types: registry.npmjs.org/micromark-util-types@2.0.3
+      unified: registry.npmjs.org/unified@11.0.5
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  registry.npmjs.org/remark-rehype@11.1.2:
+    resolution: {integrity: sha512-Dh7l57ianaEoIpzbp0PC9UKAdCSVklD8E5Rpw7ETfbTl3FqcOOgq5q2LVDhgGCkaBv7p24JXikPdvhhmHvKMsw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/remark-rehype/-/remark-rehype-11.1.2.tgz}
+    name: remark-rehype
+    version: 11.1.2
+    dependencies:
+      '@types/hast': registry.npmjs.org/@types/hast@3.0.5
+      '@types/mdast': registry.npmjs.org/@types/mdast@4.0.4
+      mdast-util-to-hast: registry.npmjs.org/mdast-util-to-hast@13.2.2
+      unified: registry.npmjs.org/unified@11.0.5
+      vfile: registry.npmjs.org/vfile@6.0.3
+    dev: false
+
+  registry.npmjs.org/remark-stringify@11.0.0:
+    resolution: {integrity: sha512-1OSmLd3awB/t8qdoEOMazZkNsfVTeY4fTsgzcQFdXNq8ToTN4ZGwrMnlda4K6smTFKD+GRV6O48i6Z4iKgPPpw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/remark-stringify/-/remark-stringify-11.0.0.tgz}
+    name: remark-stringify
+    version: 11.0.0
+    dependencies:
+      '@types/mdast': registry.npmjs.org/@types/mdast@4.0.4
+      mdast-util-to-markdown: registry.npmjs.org/mdast-util-to-markdown@2.2.4
+      unified: registry.npmjs.org/unified@11.0.5
+    dev: false
+
+  registry.npmjs.org/rollup@4.68.7:
+    resolution: {integrity: sha512-CxhzUIc+ocxPAWxHuff+PAluoW1otD6dHqqPK2h2Q38WA1VYk+3gizX6NEg5t2a8yNGQaiHM1R7V+qdwWuvp5Q==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/rollup/-/rollup-4.68.7.tgz}
+    name: rollup
+    version: 4.68.7
+    engines: {node: '>=18.0.0', npm: '>=8.0.0'}
+    hasBin: true
+    dependencies:
+      '@types/estree': registry.npmjs.org/@types/estree@1.0.10
+    optionalDependencies:
+      '@rollup/rollup-android-arm-eabi': registry.npmjs.org/@rollup/rollup-android-arm-eabi@4.68.7
+      '@rollup/rollup-android-arm64': registry.npmjs.org/@rollup/rollup-android-arm64@4.68.7
+      '@rollup/rollup-android-x64': registry.npmjs.org/@rollup/rollup-android-x64@4.68.7
+      '@rollup/rollup-darwin-arm64': registry.npmjs.org/@rollup/rollup-darwin-arm64@4.68.7
+      '@rollup/rollup-darwin-x64': registry.npmjs.org/@rollup/rollup-darwin-x64@4.68.7
+      '@rollup/rollup-freebsd-arm64': registry.npmjs.org/@rollup/rollup-freebsd-arm64@4.68.7
+      '@rollup/rollup-freebsd-x64': registry.npmjs.org/@rollup/rollup-freebsd-x64@4.68.7
+      '@rollup/rollup-linux-arm-gnueabihf': registry.npmjs.org/@rollup/rollup-linux-arm-gnueabihf@4.68.7
+      '@rollup/rollup-linux-arm-musleabihf': registry.npmjs.org/@rollup/rollup-linux-arm-musleabihf@4.68.7
+      '@rollup/rollup-linux-arm64-gnu': registry.npmjs.org/@rollup/rollup-linux-arm64-gnu@4.68.7
+      '@rollup/rollup-linux-arm64-musl': registry.npmjs.org/@rollup/rollup-linux-arm64-musl@4.68.7
+      '@rollup/rollup-linux-loong64-gnu': registry.npmjs.org/@rollup/rollup-linux-loong64-gnu@4.68.7
+      '@rollup/rollup-linux-loong64-musl': registry.npmjs.org/@rollup/rollup-linux-loong64-musl@4.68.7
+      '@rollup/rollup-linux-ppc64-gnu': registry.npmjs.org/@rollup/rollup-linux-ppc64-gnu@4.68.7
+      '@rollup/rollup-linux-ppc64-musl': registry.npmjs.org/@rollup/rollup-linux-ppc64-musl@4.68.7
+      '@rollup/rollup-linux-riscv64-gnu': registry.npmjs.org/@rollup/rollup-linux-riscv64-gnu@4.68.7
+      '@rollup/rollup-linux-riscv64-musl': registry.npmjs.org/@rollup/rollup-linux-riscv64-musl@4.68.7
+      '@rollup/rollup-linux-s390x-gnu': registry.npmjs.org/@rollup/rollup-linux-s390x-gnu@4.68.7
+      '@rollup/rollup-linux-x64-gnu': registry.npmjs.org/@rollup/rollup-linux-x64-gnu@4.68.7
+      '@rollup/rollup-linux-x64-musl': registry.npmjs.org/@rollup/rollup-linux-x64-musl@4.68.7
+      '@rollup/rollup-openbsd-x64': registry.npmjs.org/@rollup/rollup-openbsd-x64@4.68.7
+      '@rollup/rollup-openharmony-arm64': registry.npmjs.org/@rollup/rollup-openharmony-arm64@4.68.7
+      '@rollup/rollup-win32-arm64-msvc': registry.npmjs.org/@rollup/rollup-win32-arm64-msvc@4.68.7
+      '@rollup/rollup-win32-ia32-msvc': registry.npmjs.org/@rollup/rollup-win32-ia32-msvc@4.68.7
+      '@rollup/rollup-win32-x64-gnu': registry.npmjs.org/@rollup/rollup-win32-x64-gnu@4.68.7
+      '@rollup/rollup-win32-x64-msvc': registry.npmjs.org/@rollup/rollup-win32-x64-msvc@4.68.7
+      fsevents: registry.npmjs.org/fsevents@2.3.3
+    dev: true
+
+  registry.npmjs.org/saxes@6.0.0:
+    resolution: {integrity: sha512-xAg7SOnEhrm5zI3puOOKyy1OMcMlIJZYNJY7xLBwSze0UjhPLnWfj2GF2EpT0jmzaJKIWKHLsaSSajf35bcYnA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/saxes/-/saxes-6.0.0.tgz}
+    name: saxes
+    version: 6.0.0
+    engines: {node: '>=v12.22.7'}
+    dependencies:
+      xmlchars: registry.npmjs.org/xmlchars@2.2.0
+    dev: true
+
+  registry.npmjs.org/scheduler@0.28.0:
+    resolution: {integrity: sha512-juorfCmIkIw8tT+p5BXSm6PJjQF/ycEYmKyzURCIt/RaZIhL+PulbQ9Yu2z1HdOJDdqDTlxA1+xKBmHXJsczAw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/scheduler/-/scheduler-0.28.0.tgz}
+    name: scheduler
+    version: 0.28.0
+    dev: true
+
+  registry.npmjs.org/semver@6.3.2:
+    resolution: {integrity: sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/semver/-/semver-6.3.2.tgz}
+    name: semver
+    version: 6.3.2
+    hasBin: true
+    dev: true
+
+  registry.npmjs.org/semver@7.8.6:
+    resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/semver/-/semver-7.8.6.tgz}
+    name: semver
+    version: 7.8.6
+    engines: {node: '>=10'}
+    hasBin: true
+    dev: false
+
+  registry.npmjs.org/siginfo@2.0.0:
+    resolution: {integrity: sha512-ybx0WO1/8bSBLEWXZvEd7gMW3Sn3JFlW3TvX1nREbDLRNQNaeNN8WK0meBwPdAaOI7TtRRRJn/Es1zhrrCHu7g==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/siginfo/-/siginfo-2.0.0.tgz}
+    name: siginfo
+    version: 2.0.0
+    dev: true
+
+  registry.npmjs.org/source-map-js@1.2.3:
+    resolution: {integrity: sha512-xj+WrAkyv5Qp+t7r9N5HvCBu7g1qOe6CKRNpq22X1GGcPEQADFU54v5qsPVs3/vrUFQ7XivFrcAVKA2stI0kWA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/source-map-js/-/source-map-js-1.2.3.tgz}
+    name: source-map-js
+    version: 1.2.3
+    engines: {node: '>=0.10.0'}
+    dev: true
+
+  registry.npmjs.org/space-separated-tokens@2.0.2:
+    resolution: {integrity: sha512-PEGlAwrG8yXGXRjW32fGbg66JAlOAwbObuqVoJpv/mRgoWDQfgH1wDPvtzWyUSNAXBGSk8h755YDbbcEy3SH2Q==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/space-separated-tokens/-/space-separated-tokens-2.0.2.tgz}
+    name: space-separated-tokens
+    version: 2.0.2
+    dev: false
+
+  registry.npmjs.org/stackback@0.0.2:
+    resolution: {integrity: sha512-1XMJE5fQo1jGH6Y/7ebnwPOBEkIEnT4QF32d5R1+VXdXveM0IBMJt8zfaxX1P3QhVwrYe+576+jkANtSS2mBbw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/stackback/-/stackback-0.0.2.tgz}
+    name: stackback
+    version: 0.0.2
+    dev: true
+
+  registry.npmjs.org/std-env@3.10.0:
+    resolution: {integrity: sha512-5GS12FdOZNliM5mAOxFRg7Ir0pWz8MdpYm6AY6VPkGpbA7ZzmbzNcBJQ0GPvvyWgcY7QAhCgf9Uy89I03faLkg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/std-env/-/std-env-3.10.0.tgz}
+    name: std-env
+    version: 3.10.0
+    dev: true
+
+  registry.npmjs.org/stringify-entities@4.0.5:
+    resolution: {integrity: sha512-jNuI2fNNw5ecxrWmgm90R3iH0Kc/94AQwoQWoSUYphWzvmUA2pjFG34H56Z7Z3FkvH3FpYwwewKAa97oQnPFhw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/stringify-entities/-/stringify-entities-4.0.5.tgz}
+    name: stringify-entities
+    version: 4.0.5
+    dependencies:
+      character-entities-html4: registry.npmjs.org/character-entities-html4@2.1.0
+      character-entities-legacy: registry.npmjs.org/character-entities-legacy@3.0.0
+    dev: false
+
+  registry.npmjs.org/strip-indent@3.0.0:
+    resolution: {integrity: sha512-laJTa3Jb+VQpaC6DseHhF7dXVqHTfJPCRDaEbid/drOhgitgYku/letMUqOXFoWV0zIIUbjpdH2t+tYj4bQMRQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/strip-indent/-/strip-indent-3.0.0.tgz}
+    name: strip-indent
+    version: 3.0.0
+    engines: {node: '>=8'}
+    dependencies:
+      min-indent: registry.npmjs.org/min-indent@1.0.1
+    dev: true
+
+  registry.npmjs.org/style-to-object@2.0.2:
+    resolution: {integrity: sha512-QmbXPUylqU80HAgTOJeEOdbA40W9KtxmjMhQy+tq+b8F2aoh3aQLuy82hh2jm2qsC9hR9eI0+eQidTMydKcqRA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/style-to-object/-/style-to-object-2.0.2.tgz}
+    name: style-to-object
+    version: 2.0.2
+    dependencies:
+      inline-style-parser: registry.npmjs.org/inline-style-parser@0.2.9
+    dev: false
+
+  registry.npmjs.org/sumchecker@3.0.1:
+    resolution: {integrity: sha512-MvjXzkz/BOfyVDkG0oFOtBxHX2u3gKbMHIF/dXblZsgD3BWOFLmHovIpZY7BykJdAjcqRCBi1WYBNdEC9yI7vg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/sumchecker/-/sumchecker-3.0.1.tgz}
+    name: sumchecker
+    version: 3.0.1
+    engines: {node: '>= 8.0'}
+    dependencies:
+      debug: registry.npmjs.org/debug@4.4.3
+    transitivePeerDependencies:
+      - supports-color
+    dev: false
+
+  registry.npmjs.org/tinybench@2.9.0:
+    resolution: {integrity: sha512-0+DUvqWMValLmha6lr4kD8iAMK1HzV0/aKnCtWb9v9641TnP/MFb7Pc2bxoxQjTXAErryXVgUOfv2YqNllqGeg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/tinybench/-/tinybench-2.9.0.tgz}
+    name: tinybench
+    version: 2.9.0
+    dev: true
+
+  registry.npmjs.org/tinyexec@0.3.2:
+    resolution: {integrity: sha512-KQQR9yN7R5+OSwaK0XQoj22pwHoTlgYqmUscPYoknOoWCWfj/5/ABTMRi69FrKU5ffPVh5QcFikpWJI/P1ocHA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/tinyexec/-/tinyexec-0.3.2.tgz}
+    name: tinyexec
+    version: 0.3.2
+    dev: true
+
+  registry.npmjs.org/tinyglobby@0.2.17:
+    resolution: {integrity: sha512-wXR/dYpcqKmfWpEdZjiKJOwCNFndD0DMnrW/cYjVGttEkBfVgcLFHoNrlj47mjOVic9yyNu65alsgF4NQyTa2g==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/tinyglobby/-/tinyglobby-0.2.17.tgz}
+    name: tinyglobby
+    version: 0.2.17
+    engines: {node: '>=12.0.0'}
+    dependencies:
+      fdir: registry.npmjs.org/fdir@6.5.0(picomatch@4.0.7)
+      picomatch: registry.npmjs.org/picomatch@4.0.7
+    dev: true
+
+  registry.npmjs.org/tinypool@1.1.1:
+    resolution: {integrity: sha512-Zba82s87IFq9A9XmjiX5uZA/ARWDrB03OHlq+Vw1fSdt0I+4/Kutwy8BP4Y/y/aORMo61FQ0vIb5j44vSo5Pkg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/tinypool/-/tinypool-1.1.1.tgz}
+    name: tinypool
+    version: 1.1.1
+    engines: {node: ^18.0.0 || >=20.0.0}
+    dev: true
+
+  registry.npmjs.org/tinyrainbow@2.0.0:
+    resolution: {integrity: sha512-op4nsTR47R6p0vMUUoYl/a+ljLFVtlfaXkLQmqfLR1qHma1h/ysYk4hEXZ880bf2CYgTskvTa/e196Vd5dDQXw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/tinyrainbow/-/tinyrainbow-2.0.0.tgz}
+    name: tinyrainbow
+    version: 2.0.0
+    engines: {node: '>=14.0.0'}
+    dev: true
+
+  registry.npmjs.org/tinyspy@4.0.6:
+    resolution: {integrity: sha512-u8KszXvGfU68hVcZpRHKG28T0krMuv2G5nDhiHaMLen/gIuFEgIJhaJuO69qjnXg5paSrbPMFfx3brNuN8eVSg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/tinyspy/-/tinyspy-4.0.6.tgz}
+    name: tinyspy
+    version: 4.0.6
+    engines: {node: '>=14.0.0'}
+    dev: true
+
+  registry.npmjs.org/tldts-core@7.5.5:
+    resolution: {integrity: sha512-rEJz/8cJFY/bdF354gl14yxavbrIbvM+FcbkYVQ6CSCMQTJdUFUIm39TTWSiGPvcpQh7/F6qHrD3SkwwdgtDCw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/tldts-core/-/tldts-core-7.5.5.tgz}
+    name: tldts-core
+    version: 7.5.5
+    dev: true
+
+  registry.npmjs.org/tldts@7.5.5:
+    resolution: {integrity: sha512-Hy6IImaWALzJOgCIss4gIFi4G0M9lqk95pFKCUVxQPZw+biZ1Pv6f28JpYgahpJB+BufA0HYsIU/aP/WIx3KRg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/tldts/-/tldts-7.5.5.tgz}
+    name: tldts
+    version: 7.5.5
+    hasBin: true
+    dependencies:
+      tldts-core: registry.npmjs.org/tldts-core@7.5.5
+    dev: true
+
+  registry.npmjs.org/tough-cookie@6.1.0:
+    resolution: {integrity: sha512-FTxc8u8Kl2tz0Lat1u8ksvcy8bwHRyEMawwTWybo51JqaC6O7SvfuhAKg+Ld6VqyIe2QRJBzY9HA7y2WyFRT2w==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/tough-cookie/-/tough-cookie-6.1.0.tgz}
+    name: tough-cookie
+    version: 6.1.0
+    engines: {node: '>=16'}
+    dependencies:
+      tldts: registry.npmjs.org/tldts@7.5.5
+    dev: true
+
+  registry.npmjs.org/tr46@7.0.0:
+    resolution: {integrity: sha512-BcDSDW+SIGWVOns1Zm6Yg91q9AEj7eaID0QDY9oIqJD1A8dscNwMcl9Sms2DeuWCNov1X0/oXanHGYQBSLwZsg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/tr46/-/tr46-7.0.0.tgz}
+    name: tr46
+    version: 7.0.0
+    engines: {node: ^22.14.0 || >=24.0.0}
+    dependencies:
+      punycode: registry.npmjs.org/punycode@2.3.1
+    dev: true
+
+  registry.npmjs.org/trim-lines@3.0.1:
+    resolution: {integrity: sha512-kRj8B+YHZCc9kQYdWfJB2/oUl9rA99qbowYYBtr4ui4mZyAQ2JpvVBd/6U2YloATfqBhBTSMhTpgBHtU0Mf3Rg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/trim-lines/-/trim-lines-3.0.1.tgz}
+    name: trim-lines
+    version: 3.0.1
+    dev: false
+
+  registry.npmjs.org/trough@2.2.0:
+    resolution: {integrity: sha512-tmMpK00BjZiUyVyvrBK7knerNgmgvcV/KLVyuma/SC+TQN167GrMRciANTz09+k3zW8L8t60jWO1GpfkZdjTaw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/trough/-/trough-2.2.0.tgz}
+    name: trough
+    version: 2.2.0
+    dev: false
+
+  registry.npmjs.org/tslib@2.3.0:
+    resolution: {integrity: sha512-N82ooyxVNm6h1riLCoyS9e3fuJ3AMG2zIZs2Gd1ATcSFjSA23Q0fzjjZeh0jbJvWVDZ0cJT8yaNNaaXHzueNjg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/tslib/-/tslib-2.3.0.tgz}
+    name: tslib
+    version: 2.3.0
+    dev: false
+
+  registry.npmjs.org/typescript@5.9.2:
+    resolution: {integrity: sha512-CWBzXQrc/qOkhidw1OzBTQuYRbfyxDXJMVJ1XNwUHGROVmuaeiEm3OslpZ1RV96d7SKKjZKrSJu3+t/xlw3R9A==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/typescript/-/typescript-5.9.2.tgz}
+    name: typescript
+    version: 5.9.2
+    engines: {node: '>=14.17'}
+    hasBin: true
+    dev: true
+
+  registry.npmjs.org/undici-types@6.21.0:
+    resolution: {integrity: sha512-iwDZqg0QAGrg9Rav5H4n0M64c3mkR59cJ6wQp+7C4nI0gsmExaedaYLNO44eT4AtBBwjbTiGPMlt2Md0T9H9JQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/undici-types/-/undici-types-6.21.0.tgz}
+    name: undici-types
+    version: 6.21.0
+    dev: true
+
+  registry.npmjs.org/undici-types@7.24.6:
+    resolution: {integrity: sha512-WRNW+sJgj5OBN4/0JpHFqtqzhpbnV0GuB+OozA9gCL7a993SmU+1JBZCzLNxYsbMfIeDL+lTsphD5jN5N+n0zg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/undici-types/-/undici-types-7.24.6.tgz}
+    name: undici-types
+    version: 7.24.6
+    dev: false
+
+  registry.npmjs.org/undici@7.30.2:
+    resolution: {integrity: sha512-mLyPQnHwUxaM/rideoK/+KL8DaAJLRl4aBCfmX444aCSLnIaomqPLtNRe2jdCYcsk5wZzXrDIQC8ZeYNRAYyIA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/undici/-/undici-7.30.2.tgz}
+    name: undici
+    version: 7.30.2
+    engines: {node: '>=20.18.1'}
+    requiresBuild: true
+    dev: false
+    optional: true
+
+  registry.npmjs.org/undici@8.13.1:
+    resolution: {integrity: sha512-Kt7EaPjh0s93lJH/PmW3d5rhkcpUa6fS3jqZ7+YGxNd9L7Xy/i827xe4C2uhhq+pJebM4tQOl5AgHmW11G5Skg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/undici/-/undici-8.13.1.tgz}
+    name: undici
+    version: 8.13.1
+    engines: {node: '>=22.19.0'}
+    dev: true
+
+  registry.npmjs.org/unified@11.0.5:
+    resolution: {integrity: sha512-xKvGhPWw3k84Qjh8bI3ZeJjqnyadK+GEFtazSfZv/rKeTkTjOJho6mFqh2SM96iIcZokxiOpg78GazTSg8+KHA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/unified/-/unified-11.0.5.tgz}
+    name: unified
+    version: 11.0.5
+    dependencies:
+      '@types/unist': registry.npmjs.org/@types/unist@3.0.3
+      bail: registry.npmjs.org/bail@2.0.2
+      devlop: registry.npmjs.org/devlop@1.1.0
+      extend: registry.npmjs.org/extend@3.0.2
+      is-plain-obj: registry.npmjs.org/is-plain-obj@4.1.0
+      trough: registry.npmjs.org/trough@2.2.0
+      vfile: registry.npmjs.org/vfile@6.0.3
+    dev: false
+
+  registry.npmjs.org/unist-util-is@6.0.1:
+    resolution: {integrity: sha512-LsiILbtBETkDz8I9p1dQ0uyRUWuaQzd/cuEeS1hoRSyW5E5XGmTzlwY1OrNzzakGowI9Dr/I8HVaw4hTtnxy8g==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/unist-util-is/-/unist-util-is-6.0.1.tgz}
+    name: unist-util-is
+    version: 6.0.1
+    dependencies:
+      '@types/unist': registry.npmjs.org/@types/unist@3.0.3
+    dev: false
+
+  registry.npmjs.org/unist-util-position@5.0.0:
+    resolution: {integrity: sha512-fucsC7HjXvkB5R3kTCO7kUjRdrS0BJt3M/FPxmHMBOm8JQi2BsHAHFsy27E0EolP8rp0NzXsJ+jNPyDWvOJZPA==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/unist-util-position/-/unist-util-position-5.0.0.tgz}
+    name: unist-util-position
+    version: 5.0.0
+    dependencies:
+      '@types/unist': registry.npmjs.org/@types/unist@3.0.3
+    dev: false
+
+  registry.npmjs.org/unist-util-stringify-position@4.0.0:
+    resolution: {integrity: sha512-0ASV06AAoKCDkS2+xw5RXJywruurpbC4JZSm7nr7MOt1ojAzvyyaO+UxZf18j8FCF6kmzCZKcAgN/yu2gm2XgQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/unist-util-stringify-position/-/unist-util-stringify-position-4.0.0.tgz}
+    name: unist-util-stringify-position
+    version: 4.0.0
+    dependencies:
+      '@types/unist': registry.npmjs.org/@types/unist@3.0.3
+    dev: false
+
+  registry.npmjs.org/unist-util-visit-parents@6.1.0:
+    resolution: {integrity: sha512-vKXxz6O38sKDj1mtx/k2cWvkkFBuYGx6uGrlzBkVeWCRF/F8sdI0j3Wbkz/5rVNRRuVc8UrgRdbCxNhmYXgP3w==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/unist-util-visit-parents/-/unist-util-visit-parents-6.1.0.tgz}
+    name: unist-util-visit-parents
+    version: 6.1.0
+    dependencies:
+      '@types/unist': registry.npmjs.org/@types/unist@3.0.3
+      unist-util-is: registry.npmjs.org/unist-util-is@6.0.1
+    dev: false
+
+  registry.npmjs.org/unist-util-visit@5.2.0:
+    resolution: {integrity: sha512-fpsYs/VVoZxfGY9/j3FQpZmN8wdLJaV1Pt38AaJNZu9uKIHcFU3halCdBveEq1HGKO1OEfJY65w1zvoFV1b3qQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/unist-util-visit/-/unist-util-visit-5.2.0.tgz}
+    name: unist-util-visit
+    version: 5.2.0
+    dependencies:
+      '@types/unist': registry.npmjs.org/@types/unist@3.0.3
+      unist-util-is: registry.npmjs.org/unist-util-is@6.0.1
+      unist-util-visit-parents: registry.npmjs.org/unist-util-visit-parents@6.1.0
+    dev: false
+
+  registry.npmjs.org/update-browserslist-db@1.4.0(browserslist@4.29.6):
+    resolution: {integrity: sha512-WPJuOnjI9FWDct4fB+ej4Mz8opLaw5CDcZ2t44tFZ0vIQVYWzBhWR3mkixuUj/A7+vY4V9+ApOZ2YYLwdgq46w==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/update-browserslist-db/-/update-browserslist-db-1.4.0.tgz}
+    id: registry.npmjs.org/update-browserslist-db/1.4.0
+    name: update-browserslist-db
+    version: 1.4.0
+    hasBin: true
+    peerDependencies:
+      browserslist: '>= 4.21.0'
+    dependencies:
+      browserslist: registry.npmjs.org/browserslist@4.29.6
+      escalade: registry.npmjs.org/escalade@3.2.0
+      picocolors: registry.npmjs.org/picocolors@1.1.1
+    dev: true
+
+  registry.npmjs.org/vfile-message@4.0.4:
+    resolution: {integrity: sha512-66ycRswIkNmHH9PHku7ADtv5RVwgIrOcuv3J8Svz6h4qgGRrKVa+9/neuKyJZUXyOpYwLTvS+whZ4R2urHHgQg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/vfile-message/-/vfile-message-4.0.4.tgz}
+    name: vfile-message
+    version: 4.0.4
+    dependencies:
+      '@types/unist': registry.npmjs.org/@types/unist@3.0.3
+      unist-util-stringify-position: registry.npmjs.org/unist-util-stringify-position@4.0.0
+    dev: false
+
+  registry.npmjs.org/vfile@6.0.3:
+    resolution: {integrity: sha512-KzIbH/9tXat2u30jf+smMwFCsno4wHVdNmzFyL+T/L3UGqqk6JKfVqOFOZEpZSHADH1k40ab6NUIXZq422ov3Q==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/vfile/-/vfile-6.0.3.tgz}
+    name: vfile
+    version: 6.0.3
+    dependencies:
+      '@types/unist': registry.npmjs.org/@types/unist@3.0.3
+      vfile-message: registry.npmjs.org/vfile-message@4.0.4
+    dev: false
+
+  registry.npmjs.org/vite-node@3.2.0(@types/node@22.15.0):
+    resolution: {integrity: sha512-8Fc5Ko5Y4URIJkmMF/iFP1C0/OJyY+VGVe9Nw6WAdZyw4bTO+eVg9mwxWkQp/y8NnAoQY3o9KAvE1ZdA2v+Vmg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/vite-node/-/vite-node-3.2.0.tgz}
+    id: registry.npmjs.org/vite-node/3.2.0
+    name: vite-node
+    version: 3.2.0
+    engines: {node: ^18.0.0 || ^20.0.0 || >=22.0.0}
+    hasBin: true
+    dependencies:
+      cac: registry.npmjs.org/cac@6.7.14
+      debug: registry.npmjs.org/debug@4.4.3
+      es-module-lexer: registry.npmjs.org/es-module-lexer@1.7.0
+      pathe: registry.npmjs.org/pathe@2.0.3
+      vite: registry.npmjs.org/vite@7.0.0(@types/node@22.15.0)
+    transitivePeerDependencies:
+      - '@types/node'
+      - jiti
+      - less
+      - lightningcss
+      - sass
+      - sass-embedded
+      - stylus
+      - sugarss
+      - supports-color
+      - terser
+      - tsx
+      - yaml
+    dev: true
+
+  registry.npmjs.org/vite@7.0.0(@types/node@22.15.0):
+    resolution: {integrity: sha512-ixXJB1YRgDIw2OszKQS9WxGHKwLdCsbQNkpJN171udl6szi/rIySHL6/Os3s2+oE4P/FLD4dxg4mD7Wust+u5g==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/vite/-/vite-7.0.0.tgz}
+    id: registry.npmjs.org/vite/7.0.0
+    name: vite
+    version: 7.0.0
+    engines: {node: ^20.19.0 || >=22.12.0}
+    hasBin: true
+    peerDependencies:
+      '@types/node': ^20.19.0 || >=22.12.0
+      jiti: '>=1.21.0'
+      less: ^4.0.0
+      lightningcss: ^1.21.0
+      sass: ^1.70.0
+      sass-embedded: ^1.70.0
+      stylus: '>=0.54.8'
+      sugarss: ^5.0.0
+      terser: ^5.16.0
+      tsx: ^4.8.1
+      yaml: ^2.4.2
+    peerDependenciesMeta:
+      '@types/node':
+        optional: true
+      jiti:
+        optional: true
+      less:
+        optional: true
+      lightningcss:
+        optional: true
+      sass:
+        optional: true
+      sass-embedded:
+        optional: true
+      stylus:
+        optional: true
+      sugarss:
+        optional: true
+      terser:
+        optional: true
+      tsx:
+        optional: true
+      yaml:
+        optional: true
+    dependencies:
+      '@types/node': registry.npmjs.org/@types/node@22.15.0
+      esbuild: registry.npmjs.org/esbuild@0.25.12
+      fdir: registry.npmjs.org/fdir@6.5.0(picomatch@4.0.7)
+      picomatch: registry.npmjs.org/picomatch@4.0.7
+      postcss: registry.npmjs.org/postcss@8.5.33
+      rollup: registry.npmjs.org/rollup@4.68.7
+      tinyglobby: registry.npmjs.org/tinyglobby@0.2.17
+    optionalDependencies:
+      fsevents: registry.npmjs.org/fsevents@2.3.3
+    dev: true
+
+  registry.npmjs.org/vitest@3.2.0(@types/node@22.15.0)(jsdom@31.0.1):
+    resolution: {integrity: sha512-P7Nvwuli8WBNmeMHHek7PnGW4oAZl9za1fddfRVidZar8wDZRi7hpznLKQePQ8JPLwSBEYDK11g+++j7uFJV8Q==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/vitest/-/vitest-3.2.0.tgz}
+    id: registry.npmjs.org/vitest/3.2.0
+    name: vitest
+    version: 3.2.0
+    engines: {node: ^18.0.0 || ^20.0.0 || >=22.0.0}
+    hasBin: true
+    peerDependencies:
+      '@edge-runtime/vm': '*'
+      '@types/debug': ^4.1.12
+      '@types/node': ^18.0.0 || ^20.0.0 || >=22.0.0
+      '@vitest/browser': 3.2.0
+      '@vitest/ui': 3.2.0
+      happy-dom: '*'
+      jsdom: '*'
+    peerDependenciesMeta:
+      '@edge-runtime/vm':
+        optional: true
+      '@types/debug':
+        optional: true
+      '@types/node':
+        optional: true
+      '@vitest/browser':
+        optional: true
+      '@vitest/ui':
+        optional: true
+      happy-dom:
+        optional: true
+      jsdom:
+        optional: true
+    dependencies:
+      '@types/chai': registry.npmjs.org/@types/chai@5.2.3
+      '@types/node': registry.npmjs.org/@types/node@22.15.0
+      '@vitest/expect': registry.npmjs.org/@vitest/expect@3.2.0
+      '@vitest/mocker': registry.npmjs.org/@vitest/mocker@3.2.0(vite@7.0.0)
+      '@vitest/pretty-format': registry.npmjs.org/@vitest/pretty-format@3.2.7
+      '@vitest/runner': registry.npmjs.org/@vitest/runner@3.2.0
+      '@vitest/snapshot': registry.npmjs.org/@vitest/snapshot@3.2.0
+      '@vitest/spy': registry.npmjs.org/@vitest/spy@3.2.0
+      '@vitest/utils': registry.npmjs.org/@vitest/utils@3.2.0
+      chai: registry.npmjs.org/chai@5.3.3
+      debug: registry.npmjs.org/debug@4.4.3
+      expect-type: registry.npmjs.org/expect-type@1.4.0
+      jsdom: registry.npmjs.org/jsdom@31.0.1
+      magic-string: registry.npmjs.org/magic-string@0.30.21
+      pathe: registry.npmjs.org/pathe@2.0.3
+      picomatch: registry.npmjs.org/picomatch@4.0.7
+      std-env: registry.npmjs.org/std-env@3.10.0
+      tinybench: registry.npmjs.org/tinybench@2.9.0
+      tinyexec: registry.npmjs.org/tinyexec@0.3.2
+      tinyglobby: registry.npmjs.org/tinyglobby@0.2.17
+      tinypool: registry.npmjs.org/tinypool@1.1.1
+      tinyrainbow: registry.npmjs.org/tinyrainbow@2.0.0
+      vite: registry.npmjs.org/vite@7.0.0(@types/node@22.15.0)
+      vite-node: registry.npmjs.org/vite-node@3.2.0(@types/node@22.15.0)
+      why-is-node-running: registry.npmjs.org/why-is-node-running@2.3.0
+    transitivePeerDependencies:
+      - jiti
+      - less
+      - lightningcss
+      - msw
+      - sass
+      - sass-embedded
+      - stylus
+      - sugarss
+      - supports-color
+      - terser
+      - tsx
+      - yaml
+    dev: true
+
+  registry.npmjs.org/w3c-xmlserializer@6.0.0:
+    resolution: {integrity: sha512-4Nsy8K5Tr6SPDH9jhKJOHf7ChDrc1zufZTVSF7x72hwuEXBqxqk9G6cK+K2NRUtB3iELRJqjXb4JPDMBjMTl2Q==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/w3c-xmlserializer/-/w3c-xmlserializer-6.0.0.tgz}
+    name: w3c-xmlserializer
+    version: 6.0.0
+    engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
+    dependencies:
+      xml-name-validator: registry.npmjs.org/xml-name-validator@5.0.0
+    dev: true
+
+  registry.npmjs.org/webidl-conversions@8.0.1:
+    resolution: {integrity: sha512-BMhLD/Sw+GbJC21C/UgyaZX41nPt8bUTg+jWyDeg7e7YN4xOM05YPSIXceACnXVtqyEw/LMClUQMtMZ+PGGpqQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/webidl-conversions/-/webidl-conversions-8.0.1.tgz}
+    name: webidl-conversions
+    version: 8.0.1
+    engines: {node: '>=20'}
+    dev: true
+
+  registry.npmjs.org/whatwg-mimetype@5.0.0:
+    resolution: {integrity: sha512-sXcNcHOC51uPGF0P/D4NVtrkjSU2fNsm9iog4ZvZJsL3rjoDAzXZhkm2MWt1y+PUdggKAYVoMAIYcs78wJ51Cw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/whatwg-mimetype/-/whatwg-mimetype-5.0.0.tgz}
+    name: whatwg-mimetype
+    version: 5.0.0
+    engines: {node: '>=20'}
+    dev: true
+
+  registry.npmjs.org/whatwg-url@17.3.0:
+    resolution: {integrity: sha512-KwOAJrpf+GTgBvcBQJcP38sMF0DsQKdwtG+TxM2pW44P6E5k0hDbWrDmyuJDIF0Uef0aQq0ZoJs+5oI+k8ddhg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/whatwg-url/-/whatwg-url-17.3.0.tgz}
+    name: whatwg-url
+    version: 17.3.0
+    engines: {node: ^22.14.0 || >=24.0.0}
+    dependencies:
+      '@exodus/bytes': registry.npmjs.org/@exodus/bytes@1.16.0
+      tr46: registry.npmjs.org/tr46@7.0.0
+      webidl-conversions: registry.npmjs.org/webidl-conversions@8.0.1
+    transitivePeerDependencies:
+      - '@noble/hashes'
+    dev: true
+
+  registry.npmjs.org/why-is-node-running@2.3.0:
+    resolution: {integrity: sha512-hUrmaWBdVDcxvYqnyh09zunKzROWjbZTiNy8dBEjkS7ehEDQibXJ7XvlmtbwuTclUiIyN+CyXQD4Vmko8fNm8w==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/why-is-node-running/-/why-is-node-running-2.3.0.tgz}
+    name: why-is-node-running
+    version: 2.3.0
+    engines: {node: '>=8'}
+    hasBin: true
+    dependencies:
+      siginfo: registry.npmjs.org/siginfo@2.0.0
+      stackback: registry.npmjs.org/stackback@0.0.2
+    dev: true
+
+  registry.npmjs.org/xml-name-validator@5.0.0:
+    resolution: {integrity: sha512-EvGK8EJ3DhaHfbRlETOWAS5pO9MZITeauHKJyb8wyajUfQUenkIg2MvLDTZ4T/TgIcm3HU0TFBgWWboAZ30UHg==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/xml-name-validator/-/xml-name-validator-5.0.0.tgz}
+    name: xml-name-validator
+    version: 5.0.0
+    engines: {node: '>=18'}
+    dev: true
+
+  registry.npmjs.org/xmlchars@2.2.0:
+    resolution: {integrity: sha512-JZnDKK8B0RCDw84FNdDAIpZK+JuJw+s7Lz8nksI7SIuU3UXJJslUthsi+uWBUYOwPFwW7W7PRLRfUKpxjtjFCw==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/xmlchars/-/xmlchars-2.2.0.tgz}
+    name: xmlchars
+    version: 2.2.0
+    dev: true
+
+  registry.npmjs.org/yallist@3.1.1:
+    resolution: {integrity: sha512-a4UGQaWPH59mOXUYnAG2ewncQS4i4F43Tv3JoAM+s2VDAmS9NsK8GpDMLrCHPksFT7h3K6TOoUNn2pb7RoXx4g==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/yallist/-/yallist-3.1.1.tgz}
+    name: yallist
+    version: 3.1.1
+    dev: true
+
+  registry.npmjs.org/zrender@6.1.0:
+    resolution: {integrity: sha512-oEGMDB6pOP2S6OwRR4PdVv610zrjnA3Bh+JnSG12fYJlBKjtNAoEb5fSUoCOOINlH96I2fU38/A2UpRKs67xYQ==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/zrender/-/zrender-6.1.0.tgz}
+    name: zrender
+    version: 6.1.0
+    dependencies:
+      tslib: registry.npmjs.org/tslib@2.3.0
+    dev: false
+
+  registry.npmjs.org/zwitch@2.0.4:
+    resolution: {integrity: sha512-bXE4cR/kVZhKZX/RjPEflHaKVhUVl85noU3v6b8apfQEc1x4A+zBxjZ4lN8LqGd6WZ3dl98pY4o717VFmoPp+A==, registry: https://registry.yarnpkg.com/, tarball: https://registry.npmjs.org/zwitch/-/zwitch-2.0.4.tgz}
+    name: zwitch
+    version: 2.0.4
+    dev: false

@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#17252d" />
+    <meta
+      name="description"
+      content="Agent 智能助手工作台"
+    />
+    <title>Agent 智能助手</title>
+    <link rel="stylesheet" href="/static/styles.css?v=20261118-4" />
+  </head>
+  <body>
+    <section class="auth-view" id="auth-view" aria-labelledby="auth-title">
+      <div class="auth-panel">
+        <span class="section-kicker">Agent 智能助手</span>
+        <h1 id="auth-title">登录</h1>
+        <p class="auth-subtitle" id="auth-subtitle">登录后管理你的会话和长期记忆</p>
+        <form id="auth-form" class="auth-form">
+          <label for="auth-email">邮箱地址</label>
+          <input id="auth-email" name="email" type="email" autocomplete="email" required />
+          <label for="auth-password">密码</label>
+          <input id="auth-password" name="password" type="password" minlength="8" autocomplete="current-password" required />
+          <label id="confirm-password-label" for="auth-confirm-password" hidden>确认密码</label>
+          <input id="auth-confirm-password" name="confirm_password" type="password" minlength="8" autocomplete="new-password" hidden />
+          <p class="auth-error" id="auth-error" role="alert" hidden></p>
+          <button class="primary-button" id="auth-submit" type="submit">登录</button>
+        </form>
+        <button class="link-button" id="auth-switch" type="button">还没有账号？立即注册</button>
+      </div>
+    </section>
+
+    <div class="app-shell" id="chat-view" hidden>
+      <header class="topbar">
+        <a class="brand" href="/" aria-label="Agent 智能助手首页">
+          <span class="brand-mark" aria-hidden="true">AO</span>
+          <span class="brand-copy">
+            <span class="brand-eyebrow">Agent 智能助手</span>
+            <span class="brand-title">智能对话工作台</span>
+          </span>
+        </a>
+        <div class="service-status" id="service-status" data-state="ready">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="service-status-label">可以开始提问</span>
+        </div>
+      </header>
+
+      <main class="workspace">
+        <section class="conversation-panel" aria-labelledby="conversation-title">
+          <div class="section-heading">
+            <div>
+              <span class="section-kicker">智能对话</span>
+              <h1 id="conversation-title">开始一段对话</h1>
+            </div>
+            <div class="heading-actions">
+              <span class="user-email" id="user-email"></span>
+              <button class="text-button" id="logout-button" type="button">退出登录</button>
+              <button class="text-button" id="clear-button" type="button" disabled>清空显示</button>
+            </div>
+          </div>
+
+          <div class="empty-state" id="empty-state">
+            <span class="empty-index" aria-hidden="true">01</span>
+            <h2>开始一段对话</h2>
+            <p>请输入问题，或选择下面的示例。</p>
+            <div class="prompt-grid" aria-label="示例问题">
+              <button class="prompt-button" type="button" data-prompt="巴黎现在的天气怎么样？">
+                <span class="prompt-label">天气</span>
+                <span>巴黎当前天气</span>
+              </button>
+              <button class="prompt-button" type="button" data-prompt="伦敦现在的天气怎么样？">
+                <span class="prompt-label">天气</span>
+                <span>伦敦当前天气</span>
+              </button>
+              <button class="prompt-button" type="button" data-prompt="给我一个简短的效率建议。">
+                <span class="prompt-label">通用问题</span>
+                <span>获取一个效率建议</span>
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="messages"
+            id="messages"
+            role="log"
+            aria-live="polite"
+            aria-relevant="additions text"
+          ></div>
+        </section>
+
+        <aside class="runtime-rail" aria-label="运行状态">
+          <section class="conversation-list-panel" aria-labelledby="conversation-list-title">
+            <div class="list-heading">
+              <span class="section-kicker" id="conversation-list-title">我的会话</span>
+              <button class="primary-small-button" id="new-conversation-button" type="button">新建会话</button>
+            </div>
+            <p class="conversation-empty" id="conversation-empty">还没有会话</p>
+            <ul class="conversation-list" id="conversation-list"></ul>
+          </section>
+          <div class="rail-heading">
+            <span class="section-kicker">运行状态</span>
+            <span class="rail-code">在线</span>
+          </div>
+          <dl class="runtime-list">
+            <div>
+              <dt>当前会话 <span class="metric-help" tabindex="0" role="img" aria-label="当前会话说明">?<span class="metric-tooltip" role="tooltip">当前打开的会话中，已经加载的用户消息和助手消息数量。</span></span></dt>
+              <dd id="session-count">0 条消息</dd>
+            </div>
+            <div>
+              <dt>会话累计 Token <span class="metric-help" tabindex="0" role="img" aria-label="会话累计 Token 说明">?<span class="metric-tooltip" role="tooltip">当前会话中所有模型请求的输入 Token 和输出 Token 累计总和。</span></span></dt>
+              <dd id="session-token-count">0</dd>
+            </div>
+            <div>
+              <dt>当前上下文 <span class="metric-help" tabindex="0" role="img" aria-label="当前上下文说明">?<span class="metric-tooltip" role="tooltip">本次请求发送给模型的输入 Token，包括系统提示词、历史消息、摘要、长期记忆和当前问题。</span></span></dt>
+              <dd id="context-token-count">暂无请求</dd>
+            </div>
+            <div>
+              <dt>上下文窗口 <span class="metric-help" tabindex="0" role="img" aria-label="上下文窗口说明">?<span class="metric-tooltip" role="tooltip">当前模型单次请求可以处理的最大上下文 Token 数量。</span></span></dt>
+              <dd id="context-window-count">加载中</dd>
+            </div>
+            <div>
+              <dt>上下文使用率 <span class="metric-help" tabindex="0" role="img" aria-label="上下文使用率说明">?<span class="metric-tooltip" role="tooltip">当前上下文输入 Token 除以上下文窗口，用于观察请求距离窗口上限还有多远。达到 60% 时会触发摘要压缩判断。</span></span></dt>
+              <dd id="context-usage-ratio">0%</dd>
+            </div>
+          </dl>
+          <div class="rail-note">
+            <span class="rail-note-mark" aria-hidden="true">+</span>
+            <p>对话过程会记录到可观测性链路。</p>
+          </div>
+          <section class="memory-panel" aria-labelledby="memory-title">
+            <div class="memory-heading">
+              <span class="section-kicker" id="memory-title">长期记忆</span>
+              <button class="icon-button" id="refresh-memories" type="button" title="刷新长期记忆" aria-label="刷新长期记忆">↻</button>
+            </div>
+            <p class="memory-empty" id="memory-empty">暂时没有长期记忆</p>
+            <ul class="memory-list" id="memory-list"></ul>
+          </section>
+        </aside>
+      </main>
+
+      <footer class="composer-wrap">
+        <form class="composer" id="composer">
+          <label class="sr-only" for="query">发送消息给助手</label>
+          <textarea
+            id="query"
+            name="query"
+            rows="1"
+            maxlength="2000"
+            placeholder="请输入消息..."
+            autocomplete="off"
+            required
+          ></textarea>
+          <button class="send-button" id="send-button" type="submit">
+            <span>发送</span>
+            <span class="send-arrow" aria-hidden="true">&#8599;</span>
+          </button>
+          <div class="composer-meta">
+            <span id="char-count">0 / 2000</span>
+            <span id="composer-state">准备好回答你的问题</span>
+          </div>
+        </form>
+        <div class="error-panel" id="error-panel" role="alert" hidden>
+          <span class="error-mark" aria-hidden="true">!</span>
+          <span id="error-message">请求失败，请重试</span>
+          <button class="retry-button" id="retry-button" type="button">重试</button>
+        </div>
+      </footer>
+    </div>
+
+    <script src="/static/i18n.js?v=20261117-2"></script>
+    <script src="/static/auth.js?v=20261117-2" defer></script>
+    <script src="/static/app.js?v=20261118-4" defer></script>
+  </body>
+</html>

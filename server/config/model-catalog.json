@@ -1,0 +1,29 @@
+{
+  "providers": [
+    {
+      "id": "openai",
+      "label": "OpenAI",
+      "baseUrl": "https://api.openai.com/v1"
+    },
+    {
+      "id": "deepseek",
+      "label": "DeepSeek",
+      "baseUrl": "https://api.deepseek.com/v1"
+    },
+    {
+      "id": "zhipu",
+      "label": "智谱 GLM",
+      "baseUrl": "https://open.bigmodel.cn/api/paas/v4"
+    },
+    {
+      "id": "xiaomi",
+      "label": "小米 MiMo",
+      "baseUrl": "https://api.xiaomimimo.com/v1"
+    },
+    {
+      "id": "custom",
+      "label": "自定义",
+      "baseUrl": ""
+    }
+  ]
+}
