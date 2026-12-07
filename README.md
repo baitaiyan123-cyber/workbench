@@ -1,5 +1,7 @@
 # Agent Workbench
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+
 English | [简体中文](./README.zh-CN.md)
 
 An open-source desktop agent workbench: an **Electron** client paired with a **Python (FastAPI)** server. The desktop app owns your local workspace and approval UX; the server orchestrates agent runs, model calls, conversation persistence, and live event streaming.
@@ -163,4 +165,4 @@ There is no hosted CI yet; treat the commands above as the source of truth.
 
 ## License
 
-TBD — license not chosen yet.
+This project is licensed under the MIT License — see the [LICENSE](./LICENSE) file for details.

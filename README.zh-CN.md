@@ -1,5 +1,7 @@
 # Agent Workbench
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+
 [English](./README.md) | 简体中文
 
 开源桌面 Agent 工作台：**Electron** 客户端 + **Python（FastAPI）** 服务端。桌面端负责本地工作区与授权交互；服务端负责 Agent 编排、模型调用、会话持久化与实时事件推送。
@@ -163,4 +165,4 @@ curl -s http://127.0.0.1:8090/health
 
 ## License
 
-待定 —— 许可证尚未选择。
+本项目基于 MIT 协议开源 —— 详见 [LICENSE](./LICENSE) 文件。
