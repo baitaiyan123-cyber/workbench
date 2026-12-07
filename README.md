@@ -13,6 +13,20 @@ Desktop (Electron) ⇄ HTTP / SSE / WS ⇄ Server (FastAPI) ⇄ PostgreSQL · Mi
                                                            (shared infra compose)
 ```
 
+## Screenshots
+
+### Chat
+
+![Chat conversation](./assets/screenshots/chat.png)
+
+### Skills management
+
+![Skills management](./assets/screenshots/skills.png)
+
+### Connectors management
+
+![Connectors management](./assets/screenshots/connectors.png)
+
 ## Features
 
 - [x] Local workspace with explicit capability scopes (`workspace.list` / `read` / `write` / `edit`)

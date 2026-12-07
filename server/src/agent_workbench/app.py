@@ -25,7 +25,7 @@ async def lifespan(app: FastAPI):
     await close_db()
 
 
-settings = load_settings()
+# settings = load_settings()
 app = FastAPI(title="Agent Workbench", version="0.1.0", lifespan=lifespan)
 app.add_middleware(
     CORSMiddleware,

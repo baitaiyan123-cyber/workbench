@@ -13,6 +13,20 @@ Desktop (Electron) ⇄ HTTP / SSE / WS ⇄ Server (FastAPI) ⇄ PostgreSQL · Mi
                                                           （共享基础设施 compose）
 ```
 
+## 界面预览
+
+### 对话
+
+![对话界面](./assets/screenshots/chat.png)
+
+### 技能管理
+
+![技能管理](./assets/screenshots/skills.png)
+
+### 连接器管理
+
+![连接器管理](./assets/screenshots/connectors.png)
+
 ## 功能特性
 
 - [x] 本地工作区能力分级（`workspace.list` / `read` / `write` / `edit`）

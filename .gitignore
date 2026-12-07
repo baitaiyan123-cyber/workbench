@@ -19,6 +19,5 @@ server/data/
 .superpowers/
 .agent-workbench/
 .claude/
-docs/需求/
-docs/superpowers/
+docs/
 
